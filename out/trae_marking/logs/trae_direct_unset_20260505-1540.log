@@ -1,0 +1,365 @@
+ProcessMonitor constructor
+(node:98762) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `Electron --trace-deprecation ...` to show where the warning was created)
+
+DevTools listening on ws://127.0.0.1:9333/devtools/browser/50261ff4-724c-436c-a377-9e6dc0cbf3b3
+[90m[main 2026-05-05T07:35:10.186Z][0m Main->SharedProcess#connect
+[90m[main 2026-05-05T07:35:10.193Z][0m SupabaseOAuthLocalServer#Found available port: 17788
+[90m[main 2026-05-05T07:35:10.225Z][0m [AhaIpcServer] ElectronAhaIpcServer registerService BootService
+[90m[main 2026-05-05T07:35:10.226Z][0m [AhaIpcServer] ElectronAhaIpcServer registerService DynamicConfigService
+[90m[main 2026-05-05T07:35:10.226Z][0m TRAE Config IPC Servers initialized
+[90m[main 2026-05-05T07:35:10.227Z][0m [ICubeProcessManager] startupEnvironmentOptions: {"moduleName":"","modularDataDir":"/Users/qiaowenyan/Library/Application Support/Trae CN/ModularData","isProduct":true,"baseDir":"/Applications/Trae CN.app/Contents/Resources/app","logsDir":"/Users/qiaowenyan/Library/Application Support/Trae CN/logs/20260505T153510/Modular","globalStorageUri":{"$mid":1,"path":"/Users/qiaowenyan/Library/Application Support/Trae CN/User/globalStorage","scheme":"file"},"userDataDir":"/Users/qiaowenyan/.trae-cn","appSettingsHome":"/Users/qiaowenyan/Library/Application Support/Trae CN/User","mainProcessArgs":{"_":["/Users/qiaowenyan/Documents/workplace/clawtrae/runs/account_2/T054"],"diff":false,"merge":false,"add":false,"remove":false,"goto":false,"new-window":true,"reuse-window":false,"wait":false,"help":false,"list-extensions":false,"show-versions":false,"pre-release":false,"update-extensions":false,"version":false,"verbose":false,"status":false,"prof-startup":false,"no-cached-data":false,"prof-v8-extensions":false,"disable-extensions":false,"disable-lcd-text":false,"disable-gpu":false,"disable-chromium-sandbox":false,"sandbox":false,"telemetry":false,"debugRenderer":false,"enable-smoke-test-driver":false,"logExtensionHostCommunication":false,"skip-release-notes":false,"skip-welcome":false,"disable-telemetry":false,"disable-updates":false,"transient":false,"use-inmemory-secretstorage":false,"disable-workspace-trust":false,"disable-crash-reporter":false,"skip-add-to-recently-opened":false,"open-url":false,"file-write":false,"file-chmod":false,"force":false,"do-not-sync":false,"do-not-include-pack-dependencies":false,"trace":false,"trace-memory-infra":false,"preserve-env":false,"force-user-env":false,"force-disable-user-env":false,"open-devtools":false,"disable-gpu-sandbox":false,"__enable-file-policy":false,"enable-coi":false,"enable-rdp-display-tracking":false,"disable-layout-restore":false,"disable-experiments":false,"no-proxy-server":false,"no-sandbox":false,"nolazy":false,"force-renderer-accessibility":false,"ignore-certificate-errors":false,"allow-insecure-localhost":false,"disable-dev-shm-usage":false,"profile-temp":false,"cpuprofile":false,"heapsnapshot":false,"remote-debugging-port":"9333","watch":false,"AutoCollectorIDE":false,"logsPath":"/Users/qiaowenyan/Library/Application Support/Trae CN/logs/20260505T153510"},"machineId":"580d41c023d68fc8fe882b80545dfa3215b9847573549acba4312ca328d4b8c8","ahaProcess":{},"ahaIpc":{},"ahaReporter":{},"enableSingletonCueServer":true,"enableCkgAhaRequest":true,"isRemote":false}
+[90m[main 2026-05-05T07:35:10.227Z][0m [ICubeProcessManager] environmentOptions: {"moduleName":"ai-agent","modularDataDir":"/Users/qiaowenyan/Library/Application Support/Trae CN/ModularData","isProduct":true,"baseDir":"/Applications/Trae CN.app/Contents/Resources/app","logsDir":"/Users/qiaowenyan/Library/Application Support/Trae CN/logs/20260505T153510/Modular","globalStorageUri":{"$mid":1,"path":"/Users/qiaowenyan/Library/Application Support/Trae CN/User/globalStorage","scheme":"file"},"userDataDir":"/Users/qiaowenyan/.trae-cn","appSettingsHome":"/Users/qiaowenyan/Library/Application Support/Trae CN/User","mainProcessArgs":{"_":["/Users/qiaowenyan/Documents/workplace/clawtrae/runs/account_2/T054"],"diff":false,"merge":false,"add":false,"remove":false,"goto":false,"new-window":true,"reuse-window":false,"wait":false,"help":false,"list-extensions":false,"show-versions":false,"pre-release":false,"update-extensions":false,"version":false,"verbose":false,"status":false,"prof-startup":false,"no-cached-data":false,"prof-v8-extensions":false,"disable-extensions":false,"disable-lcd-text":false,"disable-gpu":false,"disable-chromium-sandbox":false,"sandbox":false,"telemetry":false,"debugRenderer":false,"enable-smoke-test-driver":false,"logExtensionHostCommunication":false,"skip-release-notes":false,"skip-welcome":false,"disable-telemetry":false,"disable-updates":false,"transient":false,"use-inmemory-secretstorage":false,"disable-workspace-trust":false,"disable-crash-reporter":false,"skip-add-to-recently-opened":false,"open-url":false,"file-write":false,"file-chmod":false,"force":false,"do-not-sync":false,"do-not-include-pack-dependencies":false,"trace":false,"trace-memory-infra":false,"preserve-env":false,"force-user-env":false,"force-disable-user-env":false,"open-devtools":false,"disable-gpu-sandbox":false,"__enable-file-policy":false,"enable-coi":false,"enable-rdp-display-tracking":false,"disable-layout-restore":false,"disable-experiments":false,"no-proxy-server":false,"no-sandbox":false,"nolazy":false,"force-renderer-accessibility":false,"ignore-certificate-errors":false,"allow-insecure-localhost":false,"disable-dev-shm-usage":false,"profile-temp":false,"cpuprofile":false,"heapsnapshot":false,"remote-debugging-port":"9333","watch":false,"AutoCollectorIDE":false,"logsPath":"/Users/qiaowenyan/Library/Application Support/Trae CN/logs/20260505T153510"},"machineId":"580d41c023d68fc8fe882b80545dfa3215b9847573549acba4312ca328d4b8c8","ahaProcess":{},"ahaIpc":{},"ahaReporter":{},"enableSingletonCueServer":true,"enableCkgAhaRequest":true,"isRemote":false}
+[90m[main 2026-05-05T07:35:10.228Z][0m [ICubeProcessManager] environmentOptions: {"moduleName":"ckg","modularDataDir":"/Users/qiaowenyan/Library/Application Support/Trae CN/ModularData","isProduct":true,"baseDir":"/Applications/Trae CN.app/Contents/Resources/app","logsDir":"/Users/qiaowenyan/Library/Application Support/Trae CN/logs/20260505T153510/Modular","globalStorageUri":{"$mid":1,"path":"/Users/qiaowenyan/Library/Application Support/Trae CN/User/globalStorage","scheme":"file"},"userDataDir":"/Users/qiaowenyan/.trae-cn","appSettingsHome":"/Users/qiaowenyan/Library/Application Support/Trae CN/User","mainProcessArgs":{"_":["/Users/qiaowenyan/Documents/workplace/clawtrae/runs/account_2/T054"],"diff":false,"merge":false,"add":false,"remove":false,"goto":false,"new-window":true,"reuse-window":false,"wait":false,"help":false,"list-extensions":false,"show-versions":false,"pre-release":false,"update-extensions":false,"version":false,"verbose":false,"status":false,"prof-startup":false,"no-cached-data":false,"prof-v8-extensions":false,"disable-extensions":false,"disable-lcd-text":false,"disable-gpu":false,"disable-chromium-sandbox":false,"sandbox":false,"telemetry":false,"debugRenderer":false,"enable-smoke-test-driver":false,"logExtensionHostCommunication":false,"skip-release-notes":false,"skip-welcome":false,"disable-telemetry":false,"disable-updates":false,"transient":false,"use-inmemory-secretstorage":false,"disable-workspace-trust":false,"disable-crash-reporter":false,"skip-add-to-recently-opened":false,"open-url":false,"file-write":false,"file-chmod":false,"force":false,"do-not-sync":false,"do-not-include-pack-dependencies":false,"trace":false,"trace-memory-infra":false,"preserve-env":false,"force-user-env":false,"force-disable-user-env":false,"open-devtools":false,"disable-gpu-sandbox":false,"__enable-file-policy":false,"enable-coi":false,"enable-rdp-display-tracking":false,"disable-layout-restore":false,"disable-experiments":false,"no-proxy-server":false,"no-sandbox":false,"nolazy":false,"force-renderer-accessibility":false,"ignore-certificate-errors":false,"allow-insecure-localhost":false,"disable-dev-shm-usage":false,"profile-temp":false,"cpuprofile":false,"heapsnapshot":false,"remote-debugging-port":"9333","watch":false,"AutoCollectorIDE":false,"logsPath":"/Users/qiaowenyan/Library/Application Support/Trae CN/logs/20260505T153510"},"machineId":"580d41c023d68fc8fe882b80545dfa3215b9847573549acba4312ca328d4b8c8","ahaProcess":{},"ahaIpc":{},"ahaReporter":{},"enableSingletonCueServer":true,"enableCkgAhaRequest":true,"isRemote":false}
+[90m[main 2026-05-05T07:35:10.229Z][0m [ICubeProcessManager] environmentOptions: {"moduleName":"cue-server","modularDataDir":"/Users/qiaowenyan/Library/Application Support/Trae CN/ModularData","isProduct":true,"baseDir":"/Applications/Trae CN.app/Contents/Resources/app","logsDir":"/Users/qiaowenyan/Library/Application Support/Trae CN/logs/20260505T153510/Modular","globalStorageUri":{"$mid":1,"path":"/Users/qiaowenyan/Library/Application Support/Trae CN/User/globalStorage","scheme":"file"},"userDataDir":"/Users/qiaowenyan/.trae-cn","appSettingsHome":"/Users/qiaowenyan/Library/Application Support/Trae CN/User","mainProcessArgs":{"_":["/Users/qiaowenyan/Documents/workplace/clawtrae/runs/account_2/T054"],"diff":false,"merge":false,"add":false,"remove":false,"goto":false,"new-window":true,"reuse-window":false,"wait":false,"help":false,"list-extensions":false,"show-versions":false,"pre-release":false,"update-extensions":false,"version":false,"verbose":false,"status":false,"prof-startup":false,"no-cached-data":false,"prof-v8-extensions":false,"disable-extensions":false,"disable-lcd-text":false,"disable-gpu":false,"disable-chromium-sandbox":false,"sandbox":false,"telemetry":false,"debugRenderer":false,"enable-smoke-test-driver":false,"logExtensionHostCommunication":false,"skip-release-notes":false,"skip-welcome":false,"disable-telemetry":false,"disable-updates":false,"transient":false,"use-inmemory-secretstorage":false,"disable-workspace-trust":false,"disable-crash-reporter":false,"skip-add-to-recently-opened":false,"open-url":false,"file-write":false,"file-chmod":false,"force":false,"do-not-sync":false,"do-not-include-pack-dependencies":false,"trace":false,"trace-memory-infra":false,"preserve-env":false,"force-user-env":false,"force-disable-user-env":false,"open-devtools":false,"disable-gpu-sandbox":false,"__enable-file-policy":false,"enable-coi":false,"enable-rdp-display-tracking":false,"disable-layout-restore":false,"disable-experiments":false,"no-proxy-server":false,"no-sandbox":false,"nolazy":false,"force-renderer-accessibility":false,"ignore-certificate-errors":false,"allow-insecure-localhost":false,"disable-dev-shm-usage":false,"profile-temp":false,"cpuprofile":false,"heapsnapshot":false,"remote-debugging-port":"9333","watch":false,"AutoCollectorIDE":false,"logsPath":"/Users/qiaowenyan/Library/Application Support/Trae CN/logs/20260505T153510"},"machineId":"580d41c023d68fc8fe882b80545dfa3215b9847573549acba4312ca328d4b8c8","ahaProcess":{},"ahaIpc":{},"ahaReporter":{},"enableSingletonCueServer":true,"enableCkgAhaRequest":true,"isRemote":false}
+[90m[main 2026-05-05T07:35:10.229Z][0m [ICubeProcessManager] start
+[90m[main 2026-05-05T07:35:10.230Z][0m [GitBlameMainService] Proxy service constructed
+[90m[main 2026-05-05T07:35:10.230Z][0m [GitBlameMainService] Registering IPC handler for: vscode:sandbox::main-start-git-blame-analysis
+[90m[main 2026-05-05T07:35:10.230Z][0m [GitBlameMainService] IPC handlers registered
+[90m[main 2026-05-05T07:35:10.237Z][0m [AhaRpcClient] ahaIpc connect serverName: ai-agent ConnectionImpl {
+  _events: [Object: null prototype] {},
+  _eventsCount: 0,
+  _maxListeners: undefined,
+  [Symbol(shapeMode)]: false,
+  [Symbol(kCapture)]: false
+}
+[90m[main 2026-05-05T07:35:10.239Z][0m lifecycle (main): phase changed (value: 2)
+[90m[main 2026-05-05T07:35:10.240Z][0m [iCubeCrawler] Crawler task pool initialized, maxSize: 2, cpuCount: 8
+[90m[main 2026-05-05T07:35:10.240Z][0m [iCubeCrawler] WebSearch crawler task pool initialized, maxSize: 4, cpuCount: 8
+[90m[main 2026-05-05T07:35:10.240Z][0m [MainICubeAuthWatchManagementService] reconcileCheckTimer shouldRunTimer: false , authCheckIntervalMs -1
+[90m[main 2026-05-05T07:35:10.241Z][0m [iCubeProcessExplorerService] startMemoryMonitor with config: {"compressedMemoryThresholdPercent":92,"swapedMemoryThresholdPercent":92,"freeDiskSpaceThresholdGiB":5}, totalMemory: 16.00 GiB
+[90m[main 2026-05-05T07:35:10.263Z][0m [ICubeTrayService] Tray created successfully
+[90m[main 2026-05-05T07:35:10.278Z][0m [ICubeProcessManager] useIpv6: false
+[90m[main 2026-05-05T07:35:10.297Z][0m [ICubeProcessManager] get free port 51000
+[90m[main 2026-05-05T07:35:10.298Z][0m baseDir /Applications/Trae CN.app/Contents/Resources/app
+[90m[main 2026-05-05T07:35:10.298Z][0m dylibPath /Applications/Trae CN.app/Contents/Resources/app/modules/ai-agent/libai_agent.dylib
+[90m[main 2026-05-05T07:35:10.298Z][0m [ICubeProcessManager] cleanup log files succeeded
+[90m[main 2026-05-05T07:35:10.299Z][0m [ICubeProcessManager] cleanup log files succeeded
+[90m[main 2026-05-05T07:35:10.299Z][0m [ICubeProcessManager] cleanup log files succeeded
+[90m[main 2026-05-05T07:35:10.299Z][0m [ICubeProcessManager] ai-agent start options: {"name":"ai","path":"/Applications/Trae CN.app/Contents/Resources/app/modules/ai-agent/libai_agent.dylib","type":"lib","env":{"RUST_LOG":"warn","VSCODE_CRASH_REPORTER_PROCESS_TYPE":"extensionHost","SHELL":"/bin/bash","TERM":"dumb","TMPDIR":"/var/folders/cm/6ylbkfgs7w174k6m8_xkf4xh0000gn/T/","MallocNanoZone":"0","ORIGINAL_XDG_CURRENT_DESKTOP":"undefined","NO_COLOR":"1","LC_ALL":"C.UTF-8","USER":"qiaowenyan","COMMAND_MODE":"unix2003","SSH_AUTH_SOCK":"/private/tmp/com.apple.launchd.TUPBbSvjVZ/Listeners","__CF_USER_TEXT_ENCODING":"0x1F5:0x19:0x34","PAGER":"cat","PATH":"/Users/qiaowenyan/.local/bin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/Library/Apple/usr/bin:/Users/qiaowenyan/.codex/tmp/arg0/codex-arg0POznEM:/Users/qiaowenyan/.local/bin:/Users/qiaowenyan/.vscode/extensions/openai.chatgpt-26.429.30905-darwin-x64/bin/macos-x86_64:/Applications/Trae CN.app/Contents/Resources/app/bin/lib","CODEX_THREAD_ID":"019df700-350f-7963-aaf4-48308c8c379e","__CFBundleIdentifier":"com.microsoft.VSCode","PWD":"/Users/qiaowenyan/Documents/workplace/clawtrae","VSCODE_HANDLES_UNCAUGHT_ERRORS":"true","VSCODE_ESM_ENTRYPOINT":"vs/workbench/api/node/extensionHostProcess","LANG":"C.UTF-8","XPC_FLAGS":"0x0","CODEX_CI":"1","XPC_SERVICE_NAME":"0","HOME":"/Users/qiaowenyan","SHLVL":"2","VSCODE_NLS_CONFIG":"{\"userLocale\":\"zh-cn\",\"osLocale\":\"zh-cn\",\"resolvedLanguage\":\"zh-cn\",\"defaultMessagesFile\":\"/Applications/Trae CN.app/Contents/Resources/app/out/nls.zh-cn.messages.json\",\"locale\":\"zh-cn\",\"availableLanguages\":{}}","GH_PAGER":"cat","LOGNAME":"qiaowenyan","LC_CTYPE":"C.UTF-8","VSCODE_CODE_CACHE_PATH":"/Users/qiaowenyan/Library/Application Support/Trae CN/CachedData/3a8e3517ea975b9df5cb385a6aca1a5622c423b2","VSCODE_IPC_HOOK":"/Users/qiaowenyan/Library/Application Support/Trae CN/1.10-main.sock","VSCODE_PID":"98762","GIT_PAGER":"cat","DEBUG":"release","VSCODE_CWD":"/","VSCODE_L10N_BUNDLE_LOCATION":"","CODEX_INTERNAL_ORIGINATOR_OVERRIDE":"codex_vscode","COLORTERM":"","_":"/usr/bin/nohup","TRAE_CONFIG_CHANNEL":"trae-cn-config-channel","ELECTRON_FORCE_IS_PACKAGED":"true","ICUBE_ENABLE_MARSCODE_NLS":"1","isArchMatched":"1","ICUBE_USE_IPV6":"false","ICUBE_PROXY_HOST":"127.0.0.1","ICUBE_ELECTRON_PATH":"/Applications/Trae CN.app/Contents/MacOS/Electron","ICUBE_CODEMAIN_SESSION":"40519f49-2f17-4f20-96a0-1324b0540311","ICUBE_MACHINE_ID":"580d41c023d68fc8fe882b80545dfa3215b9847573549acba4312ca328d4b8c8","ICUBE_BUILD_VERSION":"2.3.24299","ICUBE_QUALITY":"stable","ICUBE_BUILD_TIME":"2026-04-30T16:17:41.460Z","ICUBE_PROVIDER":"Yinli","ICUBE_APP_VERSION":"3.3.55","ICUBE_VSCODE_VERSION":"1.107.1","ICUBE_RUST_LOG_LEVEL":"info","RUST_BACKTRACE":"","RG_PATH":"/Applications/Trae CN.app/Contents/Resources/app/node_modules/@vscode/ripgrep/bin/rg","ICUBE_PRODUCT_TYPE":"desktop","ICUBE_USER_DATA_DIR":"/Users/qiaowenyan/.trae-cn","ICUBE_APP_SETTINGS_HOME":"/Users/qiaowenyan/Library/Application Support/Trae CN/User","ICUBE_MODULE_LOG_TO_FILE":"true","ICUBE_MODULE_PID_DIR":"/Users/qiaowenyan/Library/Application Support/Trae CN/ModularData/pids","ICUBE_MANAGER_PID_FILE":"98762.manager.pid","ICUBE_MANAGER_LOG_DIR":"/Users/qiaowenyan/Library/Application Support/Trae CN/logs/20260505T153510/Modular","ICUBE_MAIN_PPID":"98762","ICUBE_FORCE_RANDOM_PORT":"true","ICUBE_GRACE_PERIOD_SECONDS":"1","ICUBE_GRACEFUL_SHUTDOWN_TIMEOUT_SECONDS":"1","ICUBE_MODULAR_DATA_DIR":"/Users/qiaowenyan/Library/Application Support/Trae CN/ModularData","ICUBE_GLOBAL_STORAGE_DIR":"/Users/qiaowenyan/Library/Application Support/Trae CN/User/globalStorage","ICUBE_PRODUCT_PROVIDER":"Yinli","ICUBE_PRODUCT_QUALITY":"stable","ICUBE_PRODUCT_BUILD_VERSION":"2.3.24299","ICUBE_PRODUCT_DATE":"2026-04-30T16:17:41.460Z","ICUBE_PRODUCT_APP_VERSION":"3.3.55","ICUBE_PRODUCT_BRAND_NAME":"Trae","ICUBE_EVENT_VERIFY_ENABLED":"0","ICUBE_EVENT_VERIFY_HOST":"","ICUBE_ENABLE_DATABASE_BACKUP":"0","ICUBE_DATABASE_BACKUP_INTERVAL":"300000","ICUBE_ENABLE_DB_RW_SPLIT":"0","AI_NATIVE_ENV":"desktop","CLOUDIDE_TENANT_NAME":"cn","DB_PATH":"/Users/qiaowenyan/Library/Application Support/Trae CN/ModularData/ai-agent/database.db","FILE_BASE_DIR":"/Users/qiaowenyan/Library/Application Support/Trae CN/ModularData/ai-agent/snapshot","CKG_PORT":"51000","CKG_USE_AHA_IPC":"true","ENABLE_IPC_SERVER":"true","AHA_IPC_SERVICE_NAME":"ai-agent","TRAE_RUNTIME":"local","TRAE_STATIC_CLIENT_TYPE":"ide","DISABLE_HYPERFETCH":"false","MAX_VM_DOWNLOAD_RETRY":"5"},"stdoutFilePath":"/Users/qiaowenyan/Library/Application Support/Trae CN/logs/20260505T153510/Modular/ai-agent_0_1777966510298_stdout.log","stderrFilePath":"/Users/qiaowenyan/Library/Application Support/Trae CN/logs/20260505T153510/Modular/ai-agent_0_1777966510298_stderr.log"}, options: {"defaultCkgFreePort":51000,"startCount":0,"useIpv6":false}
+[90m[main 2026-05-05T07:35:10.301Z][0m [ICubeProcessManager] doRequest, data: {"packet_type":"request","session_id":"","channel_id":"48e9cc46-1c5a-4be6-bb6b-7fe0c8e7dbc7","params":{"service":"healthcheck","method":"ping","data":"","common_params":{},"user_info":{"name":"","token":"","region":"","is_internal":false,"user_id":"","scope":""},"streamlined_common_params":{},"client_info":{"connect_session_id":""}}}
+[90m[main 2026-05-05T07:35:10.301Z][0m [ICubeProcessManager] ckg start options: {"name":"ckg","type":"lib","path":"/Applications/Trae CN.app/Contents/Resources/app/modules/ckg/binary/libckg.dylib","env":{"RUST_LOG":"warn","VSCODE_CRASH_REPORTER_PROCESS_TYPE":"extensionHost","SHELL":"/bin/bash","TERM":"dumb","TMPDIR":"/var/folders/cm/6ylbkfgs7w174k6m8_xkf4xh0000gn/T/","MallocNanoZone":"0","ORIGINAL_XDG_CURRENT_DESKTOP":"undefined","NO_COLOR":"1","LC_ALL":"C.UTF-8","USER":"qiaowenyan","COMMAND_MODE":"unix2003","SSH_AUTH_SOCK":"/private/tmp/com.apple.launchd.TUPBbSvjVZ/Listeners","__CF_USER_TEXT_ENCODING":"0x1F5:0x19:0x34","PAGER":"cat","PATH":"/Users/qiaowenyan/.local/bin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/Library/Apple/usr/bin:/Users/qiaowenyan/.codex/tmp/arg0/codex-arg0POznEM:/Users/qiaowenyan/.local/bin:/Users/qiaowenyan/.vscode/extensions/openai.chatgpt-26.429.30905-darwin-x64/bin/macos-x86_64","CODEX_THREAD_ID":"019df700-350f-7963-aaf4-48308c8c379e","__CFBundleIdentifier":"com.microsoft.VSCode","PWD":"/Users/qiaowenyan/Documents/workplace/clawtrae","VSCODE_HANDLES_UNCAUGHT_ERRORS":"true","VSCODE_ESM_ENTRYPOINT":"vs/workbench/api/node/extensionHostProcess","LANG":"C.UTF-8","XPC_FLAGS":"0x0","CODEX_CI":"1","XPC_SERVICE_NAME":"0","HOME":"/Users/qiaowenyan","SHLVL":"2","VSCODE_NLS_CONFIG":"{\"userLocale\":\"zh-cn\",\"osLocale\":\"zh-cn\",\"resolvedLanguage\":\"zh-cn\",\"defaultMessagesFile\":\"/Applications/Trae CN.app/Contents/Resources/app/out/nls.zh-cn.messages.json\",\"locale\":\"zh-cn\",\"availableLanguages\":{}}","GH_PAGER":"cat","LOGNAME":"qiaowenyan","LC_CTYPE":"C.UTF-8","VSCODE_CODE_CACHE_PATH":"/Users/qiaowenyan/Library/Application Support/Trae CN/CachedData/3a8e3517ea975b9df5cb385a6aca1a5622c423b2","VSCODE_IPC_HOOK":"/Users/qiaowenyan/Library/Application Support/Trae CN/1.10-main.sock","VSCODE_PID":"98762","GIT_PAGER":"cat","DEBUG":"release","VSCODE_CWD":"/","VSCODE_L10N_BUNDLE_LOCATION":"","CODEX_INTERNAL_ORIGINATOR_OVERRIDE":"codex_vscode","COLORTERM":"","_":"/usr/bin/nohup","TRAE_CONFIG_CHANNEL":"trae-cn-config-channel","ELECTRON_FORCE_IS_PACKAGED":"true","ICUBE_ENABLE_MARSCODE_NLS":"1","isArchMatched":"1","ICUBE_USE_IPV6":"false","ICUBE_PROXY_HOST":"127.0.0.1","ICUBE_ELECTRON_PATH":"/Applications/Trae CN.app/Contents/MacOS/Electron","ICUBE_CODEMAIN_SESSION":"40519f49-2f17-4f20-96a0-1324b0540311","ICUBE_MACHINE_ID":"580d41c023d68fc8fe882b80545dfa3215b9847573549acba4312ca328d4b8c8","ICUBE_BUILD_VERSION":"2.3.24299","ICUBE_QUALITY":"stable","ICUBE_BUILD_TIME":"2026-04-30T16:17:41.460Z","ICUBE_PROVIDER":"Yinli","ICUBE_APP_VERSION":"3.3.55","ICUBE_VSCODE_VERSION":"1.107.1","ICUBE_MANAGER_PID":"98762","AI_NATIVE_RUN_ENV":"ppe","CKG_PPE":"ppe_trae_seed_code_internal","CKG_CONFIG_JSON":"{\"port\":\"51000\",\"version_code\":2,\"storage_path\":\"/Users/qiaowenyan/Library/Application Support/Trae CN/ModularData/ckg_server\",\"local_embedding\":true,\"embedding_storage_type\":\"sqlite_vec\",\"app_id\":\"6eefa01c-1036-4c7e-9ca5-d891f63bfcd8\",\"limit_cpu\":1,\"source_product\":\"native_ide\"}"},"args":[],"stdoutFilePath":"/Users/qiaowenyan/Library/Application Support/Trae CN/logs/20260505T153510/Modular/ckg_0_1777966510298_stdout.log","stderrFilePath":"/Users/qiaowenyan/Library/Application Support/Trae CN/logs/20260505T153510/Modular/ckg_0_1777966510298_stderr.log"}, options: {"defaultCkgFreePort":51000,"startCount":0,"useIpv6":false}
+[90m[main 2026-05-05T07:35:10.302Z][0m [ICubeProcessManager] cue-server start options: {"name":"cueServer","type":"nodejs","path":"/Applications/Trae CN.app/Contents/Resources/app/extensions/ai-completion/resource/aiserver/cue.js","stdoutFilePath":"/Users/qiaowenyan/Library/Application Support/Trae CN/logs/20260505T153510/Modular/cue-server_0_1777966510298_stdout.log","stderrFilePath":"/Users/qiaowenyan/Library/Application Support/Trae CN/logs/20260505T153510/Modular/cue-server_0_1777966510298_stderr.log","env":{"RUST_LOG":"warn","VSCODE_CRASH_REPORTER_PROCESS_TYPE":"ai-server","SHELL":"/bin/bash","TERM":"dumb","TMPDIR":"/var/folders/cm/6ylbkfgs7w174k6m8_xkf4xh0000gn/T/","MallocNanoZone":"0","ORIGINAL_XDG_CURRENT_DESKTOP":"undefined","NO_COLOR":"1","LC_ALL":"C.UTF-8","USER":"qiaowenyan","COMMAND_MODE":"unix2003","SSH_AUTH_SOCK":"/private/tmp/com.apple.launchd.TUPBbSvjVZ/Listeners","__CF_USER_TEXT_ENCODING":"0x1F5:0x19:0x34","PAGER":"cat","PATH":"/Users/qiaowenyan/.local/bin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/Library/Apple/usr/bin:/Users/qiaowenyan/.codex/tmp/arg0/codex-arg0POznEM:/Users/qiaowenyan/.local/bin:/Users/qiaowenyan/.vscode/extensions/openai.chatgpt-26.429.30905-darwin-x64/bin/macos-x86_64","CODEX_THREAD_ID":"019df700-350f-7963-aaf4-48308c8c379e","__CFBundleIdentifier":"com.microsoft.VSCode","PWD":"/Users/qiaowenyan/Documents/workplace/clawtrae","VSCODE_HANDLES_UNCAUGHT_ERRORS":"true","VSCODE_ESM_ENTRYPOINT":"vs/workbench/api/node/extensionHostProcess","LANG":"C.UTF-8","XPC_FLAGS":"0x0","CODEX_CI":"1","XPC_SERVICE_NAME":"0","HOME":"/Users/qiaowenyan","SHLVL":"2","VSCODE_NLS_CONFIG":"{\"userLocale\":\"zh-cn\",\"osLocale\":\"zh-cn\",\"resolvedLanguage\":\"zh-cn\",\"defaultMessagesFile\":\"/Applications/Trae CN.app/Contents/Resources/app/out/nls.zh-cn.messages.json\",\"locale\":\"zh-cn\",\"availableLanguages\":{}}","GH_PAGER":"cat","LOGNAME":"qiaowenyan","LC_CTYPE":"C.UTF-8","VSCODE_CODE_CACHE_PATH":"/Users/qiaowenyan/Library/Application Support/Trae CN/CachedData/3a8e3517ea975b9df5cb385a6aca1a5622c423b2","VSCODE_IPC_HOOK":"/Users/qiaowenyan/Library/Application Support/Trae CN/1.10-main.sock","VSCODE_PID":"98762","GIT_PAGER":"cat","DEBUG":"release","VSCODE_CWD":"/","VSCODE_L10N_BUNDLE_LOCATION":"","CODEX_INTERNAL_ORIGINATOR_OVERRIDE":"codex_vscode","COLORTERM":"","_":"/usr/bin/nohup","TRAE_CONFIG_CHANNEL":"trae-cn-config-channel","ELECTRON_FORCE_IS_PACKAGED":"true","ICUBE_ENABLE_MARSCODE_NLS":"1","isArchMatched":"1","ICUBE_USE_IPV6":"false","ICUBE_PROXY_HOST":"127.0.0.1","ICUBE_ELECTRON_PATH":"/Applications/Trae CN.app/Contents/MacOS/Electron","ICUBE_CODEMAIN_SESSION":"40519f49-2f17-4f20-96a0-1324b0540311","ICUBE_MACHINE_ID":"580d41c023d68fc8fe882b80545dfa3215b9847573549acba4312ca328d4b8c8","ICUBE_BUILD_VERSION":"2.3.24299","ICUBE_QUALITY":"stable","ICUBE_BUILD_TIME":"2026-04-30T16:17:41.460Z","ICUBE_PROVIDER":"Yinli","ICUBE_APP_VERSION":"3.3.55","ICUBE_VSCODE_VERSION":"1.107.1","ENABLE_TREE_SITTER_AUTO_GC":"true"},"args":["--use-electron-aha-ipc=true"]}, options: {"defaultCkgFreePort":51000,"startCount":0,"useIpv6":false}
+[90m[main 2026-05-05T07:35:10.304Z][0m [ICubeProcessManager] cue-server ping request sent
+[90m[main 2026-05-05T07:35:10.304Z][0m [AhaRpcClient] ahaIpc connect serverName: cueServer ConnectionImpl {
+  _events: [Object: null prototype] {},
+  _eventsCount: 0,
+  _maxListeners: undefined,
+  [Symbol(shapeMode)]: false,
+  [Symbol(kCapture)]: false
+}
+[90m[main 2026-05-05T07:35:10.316Z][0m [ICubeProcessManager] ai-agent process spawned, pid: 98772
+[90m[main 2026-05-05T07:35:10.317Z][0m [ICubeProcessManager] ckg process spawned, pid: 98773
+[90m[main 2026-05-05T07:35:10.317Z][0m [ICubeProcessManager] ckg process pid is 98773, set enableCkgAhaRequest to true
+[90m[main 2026-05-05T07:35:10.318Z][0m [ICubeProcessManager] cue-server process spawned, pid: 98774
+[90m[main 2026-05-05T07:35:10.318Z][0m [ICubeProcessManager] cue-server process pid is 98774, set isSingletonCueServer to true
+[91m[main 2026-05-05T07:35:10.333Z][0m [ICubeProcessManager] ckg process health check failed: Error: connect ECONNREFUSED 127.0.0.1:51000
+[90m[main 2026-05-05T07:35:10.341Z][0m [UserStorage] successfully parsed userInfo {
+  userId: '3792692740103075',
+  source: 'base64',
+  hasToken: true,
+  productCode: 'TRAE'
+}
+[90m[main 2026-05-05T07:35:10.342Z][0m [MainICubeAuthWatchManagementService] reconcileCheckTimer shouldRunTimer: true , authCheckIntervalMs 600000
+[90m[main 2026-05-05T07:35:10.343Z][0m [TokenManager] JWT token refresh is disabled
+[90m[main 2026-05-05T07:35:10.343Z][0m [updateUserInfo] {
+  token: '******',
+  refreshToken: '******',
+  expiredAt: '2026-05-19T01:21:13.481Z',
+  refreshExpiredAt: '2026-11-01T01:21:13.481Z',
+  tokenReleaseAt: '2026-05-05T01:21:16.762Z',
+  userId: '3792692740103075',
+  host: 'https://api.trae.com.cn',
+  userRegion: { region: 'CN', _aiRegion: 'CN' },
+  account: {
+    username: '******',
+    iss: '',
+    iat: 0,
+    organization: '',
+    work_country: '',
+    email: '******',
+    avatar_url: '******',
+    description: '',
+    scope: '******',
+    loginScope: 'trae',
+    nonPlainTextMobile: '185******62',
+    storeCountryCode: '',
+    storeCountrySrc: '',
+    storeRegion: 'CN',
+    userTag: 'cn'
+  }
+}
+[90m[main 2026-05-05T07:35:10.344Z][0m [NetworkProxy] Not a business user, clearing proxy
+[90m[main 2026-05-05T07:35:10.344Z][0m [MainICubeAuthManagementService] registerListeners
+[90m[main 2026-05-05T07:35:10.344Z][0m [fetch entitlement serverData] is pending and return existing request
+[90m[main 2026-05-05T07:35:10.344Z][0m [Startup] check setup state DONE
+[90m[main 2026-05-05T07:35:10.348Z][0m getStoreRegion { countryCode: '', countryCodeSrc: '', region: 'CN' }
+[91m[main 2026-05-05T07:35:10.379Z][0m [storage main] getWorkspaceStorageFolderMeta(): Unable to create workspace storage metadata due to Error: ENOENT: no such file or directory, open '/Users/qiaowenyan/Library/Application Support/Trae CN/User/workspaceStorage/eeccf37ddb4dcd4a06a2140594155d1c/workspace.json'
+[90m[main 2026-05-05T07:35:10.440Z][0m [app] web-contents-created type: window id: 1 url: 
+[90m[main 2026-05-05T07:35:10.456Z][0m lifecycle (main): phase changed (value: 3)
+[90m[main 2026-05-05T07:35:10.599Z][0m [UserStorage] successfully parsed userTag { userId: '3792692740103075', hasUserTag: true, productCode: 'TRAE' }
+[90m[main 2026-05-05T07:35:10.607Z][0m [UserStorage] successfully parsed userInfo {
+  userId: '3792692740103075',
+  source: 'base64',
+  hasToken: true,
+  productCode: 'TRAE'
+}
+[90m[main 2026-05-05T07:35:10.637Z][0m [ElectronAhaIpcServer] handleConnection RecvConnection {
+  _events: [Object: null prototype] {},
+  _eventsCount: 0,
+  _maxListeners: undefined,
+  [Symbol(shapeMode)]: false,
+  [Symbol(kCapture)]: false
+}
+[90m[main 2026-05-05T07:35:10.638Z][0m [AhaIpcServer] ElectronAhaIpcServer handleConnection
+[90m[main 2026-05-05T07:35:10.638Z][0m [AhaIpcServer] ElectronAhaIpcServer handleRequest [0] BootService.getBootConfig undefined
+[90m[main 2026-05-05T07:35:10.649Z][0m ICUBE:update#isPackaged = true, version = 1.107.1, name = Trae CN
+[90m[main 2026-05-05T07:35:10.649Z][0m [ICDRS] (init) resolve remote_device_id: 3631039603808532
+[90m[main 2026-05-05T07:35:10.649Z][0m [ICDRS] (init) initialization done, device_id: 3631039603808532, local_device_id: aha-584cdcc87c1c2e7a3a7e5cc2c9b6851a, remote_device_id: 3631039603808532
+[90m[main 2026-05-05T07:35:10.654Z][0m [UserStorage] successfully stored userInfo { userId: '3792692740103075', hasToken: true, productCode: 'TRAE' }
+[90m[main 2026-05-05T07:35:10.733Z][0m update#initialize: region = CN, deviceId = 580d41c023d68fc8fe882b80545dfa3215b9847573549acba4312ca328d4b8c8, quality = stable
+[90m[main 2026-05-05T07:35:11.044Z][0m [ElectronAhaIpcServer] handleConnection RecvConnection {
+  _events: [Object: null prototype] {},
+  _eventsCount: 0,
+  _maxListeners: undefined,
+  [Symbol(shapeMode)]: false,
+  [Symbol(kCapture)]: false
+}
+[90m[main 2026-05-05T07:35:11.044Z][0m [AhaIpcServer] ElectronAhaIpcServer handleConnection
+[90m[main 2026-05-05T07:35:11.045Z][0m [AhaIpcServer] ElectronAhaIpcServer handleRequest [0] BootService.getBootConfig undefined
+[90m[main 2026-05-05T07:35:11.045Z][0m [AhaIpcServer] ElectronAhaIpcServer handleRequest [1] BootService.getBootConfig undefined
+[90m[main 2026-05-05T07:35:11.088Z][0m [ElectronAhaIpcServer] handleConnection RecvConnection {
+  _events: [Object: null prototype] {},
+  _eventsCount: 0,
+  _maxListeners: undefined,
+  [Symbol(shapeMode)]: false,
+  [Symbol(kCapture)]: false
+}
+[90m[main 2026-05-05T07:35:11.089Z][0m [AhaIpcServer] ElectronAhaIpcServer handleConnection
+[90m[main 2026-05-05T07:35:11.089Z][0m [AhaIpcServer] ElectronAhaIpcServer handleRequest [0] BootService.getBootConfig 
+[90m[main 2026-05-05T07:35:11.358Z][0m [AhaRpcClient] ahaIpc request timeout
+[90m[main 2026-05-05T07:35:11.420Z][0m ttnet fetch request https://api.trae.com.cn/icube/api/v1/native/config/query?mid=580d41c023d68fc8fe882b80545dfa3215b9847573549acba4312ca328d4b8c8&did=3631039603808532&uid=3792692740103075&userRegion=CN&packageType=stable_cn&productCode=TRAE&platform=Mac&branch=release_desktop_yoma_cn&arch=x64&tenant=marscode&appVersion=3.3.55&buildVersion=2.3.24299&traeVersionCode=20250325
+[90m[main 2026-05-05T07:35:11.421Z][0m ttnet fetch request https://api.trae.com.cn/icube/api/v1/user
+[90m[main 2026-05-05T07:35:11.421Z][0m ttnet fetch request https://api.trae.com.cn/trae/api/v1/pay/ide_user_pay_status
+[90m[main 2026-05-05T07:35:11.422Z][0m ttnet fetch request https://api.trae.com.cn/icube/api/v1/user
+[90m[main 2026-05-05T07:35:11.422Z][0m [AhaIpcServer] ElectronAhaIpcServer handleRequest [0] BootService.getBootConfig success hasResult: true duration: 784ms
+[90m[main 2026-05-05T07:35:11.423Z][0m tron checker branch is set to release_desktop_yoma_cn
+[90m[main 2026-05-05T07:35:11.423Z][0m [AhaIpcServer] ElectronAhaIpcServer handleRequest [0] BootService.getBootConfig success hasResult: true duration: 378ms
+[90m[main 2026-05-05T07:35:11.423Z][0m [AhaIpcServer] ElectronAhaIpcServer handleRequest [1] BootService.getBootConfig success hasResult: true duration: 378ms
+[90m[main 2026-05-05T07:35:11.423Z][0m [AhaIpcServer] ElectronAhaIpcServer handleRequest [0] BootService.getBootConfig success hasResult: true duration: 334ms
+[90m[main 2026-05-05T07:35:11.424Z][0m update#setState idle { type: 'idle', updateType: 1, error: undefined }
+[90m[main 2026-05-05T07:35:11.424Z][0m ICUBE:update scheduleCheckForUpdates, updateInterval -> 60
+[90m[main 2026-05-05T07:35:11.424Z][0m getStoreRegion { countryCode: '', countryCodeSrc: '', region: 'CN' }
+[90m[main 2026-05-05T07:35:11.426Z][0m [MainICubeAuthManagementService] verify strict token already run
+[90m[main 2026-05-05T07:35:11.428Z][0m [icubeEventReportSerice] register slardar clientType instanceId---- slardar trae_cn
+[Logsdk] [trace] initialized success with options {
+  logLevel: 'verbose',
+  retry: 5,
+  disable_auto_pv: true,
+  enable_ttwebid: true,
+  cross_subdomain: true,
+  verifyHost: 'https://mcs.bytedance.net',
+  debugHost: 'https://data.bytedance.net',
+  appId: 711126,
+  libraDomain: 'https://abtestvm.bytedance.com',
+  channelDomain: 'https://mcs.zijieapi.com',
+  supportChangeAppId: false,
+  engine: 'tea',
+  app_id: 711126,
+  transport: [AsyncFunction: UZ] {
+    [length]: 2,
+    [name]: 'UZ',
+    [Symbol(Symbol.toStringTag)]: 'AsyncFunction'
+  },
+  channel_domain: 'https://mcs.zijieapi.com',
+  ab_channel_domain: 'https://abtestvm.bytedance.com',
+  abServiceOrigin: 'https://abtestvm.bytedance.com',
+  enable_ab_test: true,
+  clientType: 'tea',
+  event_verify_url: undefined,
+  report_time: 1000,
+  max_report: 20
+}
+[Logsdk] [trace] initialized sdk version '3.0.10'
+[Logsdk.http] [trace] http-plugin version 4.0.9
+[Logsdk] [trace] Plugin http installed
+[Logsdk] [trace] Re-configure header with {
+  app_id: 711126,
+  app_version: '3.3.55',
+  os_name: 'mac',
+  os_version: 'macOS 15.7.4',
+  device_model: 'MacBookPro15,2',
+  platform: 'electron',
+  language: 'zh-cn',
+  app_language: 'en'
+}
+[Logsdk] [trace] Re-configure user with {
+  user_unique_id: '3631039603808532',
+  user_id: '3792692740103075',
+  device_id: '3631039603808532',
+  user_is_login: true
+}
+[90m[main 2026-05-05T07:35:11.430Z][0m [icubeEventReportSerice] register tea clientType app_id---- tea 711126
+[Logsdk] [trace] report appid with 711126
+[Logsdk] [trace] Composed event {
+  id: 'ahme91ngd08',
+  originatedBy: 'logsdk',
+  createdAt: 1777966511432,
+  event: {
+    server_time: 1777966512,
+    caller: '',
+    user: {
+      user_unique_id: '3631039603808532',
+      user_id: '3792692740103075',
+      device_id: '3631039603808532',
+      user_is_login: true
+    },
+    header: {
+      custom: '{"icube_uid":"3792692740103075","user_id":"3792692740103075","biz_user_id":"3792692740103075","user_is_login":true,"user_unique_id":"3631039603808532","device_id":"3631039603808532","local_device_id":"aha-584cdcc87c1c2e7a3a7e5cc2c9b6851a","is_special_uuid":false,"machine_id":"580d41c023d68fc8fe882b80545dfa3215b9847573549acba4312ca328d4b8c8","arch":"x64","system":"darwin","scope":"marscode","organization":"","build_version":"2.3.24299","vscode_version":"1.107.1","tenant":"marscode","region":"CN","aiRegion":"CN","quality":"stable","build_time":"2026-04-30T16:17:41.460Z","icube_main_uid":"1dbc3816-59d8-465f-99f8-ac49cfa2bcbe","app_version":"3.3.55","os_name":"mac","os_version":"macOS 15.7.4","os_release":"15.7.4","platform":"electron","device_model":"MacBookPro15,2","device_manufacturer":"Apple Inc.","cpu":"Intel","cpu_brand":"Intel(R) Core(TM) i7-8559U CPU","cpu_speed":2.7,"memory":17179869184,"language":"zh-cn","app_language":"en","identity":"0","identity_str":"Free","is_freshman":"0","channel_name":"common","process_type":0,"privacy_mode":"off","aha_version":"39.2.7-release.1.32.2","is_arch_matched":"1","store_country_code":"","store_country_code_src":"","store_region":"CN","product_code":"TRAE"}',
+      app_id: 711126,
+      platform: 'electron',
+      os_name: 'mac',
+      tz_offset: -28800,
+      sdk_version: '3.0.10',
+      app_version: '3.3.55',
+      os_version: 'macOS 15.7.4',
+      device_model: 'MacBookPro15,2',
+      language: 'zh-cn',
+      app_language: 'en'
+    },
+    events: [
+      {
+        event: 'update_update_mode',
+        params: '{"updateMode":"default"}',
+        time: 1777966512,
+        _staging_flag: undefined
+      },
+      [length]: 1
+    ]
+  }
+}
+[Logsdk.http] [trace] with channel domain https://mcs.zijieapi.com
+[Logsdk.http] [trace] new sent events [ 'ahme91ngd08', [length]: 1 ] result undefined
+[Logsdk.http] [trace] queue drained, last sent 1
+[90m[main 2026-05-05T07:35:11.462Z][0m [UserStorage] successfully parsed userInfo {
+  userId: '3792692740103075',
+  source: 'base64',
+  hasToken: true,
+  productCode: 'TRAE'
+}
+[90m[main 2026-05-05T07:35:11.463Z][0m [AhaIpcServer] broadcast new event event:BootService.onDidBootConfigChanged
+[BootService] broadcastToAllCodeWindows, channel: vscode:main::sandbox-boot-config-change windowCount: 1
+[BootService] sending to windowId: 1
+[90m[main 2026-05-05T07:35:11.463Z][0m enter node enviroment
+[90m[main 2026-05-05T07:35:11.478Z][0m [AhaIpcServer] ElectronAhaIpcServer handleRequest [1] DynamicConfigService.getConfigDataByKey iCubeApp.ckg.trae
+[90m[main 2026-05-05T07:35:11.478Z][0m [AhaIpcServer] ElectronAhaIpcServer handleRequest [1] DynamicConfigService.getConfigDataByKey success hasResult: true duration: 0ms
+[90m[main 2026-05-05T07:35:11.489Z][0m [AhaIpcServer] ElectronAhaIpcServer handleRequest [2] BootService.getBootConfig 
+[90m[main 2026-05-05T07:35:11.489Z][0m [AhaIpcServer] ElectronAhaIpcServer handleRequest [2] BootService.getBootConfig success hasResult: true duration: 0ms
+[90m[main 2026-05-05T07:35:11.492Z][0m [AhaIpcServer] ElectronAhaIpcServer handleRequest [3] DynamicConfigService.getConfigDataByKey iCubeApp.ckg.trae
+[90m[main 2026-05-05T07:35:11.492Z][0m [AhaIpcServer] ElectronAhaIpcServer handleRequest [3] DynamicConfigService.getConfigDataByKey success hasResult: true duration: 0ms
+[90m[main 2026-05-05T07:35:11.517Z][0m [MainICubeAuthManagementService] invoke getUserInfo from codeWindow %s 1
+[90m[main 2026-05-05T07:35:11.517Z][0m ttnet fetch request https://api.trae.com.cn/icube/api/v1/native/config/query?mid=580d41c023d68fc8fe882b80545dfa3215b9847573549acba4312ca328d4b8c8&did=3631039603808532&uid=3792692740103075&userRegion=CN&packageType=stable_cn&productCode=TRAE&platform=Mac&branch=release_desktop_yoma_cn&arch=x64&tenant=marscode&appVersion=3.3.55&buildVersion=2.3.24299&traeVersionCode=20250325
+[90m[main 2026-05-05T07:35:11.518Z][0m getStoreRegion { countryCode: '', countryCodeSrc: '', region: 'CN' }
+[90m[main 2026-05-05T07:35:11.522Z][0m [UserStorage] successfully parsed userInfo {
+  userId: '3792692740103075',
+  source: 'base64',
+  hasToken: true,
+  productCode: 'TRAE'
+}
+[90m[main 2026-05-05T07:35:11.537Z][0m ttnet fetch response https://api.trae.com.cn/icube/api/v1/native/config/query?mid=580d41c023d68fc8fe882b80545dfa3215b9847573549acba4312ca328d4b8c8&did=3631039603808532&uid=3792692740103075&userRegion=CN&packageType=stable_cn&productCode=TRAE&platform=Mac&branch=release_desktop_yoma_cn&arch=x64&tenant=marscode&appVersion=3.3.55&buildVersion=2.3.24299&traeVersionCode=20250325 200 OK
+[90m[main 2026-05-05T07:35:11.546Z][0m [AhaIpcServer] broadcast new event event:DynamicConfigService.onDidUpdateConfig
+[90m[main 2026-05-05T07:35:11.547Z][0m [MainICubeAuthWatchManagementService] reconcileCheckTimer shouldRunTimer: true , authCheckIntervalMs 600000
+[90m[main 2026-05-05T07:35:11.550Z][0m ttnet fetch response https://api.trae.com.cn/icube/api/v1/native/config/query?mid=580d41c023d68fc8fe882b80545dfa3215b9847573549acba4312ca328d4b8c8&did=3631039603808532&uid=3792692740103075&userRegion=CN&packageType=stable_cn&productCode=TRAE&platform=Mac&branch=release_desktop_yoma_cn&arch=x64&tenant=marscode&appVersion=3.3.55&buildVersion=2.3.24299&traeVersionCode=20250325 200 OK
+[90m[main 2026-05-05T07:35:11.551Z][0m [AhaIpcServer] broadcast new event event:DynamicConfigService.onDidUpdateConfig
+[90m[main 2026-05-05T07:35:11.553Z][0m [MainICubeAuthWatchManagementService] reconcileCheckTimer shouldRunTimer: true , authCheckIntervalMs 600000
+[90m[main 2026-05-05T07:35:11.556Z][0m ttnet fetch response https://api.trae.com.cn/icube/api/v1/user 200 OK
+[90m[main 2026-05-05T07:35:11.561Z][0m ttnet fetch response https://api.trae.com.cn/trae/api/v1/pay/ide_user_pay_status 200 OK
+[90m[main 2026-05-05T07:35:11.569Z][0m ttnet fetch response https://api.trae.com.cn/icube/api/v1/user 200 OK
+[90m[main 2026-05-05T07:35:11.696Z][0m [ICubeProcessManager] doRequest, response: {"message":"success","code":0,"data":{"message":"pong"}}
+[90m[main 2026-05-05T07:35:11.696Z][0m [ICubeProcessManager] ai-agent process health check succeeded
+[90m[main 2026-05-05T07:35:11.696Z][0m [ICubeProcessManager] ai-agent process is healthy and ready
+[90m[main 2026-05-05T07:35:11.987Z][0m [Main] Create shared process
+[90m[main 2026-05-05T07:35:12.004Z][0m getStoreRegion { countryCode: '', countryCodeSrc: '', region: 'CN' }
+[90m[main 2026-05-05T07:35:12.008Z][0m [getUserInfo] request {
+  headers: {
+    'Content-Type': 'application/json',
+    'x-cloudide-token': '******',
+    'x-tt-env': 'ppe_trae_seed_code_internal',
+    'x-use-ppe': '1'
+  }
+} https://api.trae.com.cn/cloudide/api/v3/trae/GetUserInfo {}
+[90m[main 2026-05-05T07:35:12.282Z][0m [getUserInfo] response success {
+  ResponseMetadata: {
+    RequestId: '',
+    TraceID: '00000000000000000000000000000000',
+    Action: '',
+    Version: '',
+    Source: '',
+    Service: '',
+    Region: '',
+    WID: null,
+    OID: null
+  },
+  Result: {
+    ScreenName: '用户4397758888',
+    Gender: '0',
+    AvatarUrl: 'https://p26-passport.byteacctimg.com/img/user-avatar/assets/07379797ec877fdfe297071c64652ded_192_192.png~128x128.image',
+    UserID: '3792692740103075',
+    Description: '',
+    TenantID: '7o2d894p7dr0o4',
+    RegisterTime: '2026-04-29T11:22:55.382+08:00',
+    LastLoginTime: '2026-05-05T09:21:13.288+08:00',
+    LastLoginType: 'sms',
+    Region: 'CN',
+    AIRegion: 'CN',
+    NonPlainTextEmail: '',
+    NonPlainTextMobile: '185******62'
+  }
+}
+[90m[main 2026-05-05T07:35:12.335Z][0m [ICubeProcessManager] ckg process health check succeeded
+[90m[main 2026-05-05T07:35:12.335Z][0m [ICubeProcessManager] ckg process is healthy and ready
+[91m[main 2026-05-05T07:35:12.576Z][0m [SharedProcess] stderr: (node:98791) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `Trae CN Helper --trace-deprecation ...` to show where the warning was created)
+
+[90m[main 2026-05-05T07:35:12.670Z][0m [Main] [SharedProcess] IPC ready
+[90m[main 2026-05-05T07:35:12.670Z][0m Main->SharedProcess#connect: connection established
+[90m[main 2026-05-05T07:35:12.671Z][0m [GitBlameMainService] Shared process channel set
+[90m[main 2026-05-05T07:35:12.734Z][0m getStoreRegion { countryCode: '', countryCodeSrc: '', region: 'CN' }
+[90m[main 2026-05-05T07:35:12.739Z][0m [UserStorage] successfully parsed userInfo {
+  userId: '3792692740103075',
+  source: 'base64',
+  hasToken: true,
+  productCode: 'TRAE'
+}
+[90m[main 2026-05-05T07:35:12.786Z][0m getStoreRegion { countryCode: '', countryCodeSrc: '', region: 'CN' }
+[90m[main 2026-05-05T07:35:12.795Z][0m [UserStorage] successfully parsed userInfo {
+  userId: '3792692740103075',
+  source: 'base64',
+  hasToken: true,
+  productCode: 'TRAE'
+}
+[90m[main 2026-05-05T07:35:12.973Z][0m lifecycle (main): phase changed (value: 4)
+[90m[main 2026-05-05T07:35:12.974Z][0m [AutoProfiler] autoProfile config value: default
+[90m[main 2026-05-05T07:35:12.974Z][0m [MainICubeAuthManagementService] verify strict token already run
+[90m[main 2026-05-05T07:35:12.974Z][0m [AutoProfiler] process memory auto profiler config value: default
+[90m[main 2026-05-05T07:35:13.036Z][0m [AhaIpcServer] ElectronAhaIpcServer handleRequest [4] DynamicConfigService.getConfigDataByKey iCubeApp.ckg.trae
+[90m[main 2026-05-05T07:35:13.036Z][0m [AhaIpcServer] ElectronAhaIpcServer handleRequest [4] DynamicConfigService.getConfigDataByKey success hasResult: true duration: 0ms
+[90m[main 2026-05-05T07:35:13.037Z][0m [AhaIpcServer] ElectronAhaIpcServer handleRequest [5] DynamicConfigService.getConfigDataByKey iCubeApp.ckg.trae
+[90m[main 2026-05-05T07:35:13.037Z][0m [AhaIpcServer] ElectronAhaIpcServer handleRequest [5] DynamicConfigService.getConfigDataByKey success hasResult: true duration: 0ms
+[90m[main 2026-05-05T07:35:13.951Z][0m [TokenManager] setJwtTokenEnabled: false
+[90m[main 2026-05-05T07:35:14.465Z][0m [AhaIpcServer] broadcast new event event:DynamicConfigService.onDidUpdateConfig
+[90m[main 2026-05-05T07:35:14.471Z][0m [MainICubeAuthWatchManagementService] reconcileCheckTimer shouldRunTimer: true , authCheckIntervalMs 600000
+[90m[main 2026-05-05T07:35:14.936Z][0m getInstalledKeybindExtension
+[90m[main 2026-05-05T07:35:14.958Z][0m [DiagnosisCoordinator] feature state synced: initialized=true
+[91m[main 2026-05-05T07:35:15.307Z][0m [ICubeProcessManager] cue-server ping failed Error: response_timeout
+    at Timeout._onTimeout (file:///Applications/Trae%20CN.app/Contents/Resources/app/out/main.js:215:15089)
+    at listOnTimeout (node:internal/timers:588:17)
+    at process.processTimers (node:internal/timers:523:7)
+[AbstractNetworkChecker] setValue: isFirstSet=true, isChange=true, suppressFirstEvent=true, value=false, cachedValue=undefined
+[AbstractNetworkChecker] suppressing first event
+[90m[main 2026-05-05T07:35:15.715Z][0m [UserStorage] successfully parsed userInfo {
+  userId: '3792692740103075',
+  source: 'base64',
+  hasToken: true,
+  productCode: 'TRAE'
+}

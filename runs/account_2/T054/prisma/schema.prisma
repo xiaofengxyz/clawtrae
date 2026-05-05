@@ -1,0 +1,191 @@
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+enum BillingCycle {
+  MONTHLY
+  YEARLY
+}
+
+enum PlanStatus {
+  ACTIVE
+  INACTIVE
+  DEPRECATED
+}
+
+enum SubscriptionStatus {
+  ACTIVE
+  CANCELLED
+  EXPIRED
+  SUSPENDED
+}
+
+enum UsageEventType {
+  API_CALL
+  STORAGE
+  BANDWIDTH
+  USER_ADD
+  FEATURE_ACCESS
+}
+
+enum BillStatus {
+  DRAFT
+  PENDING
+  PAID
+  OVERDUE
+  CANCELLED
+}
+
+enum AlertType {
+  USAGE_80_PERCENT
+  USAGE_100_PERCENT
+  OVER_LIMIT
+  BILL_DUE_SOON
+  BILL_OVERDUE
+}
+
+enum AlertStatus {
+  ACTIVE
+  ACKNOWLEDGED
+  RESOLVED
+}
+
+model Tenant {
+  id          String    @id @default(cuid())
+  name        String
+  email       String?   @unique
+  phone       String?
+  industry    String?
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+  
+  subscriptions Subscription[]
+  usageEvents   UsageEvent[]
+  bills         Bill[]
+  alerts        Alert[]
+  
+  @@index([createdAt])
+}
+
+model Plan {
+  id           String       @id @default(cuid())
+  name         String
+  description  String?
+  basePrice    Decimal      @db.Decimal(10, 2)
+  billingCycle BillingCycle @default(MONTHLY)
+  status       PlanStatus   @default(ACTIVE)
+  sortOrder    Int          @default(0)
+  isPublic     Boolean      @default(true)
+  createdAt    DateTime     @default(now())
+  updatedAt    DateTime     @updatedAt
+  
+  benefits      Benefit[]
+  subscriptions Subscription[]
+  
+  @@index([status, sortOrder])
+}
+
+model Benefit {
+  id          String  @id @default(cuid())
+  planId      String
+  type        String
+  name        String
+  description String?
+  limit       Int?
+  isUnlimited Boolean @default(false)
+  sortOrder   Int     @default(0)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  
+  plan        Plan   @relation(fields: [planId], references: [id], onDelete: Cascade)
+  
+  @@unique([planId, type])
+  @@index([planId])
+}
+
+model Subscription {
+  id           String             @id @default(cuid())
+  tenantId     String
+  planId       String
+  status       SubscriptionStatus @default(ACTIVE)
+  startDate    DateTime
+  endDate      DateTime?
+  nextBillingDate DateTime?
+  lastBillingDate DateTime?
+  createdAt    DateTime           @default(now())
+  updatedAt    DateTime           @updatedAt
+  
+  tenant      Tenant  @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+  plan        Plan    @relation(fields: [planId], references: [id], onDelete: Restrict)
+  
+  @@index([tenantId, status])
+  @@index([planId])
+}
+
+model UsageEvent {
+  id        String          @id @default(cuid())
+  tenantId  String
+  eventType UsageEventType
+  quantity  Int             @default(1)
+  unit      String?
+  metadata  Json?
+  timestamp DateTime        @default(now())
+  createdAt DateTime        @default(now())
+  
+  tenant    Tenant         @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+  
+  @@index([tenantId, eventType, timestamp])
+  @@index([timestamp])
+}
+
+model Bill {
+  id            String     @id @default(cuid())
+  tenantId      String
+  subscriptionId String?
+  amount        Decimal    @db.Decimal(10, 2)
+  status        BillStatus @default(DRAFT)
+  dueDate       DateTime?
+  paidAt        DateTime?
+  billingPeriodStart DateTime?
+  billingPeriodEnd   DateTime?
+  items         Json?
+  notes         String?
+  createdAt     DateTime   @default(now())
+  updatedAt     DateTime   @updatedAt
+  
+  tenant  Tenant @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+  
+  @@index([tenantId, status])
+  @@index([status, dueDate])
+}
+
+model Alert {
+  id         String       @id @default(cuid())
+  tenantId   String
+  type       AlertType
+  title      String
+  message    String
+  status     AlertStatus  @default(ACTIVE)
+  severity   String?
+  metadata   Json?
+  acknowledgedAt DateTime?
+  resolvedAt   DateTime?
+  createdAt  DateTime     @default(now())
+  updatedAt  DateTime     @updatedAt
+  
+  tenant  Tenant @relation(fields: [tenantId], references: [id], onDelete: Cascade)
+  
+  @@index([tenantId, status, createdAt])
+  @@index([type, status])
+}
+
+model Item {
+  id        String   @id @default(cuid())
+  name      String
+  createdAt DateTime @default(now())
+}

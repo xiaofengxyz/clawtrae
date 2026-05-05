@@ -1,0 +1,49 @@
+{
+  "timestamp": "20260505-150420",
+  "backup_dir": "/Users/qiaowenyan/Documents/workplace/clawtrae/out/trae_marking/backups/account_2_replan_20260505-150420",
+  "account": "account_2",
+  "protected_rows": 9,
+  "replanned_task_range": "T054-T100",
+  "replanned_rows": 141,
+  "account_rows_total": 150,
+  "round_count_distribution_future": {
+    "3": 23,
+    "2": 14,
+    "5": 4,
+    "4": 6
+  },
+  "round_count_distribution_account_2": {
+    "3": 26,
+    "2": 14,
+    "5": 4,
+    "4": 6
+  },
+  "future_project_seed_distribution": {
+    "next-prisma-saas": 35,
+    "fastapi-risk-engine": 33,
+    "react-finance-grid": 38,
+    "vue-inventory-admin": 35
+  },
+  "account_2_project_seeds_total": [
+    "fastapi-risk-engine",
+    "next-prisma-saas",
+    "numpy-simulation",
+    "react-finance-grid",
+    "vue-inventory-admin"
+  ],
+  "future_task_type_distribution": {
+    "Feature 迭代": 20,
+    "Bug 修复": 57,
+    "代码测试": 30,
+    "代码重构": 15,
+    "工程化": 10,
+    "代码理解": 5,
+    "0-1 代码生成": 4
+  },
+  "future_business_domain_distribution": {
+    "全栈 Web 应用": 35,
+    "纯后端 API 服务": 33,
+    "Web 前端": 73
+  },
+  "next_row": "T054:round_1"
+}

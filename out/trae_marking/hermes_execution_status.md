@@ -1,24 +1,24 @@
 # Hermes Execution Status
 
-Last updated: 2026-05-05T12:37:57+08:00
+Last updated: 2026-05-05T14:24:45+08:00
 
 ## Account 2 Current Pointer
 
 - Separate live log: `out/trae_marking/hermes_account_2_execution_status.md`.
-- `account_2` is active at `T051:round_3` in the existing `runs/account_2/T051` Trae window.
-- Ledger progress is `2/150` rows filled. `T051/round_1` is `未完成`/`不满意`; `T051/round_2` is `完成`/`满意`.
-- The exact `T051/round_3` CSV prompt was sent at 2026-05-05 12:23 CST. Do not resend it.
-- Current round status: real-signature, certificate-rotation, and online-callback tests have passed after Trae fixes. Boundary validation is still active with 3 failures under investigation by Trae. No row should be written until Trae finishes and the real current-round Session ID is copied.
+- `account_2` has completed `T051` rounds 1-3, `T052` rounds 1-3, and `T053` rounds 1-3; active row is `T054:round_1` in fresh `runs/account_2/T054` window.
+- Ledger progress is `9/150` rows filled. `T051/round_1` and `T052/round_3` are `未完成`/`不满意`; the other completed rows are `完成`/`满意`.
+- `T054/round_1` pre-send snapshot is `runs/_snapshots/account_2/T054_20260505-142437_round_1_before_send`; TraeClaw status reports title `T054`, debug port `9333`, composer/send ready.
+- Current account_2 action: send the exact `T054/round_1` CSV prompt, handle confirmations/permissions, then copy only the real Builder-avatar Session ID when Trae finishes.
 
 ## Current Objective
 
-- Monitor in-progress `account_1/T008/round_2` in the same T008 Trae window.
+- Continue `account_2` only, starting with `T054/round_1` in a fresh T054 Trae window.
 - Do not use TraeClaw internal UUIDs as Trae Session IDs.
 - Do not submit or document a row unless the real Trae answer exists and the row is updated with a valid Session ID or marked manual pending.
 
 ## Current State
 
-- `account_1` ledger is 22/150 filled; first actionable row is `T008:round_2`.
+- Primary ledger for this run is `account_2`, currently `9/150` filled; first actionable row is `T054:round_1`.
 - No manual Session ID backlog is recorded.
 - `validate --account account_1` passes with no issues.
 - T004 rounds 1-3, T005 rounds 1-3, T006 rounds 1-3, and T007 rounds 1-3 are complete.
@@ -178,10 +178,10 @@ Last updated: 2026-05-05T12:37:57+08:00
 
 ## Next Action
 
-- Monitor `account_1/T015/round_3` in the same T015 Trae window while it installs dependencies and runs validation. The exact prompt has already been accepted; do not resend while this attempt has a live task card.
-- Watch for current-task file confirmations and long-running test/dev commands. If Trae loops or stalls without useful progress, interrupt and handle as a retry or process issue according to whether a real Trae answer exists.
-- After completion, copy the real Session ID from the current round `SOLO Coder` avatar before writing the row. Reject TraeClaw UUIDs and stale IDs from previous tasks.
-- Hermes is still not reliable enough for fully unattended execution in this run: previous attempts stalled before useful tool actions or mishandled Session ID timing. Prefer deterministic operator flow with active monitoring unless Hermes is restarted and verified against real Session ID capture.
+- Send the exact `account_2/T054/round_1` CSV prompt in the fresh T054 Trae window.
+- Watch for current-task file confirmations, permissions, clarifications, and long-running validation commands. If Trae/IDE/network fails before a valid answer exists, treat it as a retry, not a submission row.
+- After completion, copy the real Session ID from the current round Builder avatar before writing the row. Reject TraeClaw UUIDs and stale IDs from previous tasks.
+- Hermes remains under operator supervision for this run because prior unattended attempts mishandled Session ID timing; the separate account_2 log is the source of detailed recovery state.
 
 ## Recovery Rules
 
@@ -199,3 +199,17 @@ Last updated: 2026-05-05T12:37:57+08:00
 - 2026-05-05 11:48 CST: First account_2 Hermes attempt was reset because it marked `T051/round_1` manual-pending while Trae was still busy and sent `round_2` too early. The CSV row was cleared, the T051 workdir was restored to the round_1 pre-send snapshot, and manual-pending writes are now operator-gated. Continue from `T051/round_1`; details are in `out/trae_marking/hermes_account_2_execution_status.md`.
 - 2026-05-05 12:12 CST: `account_2/T051/round_1` is now recorded as `未完成`/`不满意` with a real Trae Session ID. `account_2` validation passes, no manual backlog, and the next actionable row is `T051/round_2` in the same T051 window. Continue using the separate account_2 status file for detailed audit notes.
 - 2026-05-05 12:22 CST: `account_2/T051/round_2` is recorded as `完成`/`满意` with a real Trae Session ID. `account_2` now has 2/150 rows filled, validation passes, and the next actionable row is `T051/round_3` in the same T051 window.
+- 2026-05-05 13:23 CST: `account_2/T052/round_3` is recorded as `未完成`/`不满意` with a real Trae Session ID. `account_2` now has 6/150 rows filled, validation passes, no manual backlog, and the next actionable row is `T053/round_1` in a fresh T053 window. Detailed notes remain in `out/trae_marking/hermes_account_2_execution_status.md`.
+- 2026-05-05 13:27 CST: `account_2/T053/round_1` exact CSV prompt was sent after snapshot `runs/_snapshots/account_2/T053_20260505-132445_round_1_before_send`. TraeClaw internal UUID `8ea15c64-935f-428d-ada1-8eadebf7465e` was rejected; UI shows Builder actively analyzing the task. Do not resend unless this attempt is abandoned with no valid Trae answer.
+- 2026-05-05 13:29 CST: `account_2/T053/round_1` is still active. Current-task confirmations have been accepted while Trae generated dependencies, config/database/model/schema/error modules, and service package scaffolding. Continue monitoring; do not install unrelated IDE extension suggestions.
+- 2026-05-05 13:32 CST: `account_2/T053/round_1` is still active at about `5/11 已完成`, with service-layer files and router scaffolding being generated. Current-task confirmations have been accepted via `全部保留`; continue monitoring for routes, tests, scripts, CI, and final validation.
+- 2026-05-05 13:35 CST: `account_2/T053/round_1` is still active at about `6/11 已完成`; routers, `app/main.py`, `.env.example`, Celery config, and task module have been generated and confirmed. Continue monitoring for build/test scripts, CI, tests, and final validation.
+- 2026-05-05 13:37 CST: `account_2/T053/round_1` is still active at about `10/11 已完成`; Makefile, GitHub Actions CI, fixtures, and service tests have been generated and confirmed. Continue monitoring for API tests and actual validation command results.
+- 2026-05-05 13:44 CST: `account_2/T053/round_1` is still active in validation. API tests were generated; install initially failed on packaging config, Trae fixed `pyproject.toml`, install then succeeded, and pytest failed on database URL parsing. Trae's `app/database.py` fix was accepted; continue monitoring the rerun.
+- 2026-05-05 13:49 CST: `account_2/T053/round_1` is still active. Trae fixed database URL handling, SQLite pool args, and a circular import, then found pytest still failing on duplicate SQLite indexes for `HitAudit.request_id`/`user_id`. Continue in the same T053 window; do not write the ledger until Trae finishes and a real Builder-avatar Session ID is copied.
+- 2026-05-05 13:56 CST: `account_2/T053/round_1` is recorded as `完成`/`满意` with real Builder-avatar Session ID `.3792692740103075:7ea5cda183cca7f12a39c51bcc2da131_69f97f5cdbf9ea8490e85291.69f9856a0cafce2ed8f36d52.69f9856a11dd0a5d76c61ecf:Trae CN.T(2026/5/5 13:51:38)`. Final Trae validation reported `34 passed, 4 warnings`; account_2 validation passes, manual backlog is empty, and the next actionable row is `T053/round_2` in the same T053 window.
+- 2026-05-05 13:57 CST: `account_2/T053/round_2` exact CSV prompt was sent in the same T053 window after snapshot `runs/_snapshots/account_2/T053_20260505-135732_round_2_before_send`. TraeClaw internal UUID `02b18733-f961-4cfb-b497-047e7564d127` was rejected; UI shows Builder actively analyzing the gray-percentage and rollback-audit defects. Do not resend while active.
+- 2026-05-05 14:12 CST: `account_2/T053/round_2` is recorded as `完成`/`满意` with real Builder-avatar Session ID `.3792692740103075:4ce2207f924b93ff443480c6fc64cc36_69f986db0cafce2ed8f36d76.69f986dc0cafce2ed8f36d78.69f986dc11dd0a5d76c61ed0:Trae CN.T(2026/5/5 13:57:48)`. Trae changed `gray_strategy.py` and `rollback.py`, ran `python -m pytest tests/test_services.py -v` with 14 passed and 4 warnings, validation passes, manual backlog is empty, and next actionable row is `T053/round_3` in the same T053 window.
+- 2026-05-05 14:14 CST: `account_2/T053/round_3` exact CSV prompt was accepted in the same T053 window after snapshot `runs/_snapshots/account_2/T053_20260505-141251_round_3_before_send`. The HTTP send timed out, but UI probe confirmed Builder is active on the prompt; do not resend while this attempt has a live task.
+- 2026-05-05 14:22 CST: `account_2/T053/round_3` is recorded as `完成`/`满意` with real Builder-avatar Session ID `.3792692740103075:2397768ed48fc8cfc86f1e0f050f6bf3_69f98a680cafce2ed8f36df7.69f98a690cafce2ed8f36df9.69f98a6911dd0a5d76c61ed1:Trae CN.T(2026/5/5 14:12:57)`. Full Trae validation reported `51 passed, 5 warnings`; account_2 validation passes, manual backlog is empty, and next actionable row is `T054/round_1` in a fresh T054 window.
+- 2026-05-05 14:24 CST: Started fresh `account_2/T054` TraeClaw window and created snapshot `runs/_snapshots/account_2/T054_20260505-142437_round_1_before_send`. Status reports title `T054`; next action is sending the exact `T054/round_1` prompt.

@@ -1,0 +1,283 @@
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+enum UserRole {
+  OWNER
+  ADMIN
+  MEMBER
+}
+
+enum SubscriptionStatus {
+  PENDING
+  ACTIVE
+  SUSPENDED
+  CANCELLED
+  EXPIRED
+}
+
+enum UsageEventType {
+  API_CALL
+  STORAGE
+  BANDWIDTH
+  COMPUTE
+  CUSTOM
+}
+
+enum UsagePeriodStatus {
+  ACTIVE
+  COMPLETED
+}
+
+enum InvoiceStatus {
+  DRAFT
+  PENDING
+  PAID
+  OVERDUE
+  CANCELLED
+}
+
+enum AlertLevel {
+  INFO
+  WARNING
+  CRITICAL
+}
+
+enum AlertStatus {
+  PENDING
+  SENT
+  ACKNOWLEDGED
+  RESOLVED
+}
+
+enum BillingCycle {
+  MONTHLY
+  QUARTERLY
+  ANNUALLY
+}
+
+model Team {
+  id          String    @id @default(cuid())
+  name        String
+  slug        String    @unique
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+
+  members          TeamMember[]
+  subscriptions    TeamSubscription[]
+  usageEvents      UsageEvent[]
+  usagePeriods     UsagePeriod[]
+  invoices         Invoice[]
+  alerts           Alert[]
+
+  @@index([slug])
+}
+
+model User {
+  id          String    @id @default(cuid())
+  email       String    @unique
+  name        String?
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+
+  memberships  TeamMember[]
+
+  @@index([email])
+}
+
+model TeamMember {
+  id          String    @id @default(cuid())
+  teamId      String
+  userId      String
+  role        UserRole  @default(MEMBER)
+  joinedAt    DateTime  @default(now())
+
+  team  Team  @relation(fields: [teamId], references: [id], onDelete: Cascade)
+  user  User  @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([teamId, userId])
+  @@index([teamId])
+  @@index([userId])
+}
+
+model SubscriptionPlan {
+  id                String    @id @default(cuid())
+  name              String
+  slug              String    @unique
+  description       String?
+  billingCycle      BillingCycle
+  basePrice         Decimal   @db.Decimal(10, 2)
+  currency          String    @default("USD")
+
+  apiCallLimit      Int?
+  storageLimit      Int?
+  bandwidthLimit    Int?
+  computeLimit      Int?
+
+  isActive          Boolean   @default(true)
+  createdAt         DateTime  @default(now())
+  updatedAt         DateTime  @updatedAt
+
+  teamSubscriptions TeamSubscription[]
+
+  @@index([slug])
+  @@index([isActive])
+}
+
+model TeamSubscription {
+  id                String              @id @default(cuid())
+  teamId            String
+  planId            String
+  status            SubscriptionStatus  @default(PENDING)
+
+  apiCallLimit      Int?
+  storageLimit      Int?
+  bandwidthLimit    Int?
+  computeLimit      Int?
+
+  startDate         DateTime
+  endDate           DateTime?
+  nextBillingDate   DateTime?
+
+  trialEndDate      DateTime?
+  cancelledAt       DateTime?
+  cancellationReason String?
+
+  createdAt         DateTime            @default(now())
+  updatedAt         DateTime            @updatedAt
+
+  team   Team             @relation(fields: [teamId], references: [id], onDelete: Cascade)
+  plan   SubscriptionPlan @relation(fields: [planId], references: [id], onDelete: Restrict)
+  usagePeriods UsagePeriod[]
+
+  @@unique([teamId, status])
+  @@index([teamId])
+  @@index([status])
+  @@index([nextBillingDate])
+}
+
+model UsagePeriod {
+  id                String              @id @default(cuid())
+  teamId            String
+  subscriptionId    String
+  status            UsagePeriodStatus   @default(ACTIVE)
+
+  periodStart       DateTime
+  periodEnd         DateTime
+
+  apiCallUsage      Int                 @default(0)
+  storageUsage      Int                 @default(0)
+  bandwidthUsage    Int                 @default(0)
+  computeUsage      Int                 @default(0)
+
+  apiCallLimit      Int?
+  storageLimit      Int?
+  bandwidthLimit    Int?
+  computeLimit      Int?
+
+  estimatedCost     Decimal             @default(0) @db.Decimal(10, 2)
+  actualCost        Decimal?            @db.Decimal(10, 2)
+
+  createdAt         DateTime            @default(now())
+  updatedAt         DateTime            @updatedAt
+
+  team         Team             @relation(fields: [teamId], references: [id], onDelete: Cascade)
+  subscription TeamSubscription @relation(fields: [subscriptionId], references: [id], onDelete: Cascade)
+  events       UsageEvent[]
+  invoices     Invoice[]
+
+  @@index([teamId, periodStart, periodEnd])
+  @@index([status])
+}
+
+model UsageEvent {
+  id                String              @id @default(cuid())
+  teamId            String
+  periodId          String?
+  eventType         UsageEventType
+  resourceId        String?
+
+  quantity          Int                 @default(1)
+  unit              String?
+  value             Decimal?            @db.Decimal(12, 4)
+
+  metadata          Json?
+  timestamp         DateTime            @default(now())
+  createdAt         DateTime            @default(now())
+
+  team   Team         @relation(fields: [teamId], references: [id], onDelete: Cascade)
+  period UsagePeriod? @relation(fields: [periodId], references: [id], onDelete: SetNull)
+
+  @@index([teamId, timestamp])
+  @@index([periodId])
+  @@index([eventType])
+}
+
+model Invoice {
+  id                String              @id @default(cuid())
+  teamId            String
+  periodId          String?
+  subscriptionId    String?
+
+  invoiceNumber     String              @unique
+  status            InvoiceStatus       @default(DRAFT)
+
+  amount            Decimal             @db.Decimal(10, 2)
+  tax               Decimal             @default(0) @db.Decimal(10, 2)
+  currency          String              @default("USD")
+
+  dueDate           DateTime
+  paidAt            DateTime?
+  cancelledAt       DateTime?
+
+  periodStart       DateTime?
+  periodEnd         DateTime?
+
+  metadata          Json?
+  createdAt         DateTime            @default(now())
+  updatedAt         DateTime            @updatedAt
+
+  team   Team         @relation(fields: [teamId], references: [id], onDelete: Cascade)
+  period UsagePeriod? @relation(fields: [periodId], references: [id], onDelete: SetNull)
+
+  @@index([teamId])
+  @@index([status])
+  @@index([dueDate])
+}
+
+model Alert {
+  id                String              @id @default(cuid())
+  teamId            String
+  periodId          String?
+
+  alertType         String
+  level             AlertLevel
+  status            AlertStatus         @default(PENDING)
+
+  title             String
+  message           String
+
+  threshold         Decimal?            @db.Decimal(12, 4)
+  currentValue      Decimal?            @db.Decimal(12, 4)
+  percentage        Decimal?            @db.Decimal(5, 2)
+
+  sentAt            DateTime?
+  acknowledgedAt    DateTime?
+  resolvedAt        DateTime?
+
+  metadata          Json?
+  createdAt         DateTime            @default(now())
+  updatedAt         DateTime            @updatedAt
+
+  team   Team         @relation(fields: [teamId], references: [id], onDelete: Cascade)
+  period UsagePeriod? @relation(fields: [periodId], references: [id], onDelete: SetNull)
+
+  @@index([teamId])
+  @@index([status])
+  @@index([level])
+}
