@@ -126,7 +126,7 @@ function printHelp() {
 Options:
   --debug-port 9333   Trae remote debugging port.
   --copy-last         Double-click the latest likely Agent/assistant avatar.
-  --read-clipboard    Read Windows clipboard and parse a real Trae Session ID.
+  --read-clipboard    Read system clipboard and parse a real Trae Session ID.
   --diagnose          Print CDP target and avatar candidate diagnostics.
   --dump-diagnostics  Write JSON diagnostics next to a PNG screenshot.
   --candidate-offset  Pick an older avatar candidate: 0 means latest, 1 previous.
@@ -435,7 +435,7 @@ const BUSY_SCAN_EXPRESSION = `(() => {
   return {
     isBusy: topTaskCard
       ? topTaskCard.text.includes("进行中")
-      : (busyTerms.length > 0 || incompletePlans.length > 0),
+      : busyTerms.length > 0,
     topTaskCard,
     busyTerms,
     incompletePlans: incompletePlans.slice(-12),
@@ -513,7 +513,18 @@ async function copyLastAssistantSessionId(session, args) {
   return { ok: true, candidate, candidateOffset: offset, diagnostics, domDispatch };
 }
 
-function readWindowsClipboard() {
+function readSystemClipboard() {
+  if (process.platform === "darwin") {
+    try {
+      return execFileSync("pbpaste", {
+        encoding: "utf8",
+        stdio: ["ignore", "pipe", "pipe"],
+        timeout: 5000,
+      }).replace(/\u0000/g, "").trim();
+    } catch (error) {
+      return "";
+    }
+  }
   try {
     return execFileSync("powershell.exe", ["-NoProfile", "-Command", "Get-Clipboard -Raw"], {
       encoding: "utf8",
@@ -586,7 +597,7 @@ async function main() {
       }
     }
     if (args.readClipboard) {
-      const clipboard = readWindowsClipboard();
+      const clipboard = readSystemClipboard();
       output.clipboardPreview = clipboard.slice(0, 500);
       output.sessionId = parseSessionId(clipboard);
       output.sessionIdSource = output.sessionId ? "clipboard" : "";

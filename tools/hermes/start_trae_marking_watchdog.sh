@@ -20,6 +20,10 @@ PID_FILE="$RUNTIME/hermes_${ACCOUNT}_watchdog.pid"
 STATUS_FILE="$RUNTIME/hermes_${ACCOUNT}_watchdog_status.json"
 mkdir -p "$RUNTIME" "$LOG_DIR"
 
+iso_now() {
+  python3 -c 'from datetime import datetime; print(datetime.now().astimezone().isoformat(timespec="seconds"))'
+}
+
 pid_is_running() {
   local pid="${1:-}"
   [[ "$pid" =~ ^[0-9]+$ ]] && kill -0 "$pid" 2>/dev/null
@@ -59,7 +63,10 @@ fi
 
 if [[ "$MODE" == "foreground" ]]; then
   cd "$ROOT"
-  exec python3 tools/hermes/trae_marking_watchdog.py "$ACCOUNT" "${@:3}"
+  echo "$$" > "$PID_FILE"
+  trap 'rm -f "$PID_FILE"' EXIT
+  python3 tools/hermes/trae_marking_watchdog.py "$ACCOUNT" "${@:3}"
+  exit "$?"
 fi
 
 pid="$(cat "$PID_FILE" 2>/dev/null || true)"
@@ -71,7 +78,11 @@ fi
 rm -f "$PID_FILE"
 
 LOG_FILE="$LOG_DIR/hermes_${ACCOUNT}_watchdog_$(date +%Y%m%d-%H%M%S).log"
-setsid bash "$SCRIPT_PATH" "$ACCOUNT" foreground "${@:3}" > "$LOG_FILE" 2>&1 < /dev/null &
+if command -v setsid >/dev/null 2>&1; then
+  setsid bash "$SCRIPT_PATH" "$ACCOUNT" foreground "${@:3}" > "$LOG_FILE" 2>&1 < /dev/null &
+else
+  nohup bash "$SCRIPT_PATH" "$ACCOUNT" foreground "${@:3}" > "$LOG_FILE" 2>&1 < /dev/null &
+fi
 PID="$!"
 echo "$PID" > "$PID_FILE"
 
@@ -79,7 +90,7 @@ cat > "$STATUS_FILE" <<JSON
 {
   "account": "$ACCOUNT",
   "pid": $PID,
-  "started_at": "$(date --iso-8601=seconds)",
+  "started_at": "$(iso_now)",
   "log_file": "$LOG_FILE",
   "mode": "background"
 }

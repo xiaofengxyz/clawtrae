@@ -10,6 +10,7 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import os
 import platform
 import shutil
 from collections import Counter, defaultdict
@@ -378,7 +379,8 @@ def print_next(account: str, skip_manual_session_pending: bool = False) -> None:
             "--satisfaction '<满意|不满意>' --reason '<不满意原因或空>'"
         ),
         "manual_session_pending_help": (
-            "python3 scripts/trae_marking_ops.py mark-row "
+            "Operator-only after a valid Trae answer exists: "
+            "TRAE_ALLOW_MANUAL_PENDING=1 python3 scripts/trae_marking_ops.py mark-row "
             f"--account {account} --task-id {row['task_id']} --round-no {row['round_no']} "
             "--manual-session-pending --task-completed '<完成|未完成>' "
             "--satisfaction '<满意|不满意>' --reason '<不满意原因或空>' "
@@ -447,6 +449,10 @@ def update_submission_row(
     session_id = session_id.strip()
     if manual_session_pending and session_id:
         raise SystemExit("--manual-session-pending cannot be combined with --session-id")
+    if manual_session_pending and os.environ.get("TRAE_ALLOW_MANUAL_PENDING") != "1":
+        raise SystemExit(
+            "--manual-session-pending is operator-gated. Set TRAE_ALLOW_MANUAL_PENDING=1 only after verifying a valid Trae answer exists."
+        )
     if not manual_session_pending and not session_id and not (target.get("trae_session_id") or "").strip():
         raise SystemExit("Missing --session-id. Use --manual-session-pending only when real Trae answer exists but Session ID needs manual copy.")
     if task_completed and task_completed not in {"完成", "未完成"}:

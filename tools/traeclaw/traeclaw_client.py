@@ -6,10 +6,16 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import subprocess
 import sys
 import time
 import urllib.error
 import urllib.request
+from datetime import datetime
+from pathlib import Path
+
+
+ROOT = Path(__file__).resolve().parents[2]
 
 
 def candidate_base_urls() -> list[str]:
@@ -86,6 +92,57 @@ def summarize(payload: dict, base_url: str) -> dict:
     }
 
 
+def assert_ui_not_busy() -> None:
+    diagnostics_dir = ROOT / "out" / "trae_marking" / "session_probe_diagnostics"
+    diagnostics_dir.mkdir(parents=True, exist_ok=True)
+    stamp = datetime.now().strftime("%Y%m%d-%H%M%S")
+    dump_path = diagnostics_dir / f"send_guard_{stamp}.json"
+    proc = subprocess.run(
+        [
+            "node",
+            "tools/traeclaw/trae_session_id_probe.js",
+            "--diagnose",
+            "--dump-diagnostics",
+            str(dump_path),
+        ],
+        cwd=ROOT,
+        text=True,
+        encoding="utf-8",
+        errors="replace",
+        stdout=subprocess.PIPE,
+        stderr=subprocess.PIPE,
+        timeout=45,
+        check=False,
+    )
+    payload: dict = {}
+    if proc.stdout.strip():
+        try:
+            payload = json.loads(proc.stdout)
+        except json.JSONDecodeError:
+            payload = {}
+    if not payload and dump_path.exists():
+        try:
+            payload = json.loads(dump_path.read_text(encoding="utf-8"))
+        except Exception:
+            payload = {}
+
+    busy_scan = payload.get("busyScan") if isinstance(payload, dict) else {}
+    if isinstance(busy_scan, dict) and busy_scan.get("isBusy"):
+        raise SystemExit(
+            json.dumps(
+                {
+                    "send_blocked": True,
+                    "reason": "Trae UI is still busy; refusing to send a new prompt into an active round.",
+                    "busy_terms": busy_scan.get("busyTerms", []),
+                    "incomplete_plans": busy_scan.get("incompletePlans", []),
+                    "diagnostics": str(dump_path),
+                },
+                ensure_ascii=False,
+                indent=2,
+            )
+        )
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--base-url", default="", help="Override TraeClaw base URL.")
@@ -103,6 +160,7 @@ def main() -> None:
     p_send.add_argument("--session-id", default="")
     p_send.add_argument("--prompt", required=True)
     p_send.add_argument("--timeout", type=int, default=900)
+    p_send.add_argument("--allow-busy", action="store_true", help="Operator override: send even if the Trae UI appears busy.")
 
     args = parser.parse_args()
     base_url = args.base_url.rstrip("/") if args.base_url else resolve_base_url()
@@ -121,6 +179,8 @@ def main() -> None:
             result = request(base_url, "POST", "/v1/sessions", {"metadata": metadata, "prepare": True}, timeout=120)
             print(json.dumps(result, ensure_ascii=False, indent=2))
         elif args.cmd == "send":
+            if not args.allow_busy:
+                assert_ui_not_busy()
             body = {"content": args.prompt}
             if args.session_id:
                 body["sessionId"] = args.session_id

@@ -1,41 +1,69 @@
 # Hermes Account 2 Execution Status
 
-## Scope
+## Last Updated
 
-- Account: `account_2`
-- Target rows: 150
-- Source CSV: `out/trae_marking/account_2_rounds.csv`
-- Ledger CSV: `out/trae_marking/account_2_submission_ready.csv`
-- Live prompt: `out/trae_marking/hermes_account_2_prompt.md`
-- Rule: single agent only; Hermes must operate Trae, not solve programming tasks itself.
-
-## Plan
-
-1. Inspect project rules, account configuration, and account_2 progress.
-2. Install Hermes CLI if missing.
-3. Configure Hermes/model environment from `Doc/accounts` for the account_2 runner.
-4. Prepare account_2 run directories with `scripts/trae_marking_ops.py prepare-workdirs --account account_2`.
-5. Verify TraeClaw/Windows Trae readiness.
-6. Start Hermes account_2 runner and watchdog.
-7. Monitor continuously; handle Trae clarifications, permission confirmations, and apply/keep confirmations in this conversation without opening extra non-task windows.
-8. Record each meaningful state change here and keep account_2 logs separate from other accounts.
-9. Run `validate --account account_2` before export, then export `account_2_upload.csv`.
+2026-05-05 12:37:57 CST
 
 ## Current State
 
-- 2026-05-05: Initial inspection complete. Project is a Trae satisfaction marking pipeline. Account_2 has 150 empty rows; first actionable row is `T051:round_1`.
-- 2026-05-05: Hermes CLI was missing, then installed as Hermes Agent v0.12.0 under `~/.hermes/hermes-agent`; command symlink is `~/.local/bin/hermes`.
-- 2026-05-05: Hermes was configured from `Doc/accounts` for the DashScope OpenAI-compatible endpoint. Primary model is `qwen3-coder-flash`; fallback model is `qwen-flash`.
-- 2026-05-05: Added local Hermes skill `trae-marking-operator` and updated the account runner so it can find `~/.local/bin/hermes` in background mode.
-- 2026-05-05: Prepared account_2 workdirs. This machine is macOS with `/Applications/Trae CN.app`; installed `traeclaw@0.3.0` and added `tools/traeclaw/start-traeclaw-macos.sh` because the existing startup script is Windows/WSL-specific.
-- 2026-05-05 11:38 CST: macOS TraeClaw is ready for `runs/account_2/T051`. Gateway `http://127.0.0.1:8787` reports `ready`, Trae debug port `9333` is listening, current title is `T051`, and composer/send/new-chat controls are detected.
+- Account: `account_2`
+- Ledger: `out/trae_marking/account_2_submission_ready.csv`
+- Rows filled: `2 / 150`
+- Active row: `T051:round_3`
+- Current Trae window/project: `runs/account_2/T051`
+- TraeClaw status: ready on `http://127.0.0.1:8787`, debug port `9333`
+- Manual Session ID backlog: none
+- Validation: last passing check for `account_2` was after `T051/round_2`; `T051/round_3` is still active and not yet recorded.
 
-## Recovery Notes
+## Execution Policy
 
-- Resume with `python3 scripts/trae_marking_ops.py stats --account account_2`.
-- Next row: `python3 scripts/trae_marking_ops.py next --account account_2 --skip-manual-session-pending`.
-- Start/recover TraeClaw on macOS: `bash tools/traeclaw/start-traeclaw-macos.sh --project-path '/Users/qiaowenyan/Documents/workplace/clawtrae/runs/account_2/T051' --force-fresh`.
-- Runner status: `bash tools/hermes/start_trae_marking_account.sh account_2 status`.
-- Watchdog status: `bash tools/hermes/start_trae_marking_watchdog.sh account_2 status`.
-- Manual Session ID backlog: `python3 scripts/trae_marking_ops.py manual-pending --account account_2`.
-- Never write fake, UUID-only, stale, or reused Trae Session IDs.
+- Single operator only; no subagents and no parallel model delegation.
+- Do not solve programming tasks locally. Send each CSV `user_prompt` exactly to Trae/Hermes-Trae and record Trae's real output quality.
+- Same `task_id` rounds stay in the same Trae window. A new Trae window is opened only when moving to a new `task_id`.
+- Never invent, reuse, or prefill a Session ID. Stale IDs and TraeClaw internal UUIDs must be rejected.
+- If a valid Trae answer exists but Session ID automation fails, stop for operator capture; automatic manual-pending writes are disabled unless `TRAE_ALLOW_MANUAL_PENDING=1` is explicitly set by the operator.
+
+## Completed Work
+
+- Hermes was installed and configured from `Doc/accounts` with model `qwen3-coder-flash` and fallback `qwen-flash`.
+- Added/updated the account_2 Hermes prompt and local Trae marking skill.
+- Added macOS TraeClaw startup support and started TraeClaw in the `T051` workspace.
+- Added safety gates so prompts are not sent while the Trae UI still appears busy, and so Hermes cannot silently create manual-pending rows.
+- The first automated Hermes attempt for `T051/round_1` was rolled back because it marked the row too early while Trae was still active and then attempted to continue. The run directory was restored from the pre-send snapshot and the erroneous CSV rows were cleared.
+- `T051/round_1` was then completed by active operator monitoring in the same T051 window. Trae produced a simulated/extensible government-auth framework rather than the requested real production integration.
+- `T051/round_1` was recorded as `未完成` / `不满意` with a real Trae Session ID copied from the Builder avatar.
+- `T051/round_2` was completed in the same T051 window. Trae identified the mock token/userinfo root cause, replaced hardcoded mock responses with `requests.post`/`requests.get` calls against configured endpoints, added clearer network/business/configuration errors, generated `verify_real_http.py`, and ran syntax plus validation checks. The row was recorded as `完成` / `满意` with the real round 2 Session ID from the visible Builder avatar.
+
+## Last Recorded Row
+
+- Row: `T051/round_2`
+- Result: `完成`
+- Satisfaction: `满意`
+- Reason: empty
+
+## Next Action
+
+1. Continue monitoring the existing `T051` Trae window; do not resend the `T051/round_3` prompt.
+2. Accept only current-task file confirmations from Trae and let Trae perform any code/test fixes itself.
+3. Wait for the final answer/task completion, then copy the real current-round Session ID from the Builder/SOLO Coder avatar.
+4. Write `T051/round_3`, run validation, update this document, then move to the next CSV row.
+
+## Active Round Notes
+
+- 2026-05-05 12:13 CST: Created pre-send snapshot `runs/_snapshots/account_2/T051_20260505-121314_round_2_before_send`.
+- 2026-05-05 12:13 CST: Sent the exact `T051/round_2` CSV prompt in the existing T051 Trae window. UI diagnostics show the current Builder message is `思考中`, so the prompt was accepted. Do not resend this row while this task is active.
+- 2026-05-05 12:22 CST: `T051/round_2` was marked `完成` / `满意`. Validation passed, manual backlog is empty, and the next row is `T051/round_3`.
+- 2026-05-05 12:22 CST: Created pre-send snapshot `runs/_snapshots/account_2/T051_20260505-122257_round_3_before_send`.
+- 2026-05-05 12:23 CST: Sent the exact `T051/round_3` CSV prompt in the existing T051 Trae window. UI diagnostics show the prompt text and current Builder response. Do not resend while this attempt is active.
+- 2026-05-05 12:26-12:35 CST: Accepted current-task file confirmations while Trae generated/updated real-signature, certificate-rotation, callback, boundary, and runner test files. Trae installed `requests` and `cryptography` itself.
+- 2026-05-05 12:35 CST: `tests/test_real_signature.py` passed after Trae fixed a result variable conflict; `tests/test_cert_rotation.py` passed after Trae fixed the certificate CommonName check.
+- 2026-05-05 12:36 CST: `tests/test_real_callback.py` passed `33` checks with `0` failures after Trae fixed URL encoding, one-time authorization code behavior, and the missing quote import in `src/auth/test_server.py`.
+- 2026-05-05 12:37 CST: `tests/test_boundary_verification.py` currently has `31` passing and `3` failing checks. Trae is investigating `tests/test_boundary_verification.py`, `AuthConfig`, and signature string generation. Do not mark the row until Trae finishes or produces a valid final answer.
+
+## Recovery Commands
+
+- Progress: `python3 scripts/trae_marking_ops.py stats --account account_2`
+- Next row: `python3 scripts/trae_marking_ops.py next --account account_2 --skip-manual-session-pending`
+- Manual backlog: `python3 scripts/trae_marking_ops.py manual-pending --account account_2`
+- Validate: `python3 scripts/trae_marking_ops.py validate --account account_2`
+- TraeClaw status: `python3 tools/traeclaw/traeclaw_client.py status`

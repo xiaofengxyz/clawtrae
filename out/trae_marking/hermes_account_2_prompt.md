@@ -1,6 +1,6 @@
 使用 Hermes 执行账号 2 的 Trae 标注。单 Agent；不要启用 delegation、不要创建 worktree、不要让 Hermes 替 Trae 完成编程。
 
-工作目录：`/mnt/d/workplace/openclaw-trae`
+工作目录：`/Users/qiaowenyan/Documents/workplace/clawtrae`
 
 执行：
 
@@ -14,11 +14,11 @@
 8. 等 Trae UI 中本轮 Agent 消息完整结束后，再运行 `node tools/traeclaw/trae_session_id_probe.js --copy-last --read-clipboard --dump-diagnostics out/trae_marking/session_probe_diagnostics/account_2_<task_id>_round_<round_no>.json` 获取真实 Session ID。真实 Trae Session ID 不是 UUID；通常包含 `Trae CN.T(...)` 或 `Trae IDE.T(...)`。若点错候选，可用 `--candidate-offset 1` 重试上一条候选；若诊断截图能清楚看到本轮 Agent 头像，也可用 `--click-point x,y` 按截图视口坐标重试。
    探针默认会等待 Trae UI 不再显示 `进行中`、`思考中` 或未完成计划进度；如果输出提示 UI 仍忙，不要写行、不要标手动待补，继续等待或按恢复规则处理。
 9. 成功拿到 Session ID 后，用 `python3 scripts/trae_marking_ops.py mark-row ...` 写回本轮字段，不要手改 CSV。若 probe 输出 `sessionIdSource=dom_scan`，这是 Trae DevTools/CDP 严格正则 fallback，可写入，但建议在 `--notes` 说明来源。
-10. 如果 Trae 已有真实有效回答但 Session ID 自动获取失败，运行 `mark-row --manual-session-pending ... --notes "需人工双击 <task_id>/round_<round_no> Agent 头像取 Session ID"`，再继续下一条；不要填假 Session ID。
+10. 如果 Trae 已有真实有效回答但 Session ID 自动获取失败，停止并在 `out/trae_marking/hermes_account_2_execution_status.md` 写明需要操作员补 Session ID；不要自行运行 `mark-row --manual-session-pending`，不要跳到下一条，不要填假 Session ID。只有本对话中的操作员确认真实有效回答后，才能用 `TRAE_ALLOW_MANUAL_PENDING=1` 放行手动待补。
 11. 如果 Trae/IDE/网络失败导致没有有效模型回答，不写提交行；恢复快照 `restore-snapshot`，重开当前项目窗口，重试同一 prompt。
-12. 如果 Trae 长时间循环、明显停不下来或 900 秒超时，主动关闭/重开 Trae 窗口，恢复本轮发送前快照，用 `-ForceFresh` 重试一次；仍失败则记录到 `out/trae_marking/hermes_execution_status.md` 并继续下一可执行行或等待人工处理。
-13. 如果 `mark-row` 因 CSV 被 WPS/Excel 等 Windows 应用锁定而 PermissionError，立即停止并在 `out/trae_marking/hermes_execution_status.md` 写明锁定问题；不要生成“已完成”报告，不要跳到下一任务，不要手改 CSV。
-14. 每完成一轮都更新 `out/trae_marking/hermes_execution_status.md`；每 10 条运行 `stats`，完成前运行 `validate`。
+12. 如果 Trae 长时间循环、明显停不下来或 900 秒超时，主动关闭/重开 Trae 窗口，恢复本轮发送前快照，用 fresh 参数重试一次；仍失败则记录到 `out/trae_marking/hermes_account_2_execution_status.md` 并继续下一可执行行或等待人工处理。
+13. 如果 `mark-row` 因 CSV 被 WPS/Excel 等 Windows 应用锁定而 PermissionError，立即停止并在 `out/trae_marking/hermes_account_2_execution_status.md` 写明锁定问题；不要生成“已完成”报告，不要跳到下一任务，不要手改 CSV。
+14. 每完成一轮都更新 `out/trae_marking/hermes_account_2_execution_status.md`；每 10 条运行 `stats`，完成前运行 `validate`。
 
 Trae 澄清/确认处理：
 

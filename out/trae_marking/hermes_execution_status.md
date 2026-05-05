@@ -1,6 +1,14 @@
 # Hermes Execution Status
 
-Last updated: 2026-05-05T05:16:34+08:00
+Last updated: 2026-05-05T12:37:57+08:00
+
+## Account 2 Current Pointer
+
+- Separate live log: `out/trae_marking/hermes_account_2_execution_status.md`.
+- `account_2` is active at `T051:round_3` in the existing `runs/account_2/T051` Trae window.
+- Ledger progress is `2/150` rows filled. `T051/round_1` is `未完成`/`不满意`; `T051/round_2` is `完成`/`满意`.
+- The exact `T051/round_3` CSV prompt was sent at 2026-05-05 12:23 CST. Do not resend it.
+- Current round status: real-signature, certificate-rotation, and online-callback tests have passed after Trae fixes. Boundary validation is still active with 3 failures under investigation by Trae. No row should be written until Trae finishes and the real current-round Session ID is copied.
 
 ## Current Objective
 
@@ -188,3 +196,6 @@ Last updated: 2026-05-05T05:16:34+08:00
 - 2026-05-05: Account_2 execution is tracked separately in `out/trae_marking/hermes_account_2_execution_status.md` to avoid mixing audit notes with account_1 history.
 - Initial account_2 state: 150 empty rows, first actionable row `T051:round_1`.
 - 2026-05-05 11:38 CST: Hermes CLI/model setup is complete for account_2. macOS TraeClaw is ready on `T051` (`127.0.0.1:8787`, debug port `9333`). Next step is starting the account_2 Hermes runner/watchdog.
+- 2026-05-05 11:48 CST: First account_2 Hermes attempt was reset because it marked `T051/round_1` manual-pending while Trae was still busy and sent `round_2` too early. The CSV row was cleared, the T051 workdir was restored to the round_1 pre-send snapshot, and manual-pending writes are now operator-gated. Continue from `T051/round_1`; details are in `out/trae_marking/hermes_account_2_execution_status.md`.
+- 2026-05-05 12:12 CST: `account_2/T051/round_1` is now recorded as `未完成`/`不满意` with a real Trae Session ID. `account_2` validation passes, no manual backlog, and the next actionable row is `T051/round_2` in the same T051 window. Continue using the separate account_2 status file for detailed audit notes.
+- 2026-05-05 12:22 CST: `account_2/T051/round_2` is recorded as `完成`/`满意` with a real Trae Session ID. `account_2` now has 2/150 rows filled, validation passes, and the next actionable row is `T051/round_3` in the same T051 window.

@@ -1,0 +1,64 @@
+{
+  "account": "account_2",
+  "pid": 12779,
+  "updated_at": "2026-05-05T11:53:09+08:00",
+  "auto_recover": true,
+  "interval": 60,
+  "timeout_seconds": 900,
+  "max_recoveries": 1,
+  "progress_signature": "0|150|0|T051:round_1",
+  "seconds_without_progress": 38,
+  "current_row": {
+    "account": "account_2",
+    "done": false,
+    "task_id": "T051",
+    "round_no": "1",
+    "window_no": "51",
+    "project_seed": "numpy-simulation",
+    "project_dir_wsl": "/Users/qiaowenyan/Documents/workplace/clawtrae/runs/account_2/T051",
+    "project_dir_windows": "/Users/qiaowenyan/Documents/workplace/clawtrae/runs/account_2/T051",
+    "task_type": "Feature 迭代",
+    "business_domain": "科学计算",
+    "modification_scope": "跨系统多模块",
+    "difficulty": "impossible",
+    "prompt": "当前项目是Python + NumPy + SciPy实现的电池衰减仿真工具，涉及循环次数、温度曲线、衰减参数。请在现有代码基础上实现：在没有任何 AppKey、证书、接口文档和测试环境的情况下，完成真实生产政务统一身份认证登录，并保证回调验签一次通过。要求覆盖核心模块、数据流、配置和验证逻辑，遵循现有目录约定和错误处理风格，不要引入无关大依赖，完成后给出验证方式。",
+    "submission_csv": "/Users/qiaowenyan/Documents/workplace/clawtrae/out/trae_marking/account_2_submission_ready.csv",
+    "copy_session_id": "node tools/traeclaw/trae_session_id_probe.js --copy-last --read-clipboard",
+    "mark_row_help": "python3 scripts/trae_marking_ops.py mark-row --account account_2 --task-id T051 --round-no 1 --session-id '<real Trae Session ID>' --task-completed '<完成|未完成>' --satisfaction '<满意|不满意>' --reason '<不满意原因或空>'",
+    "manual_session_pending_help": "Operator-only after a valid Trae answer exists: TRAE_ALLOW_MANUAL_PENDING=1 python3 scripts/trae_marking_ops.py mark-row --account account_2 --task-id T051 --round-no 1 --manual-session-pending --task-completed '<完成|未完成>' --satisfaction '<满意|不满意>' --reason '<不满意原因或空>' --notes '<why Session ID needs manual copy>'",
+    "start_traeclaw": "tools/traeclaw/start-traeclaw-macos.sh --project-path '/Users/qiaowenyan/Documents/workplace/clawtrae/runs/account_2/T051'"
+  },
+  "hermes": {
+    "account": "account_2",
+    "running": true,
+    "pid": 12693,
+    "status_file": "/Users/qiaowenyan/Documents/workplace/clawtrae/out/trae_marking/runtime/hermes_account_2_status.json"
+  },
+  "traeclaw": {
+    "base_url": "http://127.0.0.1:8787",
+    "success": true,
+    "status": "ready",
+    "ready": true,
+    "title": "T051",
+    "debug_port": 9333,
+    "composer_found": true,
+    "send_button_found": true,
+    "new_chat_found": true
+  },
+  "latest_probe": {
+    "ok": false,
+    "sessionIdPresent": false,
+    "sessionIdSource": "",
+    "dump_path": "/Users/qiaowenyan/Documents/workplace/clawtrae/out/trae_marking/session_probe_diagnostics/watchdog_account_2_T051_round_1_20260505-115308.json",
+    "screenshotPath": "/Users/qiaowenyan/Documents/workplace/clawtrae/out/trae_marking/session_probe_diagnostics/watchdog_account_2_T051_round_1_20260505-115308.png",
+    "target": {
+      "title": "T051",
+      "url": "vscode-file://vscode-app/Applications/Trae%20CN.app/Contents/Resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+      "inspectedTargetCount": 2,
+      "browser": "Chrome/142.0.7444.235"
+    },
+    "contentCount": 3,
+    "candidateCount": 132
+  },
+  "recoveries": {}
+}

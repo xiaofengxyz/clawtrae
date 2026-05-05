@@ -27,6 +27,10 @@ HERMES_MODEL="${HERMES_MODEL:-qwen3-coder-flash}"
 
 mkdir -p "$LOG_DIR" "$STATUS_DIR"
 
+iso_now() {
+  python3 -c 'from datetime import datetime; print(datetime.now().astimezone().isoformat(timespec="seconds"))'
+}
+
 pid_is_running() {
   local pid="${1:-}"
   [[ "$pid" =~ ^[0-9]+$ ]] && kill -0 "$pid" 2>/dev/null
@@ -131,24 +135,24 @@ run_supervisor() {
 
     if no_actionable_rows; then
       write_status "done" "$cycle" "$before" 0
-      echo "[$(date --iso-8601=seconds)] $ACCOUNT has no actionable rows."
+      echo "[$(iso_now)] $ACCOUNT has no actionable rows."
       return 0
     fi
 
     if ! csv_is_writable; then
       write_status "blocked_csv_locked" "$cycle" "$before" 3
-      echo "[$(date --iso-8601=seconds)] Stopping $ACCOUNT supervisor: submission CSV is locked or not writable."
+      echo "[$(iso_now)] Stopping $ACCOUNT supervisor: submission CSV is locked or not writable."
       return 3
     fi
 
-    echo "[$(date --iso-8601=seconds)] Starting Hermes cycle $cycle for $ACCOUNT; progress=$before"
+    echo "[$(iso_now)] Starting Hermes cycle $cycle for $ACCOUNT; progress=$before"
     set +e
     run_hermes_once
     exit_code="$?"
     set -e
 
     after="$(progress_signature || true)"
-    echo "[$(date --iso-8601=seconds)] Finished Hermes cycle $cycle for $ACCOUNT; exit=$exit_code; progress=$after"
+    echo "[$(iso_now)] Finished Hermes cycle $cycle for $ACCOUNT; exit=$exit_code; progress=$after"
     write_status "cycle_completed" "$cycle" "$after" "$exit_code"
 
     if [[ "$after" == "$before" ]]; then
@@ -159,13 +163,13 @@ run_supervisor() {
 
     if (( no_progress_count >= NO_PROGRESS_LIMIT )); then
       write_status "stopped_no_progress" "$cycle" "$after" "$exit_code"
-      echo "[$(date --iso-8601=seconds)] Stopping $ACCOUNT supervisor: no CSV/manual-pending progress after $no_progress_count cycle(s)."
+      echo "[$(iso_now)] Stopping $ACCOUNT supervisor: no CSV/manual-pending progress after $no_progress_count cycle(s)."
       return "$exit_code"
     fi
 
     if no_actionable_rows; then
       write_status "done" "$cycle" "$after" 0
-      echo "[$(date --iso-8601=seconds)] $ACCOUNT completed all actionable rows."
+      echo "[$(iso_now)] $ACCOUNT completed all actionable rows."
       return 0
     fi
 
@@ -174,7 +178,7 @@ run_supervisor() {
 
   after="$(progress_signature || true)"
   write_status "stopped_max_cycles" "$MAX_CYCLES" "$after" 0
-  echo "[$(date --iso-8601=seconds)] Stopping $ACCOUNT supervisor: reached HERMES_MAX_CYCLES=$MAX_CYCLES."
+  echo "[$(iso_now)] Stopping $ACCOUNT supervisor: reached HERMES_MAX_CYCLES=$MAX_CYCLES."
 }
 
 if [[ "$MODE" == "status" ]]; then
@@ -206,22 +210,22 @@ fi
 
 TS="$(date +%Y%m%d-%H%M%S)"
 LOG_FILE="$LOG_DIR/hermes_${ACCOUNT}_${TS}.log"
-RUN_PROMPT="$(mktemp "$STATUS_DIR/hermes_${ACCOUNT}_prompt_XXXXXX.md")"
+RUN_PROMPT="$(mktemp "$STATUS_DIR/hermes_${ACCOUNT}_prompt_XXXXXX")"
 
 {
   cat "$PROMPT"
   echo
   echo "本次由守护脚本启动。继续循环直到没有可执行空行、TraeClaw/Trae 环境需要人工处理，或 Hermes 达到 max-turns。"
-  echo "每次循环都使用 next --skip-manual-session-pending；如果 Session ID 自动获取失败，但 Trae 已有真实有效回答，必须 mark-row --manual-session-pending 后继续下一条。"
+  echo "每次循环都使用 next --skip-manual-session-pending；如果 Session ID 自动获取失败，即使 Trae 已有真实有效回答，也必须停止并记录状态，等待操作员用 TRAE_ALLOW_MANUAL_PENDING=1 放行，不能自行 mark-row --manual-session-pending 或跳到下一条。"
   echo "守护脚本会在 Hermes 单次会话结束后检查 CSV 进度；有进度就继续下一 cycle，没有进度就停止，避免空转消耗 token。"
-  echo "每完成一轮都更新 out/trae_marking/hermes_execution_status.md；不要启动 delegation、不要 worktree、不要替 Trae 解题。"
+  echo "每完成一轮都更新 out/trae_marking/hermes_${ACCOUNT}_execution_status.md；不要启动 delegation、不要 worktree、不要替 Trae 解题。"
 } > "$RUN_PROMPT"
 
 cat > "$STATUS_FILE" <<JSON
 {
   "account": "$ACCOUNT",
   "pid": null,
-  "started_at": "$(date --iso-8601=seconds)",
+  "started_at": "$(iso_now)",
   "log_file": "$LOG_FILE",
   "prompt_file": "$RUN_PROMPT",
   "mode": "$MODE"
@@ -236,6 +240,8 @@ if [[ "$MODE" == "worker" ]]; then
 fi
 
 if [[ "$MODE" == "foreground" ]]; then
+  echo "$$" > "$PID_FILE"
+  trap 'rm -f "$PID_FILE"' EXIT
   run_supervisor 2>&1 | tee "$LOG_FILE"
   exit "${PIPESTATUS[0]}"
 fi
@@ -248,7 +254,11 @@ if pid_is_running "$pid"; then
 fi
 rm -f "$PID_FILE"
 
-setsid bash "$SCRIPT_PATH" "$ACCOUNT" worker "$RUN_PROMPT" "$LOG_FILE" > "$LOG_FILE" 2>&1 < /dev/null &
+if command -v setsid >/dev/null 2>&1; then
+  setsid bash "$SCRIPT_PATH" "$ACCOUNT" worker "$RUN_PROMPT" "$LOG_FILE" > "$LOG_FILE" 2>&1 < /dev/null &
+else
+  nohup bash "$SCRIPT_PATH" "$ACCOUNT" worker "$RUN_PROMPT" "$LOG_FILE" > "$LOG_FILE" 2>&1 < /dev/null &
+fi
 PID="$!"
 echo "$PID" > "$PID_FILE"
 
@@ -256,7 +266,7 @@ cat > "$STATUS_FILE" <<JSON
 {
   "account": "$ACCOUNT",
   "pid": $PID,
-  "started_at": "$(date --iso-8601=seconds)",
+  "started_at": "$(iso_now)",
   "log_file": "$LOG_FILE",
   "prompt_file": "$RUN_PROMPT",
   "mode": "background"
