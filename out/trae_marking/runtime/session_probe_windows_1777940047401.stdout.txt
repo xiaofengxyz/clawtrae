@@ -1,0 +1,392 @@
+{
+  "ok": false,
+  "sessionId": "",
+  "clipboardPreview": "",
+  "copyAttempt": null,
+  "target": {
+    "title": "client.ts - T013 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "inspectedTargetCount": 4,
+    "browser": "Chrome/142.0.7444.235"
+  },
+  "sessionIdSource": "",
+  "domScan": {
+    "sessionIds": [],
+    "sourceCount": 0,
+    "sources": []
+  },
+  "busyScan": {
+    "isBusy": true,
+    "topTaskCard": {
+      "text": "完善看板功能 进行中 08:13",
+      "rect": {
+        "left": 12,
+        "top": 131,
+        "right": 387,
+        "bottom": 193,
+        "width": 375,
+        "height": 62,
+        "x": 199.5,
+        "y": 162
+      }
+    },
+    "busyTerms": [
+      "进行中",
+      "思考中"
+    ],
+    "incompletePlans": [],
+    "preview": "Promise<ApiResponse<{ lanes: Lane[]; tasks: Task[] }>> { await this.delay(300); if (this.shouldSimulateFailure()) { return { success: false, error: '模拟API失败：获取看板数据失败' }; } return { success: true, data: { lanes: [], tasks: [] } }; } static async saveFilters(filters: FilterConditions): Promise<ApiResponse<FilterConditions>> { await this.delay(100); if (this.shouldSimulateFailure()) { return { success: false, error: '模拟API失败：保存筛选条件失败' }; } try { localStorage.setItem('dashboard-filters-api', JSON.stringify(filters)); return { success: true, data: filters }; } catch (error) { return { success: false, error: '保存筛选条件失败' }; 资源管理器 文件 node_modules src api client.ts components EmptyState.tsx FilterBar.tsx Lane.tsx TaskCard.tsx Toast.tsx state useDashboardStore.ts types index.ts App.tsx main.tsx index.html package-lock.json package.json README.md tsconfig.json tsconfig.node.json vite.config.ts 大纲 时间线 Cue-Pro 暂无编辑建议，请先进行编码操作… 已处理 0/0 个变更点 Claude Code Codex 8 0 CUE TypeScript LF UTF-8 空格: 2 行 82，列 1"
+  },
+  "screenshotPath": "D:\\workplace\\openclaw-trae\\out\\trae_marking\\session_probe_diagnostics\\account_1_T013_round_3_after_send_timeout_check.png",
+  "error": null,
+  "diagnostics": {
+    "title": "client.ts - T013 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "contentCount": 3,
+    "composerTop": 724,
+    "labelCount": 0,
+    "candidateCount": 237,
+    "candidates": [
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 74,
+          "right": 435,
+          "bottom": 94,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 84
+        },
+        "contentText": "我需要先了解项目结构和上一轮的工作内容，以便继续完成功能补全。让我先探索代码库。Search Agent探索项目结构和功能T013在工作区搜索 '**/*.js'在工作区搜索 '**/*.ts'在工作区搜索 '**/*.tsx'在工作区搜索 'drag'Relevant Code Snippets d:/workpla"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 74,
+          "right": 435,
+          "bottom": 94,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 84
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解项目结构和上一轮的工作内容，以便继续完成功能补全。让我先探索代码库。Search Agent探索项目结构和功能T013在工作区搜索 '**/*.js'在工作区搜索 '**/*.ts'在工作区搜索 '**/*.tsx'在工作区搜索 'drag'Relevant Code Snipp"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 106,
+          "right": 435,
+          "bottom": 126,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 116
+        },
+        "contentText": "我需要先了解项目结构和上一轮的工作内容，以便继续完成功能补全。让我先探索代码库。Search Agent探索项目结构和功能T013在工作区搜索 '**/*.js'在工作区搜索 '**/*.ts'在工作区搜索 '**/*.tsx'在工作区搜索 'drag'Relevant Code Snippets d:/workpla"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 106,
+          "right": 435,
+          "bottom": 126,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 116
+        },
+        "contentText": "我需要先了解项目结构和上一轮的工作内容，以便继续完成功能补全。让我先探索代码库。Search Agent探索项目结构和功能T013在工作区搜索 '**/*.js'在工作区搜索 '**/*.ts'在工作区搜索 '**/*.tsx'在工作区搜索 'drag'Relevant Code Snippets d:/workpla"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 106,
+          "right": 435,
+          "bottom": 126,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 116
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解项目结构和上一轮的工作内容，以便继续完成功能补全。让我先探索代码库。Search Agent探索项目结构和功能T013在工作区搜索 '**/*.js'在工作区搜索 '**/*.ts'在工作区搜索 '**/*.tsx'在工作区搜索 'drag'Relevant Code Snipp"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 138,
+          "right": 435,
+          "bottom": 158,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 148
+        },
+        "contentText": "我需要先了解项目结构和上一轮的工作内容，以便继续完成功能补全。让我先探索代码库。Search Agent探索项目结构和功能T013在工作区搜索 '**/*.js'在工作区搜索 '**/*.ts'在工作区搜索 '**/*.tsx'在工作区搜索 'drag'Relevant Code Snippets d:/workpla"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 138,
+          "right": 435,
+          "bottom": 158,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 148
+        },
+        "contentText": "我需要先了解项目结构和上一轮的工作内容，以便继续完成功能补全。让我先探索代码库。Search Agent探索项目结构和功能T013在工作区搜索 '**/*.js'在工作区搜索 '**/*.ts'在工作区搜索 '**/*.tsx'在工作区搜索 'drag'Relevant Code Snippets d:/workpla"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 138,
+          "right": 435,
+          "bottom": 158,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 148
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解项目结构和上一轮的工作内容，以便继续完成功能补全。让我先探索代码库。Search Agent探索项目结构和功能T013在工作区搜索 '**/*.js'在工作区搜索 '**/*.ts'在工作区搜索 '**/*.tsx'在工作区搜索 'drag'Relevant Code Snipp"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 170,
+          "right": 435,
+          "bottom": 190,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 180
+        },
+        "contentText": "我需要先了解项目结构和上一轮的工作内容，以便继续完成功能补全。让我先探索代码库。Search Agent探索项目结构和功能T013在工作区搜索 '**/*.js'在工作区搜索 '**/*.ts'在工作区搜索 '**/*.tsx'在工作区搜索 'drag'Relevant Code Snippets d:/workpla"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 170,
+          "right": 435,
+          "bottom": 190,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 180
+        },
+        "contentText": "我需要先了解项目结构和上一轮的工作内容，以便继续完成功能补全。让我先探索代码库。Search Agent探索项目结构和功能T013在工作区搜索 '**/*.js'在工作区搜索 '**/*.ts'在工作区搜索 '**/*.tsx'在工作区搜索 'drag'Relevant Code Snippets d:/workpla"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 170,
+          "right": 435,
+          "bottom": 190,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 180
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解项目结构和上一轮的工作内容，以便继续完成功能补全。让我先探索代码库。Search Agent探索项目结构和功能T013在工作区搜索 '**/*.js'在工作区搜索 '**/*.ts'在工作区搜索 '**/*.tsx'在工作区搜索 'drag'Relevant Code Snipp"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 266,
+          "right": 435,
+          "bottom": 286,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 276
+        },
+        "contentText": "我需要先了解项目结构和上一轮的工作内容，以便继续完成功能补全。让我先探索代码库。Search Agent探索项目结构和功能T013在工作区搜索 '**/*.js'在工作区搜索 '**/*.ts'在工作区搜索 '**/*.tsx'在工作区搜索 'drag'Relevant Code Snippets d:/workpla"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 266,
+          "right": 435,
+          "bottom": 286,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 276
+        },
+        "contentText": "我需要先了解项目结构和上一轮的工作内容，以便继续完成功能补全。让我先探索代码库。Search Agent探索项目结构和功能T013在工作区搜索 '**/*.js'在工作区搜索 '**/*.ts'在工作区搜索 '**/*.tsx'在工作区搜索 'drag'Relevant Code Snippets d:/workpla"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 266,
+          "right": 435,
+          "bottom": 286,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 276
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解项目结构和上一轮的工作内容，以便继续完成功能补全。让我先探索代码库。Search Agent探索项目结构和功能T013在工作区搜索 '**/*.js'在工作区搜索 '**/*.ts'在工作区搜索 '**/*.tsx'在工作区搜索 'drag'Relevant Code Snipp"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 566,
+          "right": 435,
+          "bottom": 586,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 576
+        },
+        "contentText": "我需要先了解项目结构和上一轮的工作内容，以便继续完成功能补全。让我先探索代码库。Search Agent探索项目结构和功能T013在工作区搜索 '**/*.js'在工作区搜索 '**/*.ts'在工作区搜索 '**/*.tsx'在工作区搜索 'drag'Relevant Code Snippets d:/workpla"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 566,
+          "right": 435,
+          "bottom": 586,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 576
+        },
+        "contentText": "我需要先了解项目结构和上一轮的工作内容，以便继续完成功能补全。让我先探索代码库。Search Agent探索项目结构和功能T013在工作区搜索 '**/*.js'在工作区搜索 '**/*.ts'在工作区搜索 '**/*.tsx'在工作区搜索 'drag'Relevant Code Snippets d:/workpla"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 566,
+          "right": 435,
+          "bottom": 586,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 576
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解项目结构和上一轮的工作内容，以便继续完成功能补全。让我先探索代码库。Search Agent探索项目结构和功能T013在工作区搜索 '**/*.js'在工作区搜索 '**/*.ts'在工作区搜索 '**/*.tsx'在工作区搜索 'drag'Relevant Code Snipp"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 598,
+          "right": 435,
+          "bottom": 618,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 608
+        },
+        "contentText": "我需要先了解项目结构和上一轮的工作内容，以便继续完成功能补全。让我先探索代码库。Search Agent探索项目结构和功能T013在工作区搜索 '**/*.js'在工作区搜索 '**/*.ts'在工作区搜索 '**/*.tsx'在工作区搜索 'drag'Relevant Code Snippets d:/workpla"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 598,
+          "right": 435,
+          "bottom": 618,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 608
+        },
+        "contentText": "我需要先了解项目结构和上一轮的工作内容，以便继续完成功能补全。让我先探索代码库。Search Agent探索项目结构和功能T013在工作区搜索 '**/*.js'在工作区搜索 '**/*.ts'在工作区搜索 '**/*.tsx'在工作区搜索 'drag'Relevant Code Snippets d:/workpla"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 598,
+          "right": 435,
+          "bottom": 618,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 608
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解项目结构和上一轮的工作内容，以便继续完成功能补全。让我先探索代码库。Search Agent探索项目结构和功能T013在工作区搜索 '**/*.js'在工作区搜索 '**/*.ts'在工作区搜索 '**/*.tsx'在工作区搜索 'drag'Relevant Code Snipp"
+      }
+    ]
+  }
+}

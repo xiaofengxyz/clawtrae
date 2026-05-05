@@ -1,0 +1,395 @@
+{
+  "ok": false,
+  "sessionId": "",
+  "clipboardPreview": "",
+  "copyAttempt": null,
+  "target": {
+    "title": "route.ts - T007 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "inspectedTargetCount": 4,
+    "browser": "Chrome/142.0.7444.235"
+  },
+  "sessionIdSource": "",
+  "domScan": {
+    "sessionIds": [],
+    "sourceCount": 0,
+    "sources": []
+  },
+  "busyScan": {
+    "isBusy": true,
+    "topTaskCard": {
+      "text": "SaaS用量封顶与账单预估 进行中 04:34",
+      "rect": {
+        "left": 12,
+        "top": 131,
+        "right": 387,
+        "bottom": 193,
+        "width": 375,
+        "height": 62,
+        "x": 199.5,
+        "y": 162
+      }
+    },
+    "busyTerms": [
+      "进行中"
+    ],
+    "incompletePlans": [
+      "0/8 已完成",
+      "1/8 已完成",
+      "2/8 已完成"
+    ],
+    "preview": "etCurrentMonthRange, getNextBillingDate, formatCurrency, calculateUsagePercentage } from '@/lib/utils' export async function GET(request: NextRequest) { try { const { searchParams } = new URL(request.url) const teamId = searchParams.get('teamId') if (!teamId) { throw new BadRequestError('Team ID is required') } const team = await prisma.team.findUnique({ where: { id: teamId }, include: { subscriptions: { where: { status: SubscriptionStatus.ACTIVE }, include: { plan: true, }, }, usageLimits: true, }, }) if (!team) { throw new NotFoundError('Team not found') } const { start, end } = getCurrentMonthRange() const nextBillingDate = getNextBillingDate(start) Alt+N Alt+Y 资源管理器 文件 app api invoices estimate route.ts route.ts plans route.ts subscriptions route.ts teams [teamId] route.ts route.ts usage-events route.ts usage-limits route.ts page.tsx lib errors.ts items.ts prisma.ts utils.ts prisma 大纲 时间线 Cue-Pro 暂无编辑建议，请先进行编码操作… 已处理 0/0 个变更点 Claude Code Codex 0 0 CUE TypeScript UTF-8 空格: 4 行 1，列 1"
+  },
+  "screenshotPath": "D:\\workplace\\openclaw-trae\\out\\trae_marking\\session_probe_diagnostics\\account_1_T007_round_1_monitor_0300.png",
+  "error": null,
+  "diagnostics": {
+    "title": "route.ts - T007 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "contentCount": 3,
+    "composerTop": 724,
+    "labelCount": 0,
+    "candidateCount": 468,
+    "candidates": [
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 589,
+          "right": 464,
+          "bottom": 605,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 597
+        },
+        "contentText": "我需要先了解项目的现有结构和代码，特别是与团队、订阅、用量相关的部分。让我开始探索代码库。在工作区搜索 '**/prisma/schema.prisma'T007Search Agent探索项目结构T007在工作区搜索 '**/prisma/**'在工作区搜索 '**/models/**'在工作区搜索 '**/lib/"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 589,
+          "right": 464,
+          "bottom": 605,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 597
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解项目的现有结构和代码，特别是与团队、订阅、用量相关的部分。让我开始探索代码库。在工作区搜索 '**/prisma/schema.prisma'T007Search Agent探索项目结构T007在工作区搜索 '**/prisma/**'在工作区搜索 '**/models/**'在"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 599,
+          "right": 464,
+          "bottom": 615,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 607
+        },
+        "contentText": "我需要先了解项目的现有结构和代码，特别是与团队、订阅、用量相关的部分。让我开始探索代码库。在工作区搜索 '**/prisma/schema.prisma'T007Search Agent探索项目结构T007在工作区搜索 '**/prisma/**'在工作区搜索 '**/models/**'在工作区搜索 '**/lib/"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 599,
+          "right": 464,
+          "bottom": 615,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 607
+        },
+        "contentText": "我需要先了解项目的现有结构和代码，特别是与团队、订阅、用量相关的部分。让我开始探索代码库。在工作区搜索 '**/prisma/schema.prisma'T007Search Agent探索项目结构T007在工作区搜索 '**/prisma/**'在工作区搜索 '**/models/**'在工作区搜索 '**/lib/"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 599,
+          "right": 464,
+          "bottom": 615,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 607
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解项目的现有结构和代码，特别是与团队、订阅、用量相关的部分。让我开始探索代码库。在工作区搜索 '**/prisma/schema.prisma'T007Search Agent探索项目结构T007在工作区搜索 '**/prisma/**'在工作区搜索 '**/models/**'在"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 613,
+          "right": 464,
+          "bottom": 629,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 621
+        },
+        "contentText": "我需要先了解项目的现有结构和代码，特别是与团队、订阅、用量相关的部分。让我开始探索代码库。在工作区搜索 '**/prisma/schema.prisma'T007Search Agent探索项目结构T007在工作区搜索 '**/prisma/**'在工作区搜索 '**/models/**'在工作区搜索 '**/lib/"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 613,
+          "right": 464,
+          "bottom": 629,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 621
+        },
+        "contentText": "我需要先了解项目的现有结构和代码，特别是与团队、订阅、用量相关的部分。让我开始探索代码库。在工作区搜索 '**/prisma/schema.prisma'T007Search Agent探索项目结构T007在工作区搜索 '**/prisma/**'在工作区搜索 '**/models/**'在工作区搜索 '**/lib/"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 613,
+          "right": 464,
+          "bottom": 629,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 621
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解项目的现有结构和代码，特别是与团队、订阅、用量相关的部分。让我开始探索代码库。在工作区搜索 '**/prisma/schema.prisma'T007Search Agent探索项目结构T007在工作区搜索 '**/prisma/**'在工作区搜索 '**/models/**'在"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 623,
+          "right": 464,
+          "bottom": 639,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 631
+        },
+        "contentText": "我需要先了解项目的现有结构和代码，特别是与团队、订阅、用量相关的部分。让我开始探索代码库。在工作区搜索 '**/prisma/schema.prisma'T007Search Agent探索项目结构T007在工作区搜索 '**/prisma/**'在工作区搜索 '**/models/**'在工作区搜索 '**/lib/"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 623,
+          "right": 464,
+          "bottom": 639,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 631
+        },
+        "contentText": "我需要先了解项目的现有结构和代码，特别是与团队、订阅、用量相关的部分。让我开始探索代码库。在工作区搜索 '**/prisma/schema.prisma'T007Search Agent探索项目结构T007在工作区搜索 '**/prisma/**'在工作区搜索 '**/models/**'在工作区搜索 '**/lib/"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 623,
+          "right": 464,
+          "bottom": 639,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 631
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解项目的现有结构和代码，特别是与团队、订阅、用量相关的部分。让我开始探索代码库。在工作区搜索 '**/prisma/schema.prisma'T007Search Agent探索项目结构T007在工作区搜索 '**/prisma/**'在工作区搜索 '**/models/**'在"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 647,
+          "right": 464,
+          "bottom": 663,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 655
+        },
+        "contentText": "我需要先了解项目的现有结构和代码，特别是与团队、订阅、用量相关的部分。让我开始探索代码库。在工作区搜索 '**/prisma/schema.prisma'T007Search Agent探索项目结构T007在工作区搜索 '**/prisma/**'在工作区搜索 '**/models/**'在工作区搜索 '**/lib/"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 647,
+          "right": 464,
+          "bottom": 663,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 655
+        },
+        "contentText": "我需要先了解项目的现有结构和代码，特别是与团队、订阅、用量相关的部分。让我开始探索代码库。在工作区搜索 '**/prisma/schema.prisma'T007Search Agent探索项目结构T007在工作区搜索 '**/prisma/**'在工作区搜索 '**/models/**'在工作区搜索 '**/lib/"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 647,
+          "right": 464,
+          "bottom": 663,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 655
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解项目的现有结构和代码，特别是与团队、订阅、用量相关的部分。让我开始探索代码库。在工作区搜索 '**/prisma/schema.prisma'T007Search Agent探索项目结构T007在工作区搜索 '**/prisma/**'在工作区搜索 '**/models/**'在"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 671,
+          "right": 464,
+          "bottom": 687,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 679
+        },
+        "contentText": "我需要先了解项目的现有结构和代码，特别是与团队、订阅、用量相关的部分。让我开始探索代码库。在工作区搜索 '**/prisma/schema.prisma'T007Search Agent探索项目结构T007在工作区搜索 '**/prisma/**'在工作区搜索 '**/models/**'在工作区搜索 '**/lib/"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 671,
+          "right": 464,
+          "bottom": 687,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 679
+        },
+        "contentText": "我需要先了解项目的现有结构和代码，特别是与团队、订阅、用量相关的部分。让我开始探索代码库。在工作区搜索 '**/prisma/schema.prisma'T007Search Agent探索项目结构T007在工作区搜索 '**/prisma/**'在工作区搜索 '**/models/**'在工作区搜索 '**/lib/"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 671,
+          "right": 464,
+          "bottom": 687,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 679
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解项目的现有结构和代码，特别是与团队、订阅、用量相关的部分。让我开始探索代码库。在工作区搜索 '**/prisma/schema.prisma'T007Search Agent探索项目结构T007在工作区搜索 '**/prisma/**'在工作区搜索 '**/models/**'在"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 695,
+          "right": 464,
+          "bottom": 711,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 703
+        },
+        "contentText": "我需要先了解项目的现有结构和代码，特别是与团队、订阅、用量相关的部分。让我开始探索代码库。在工作区搜索 '**/prisma/schema.prisma'T007Search Agent探索项目结构T007在工作区搜索 '**/prisma/**'在工作区搜索 '**/models/**'在工作区搜索 '**/lib/"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 695,
+          "right": 464,
+          "bottom": 711,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 703
+        },
+        "contentText": "我需要先了解项目的现有结构和代码，特别是与团队、订阅、用量相关的部分。让我开始探索代码库。在工作区搜索 '**/prisma/schema.prisma'T007Search Agent探索项目结构T007在工作区搜索 '**/prisma/**'在工作区搜索 '**/models/**'在工作区搜索 '**/lib/"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 695,
+          "right": 464,
+          "bottom": 711,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 703
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解项目的现有结构和代码，特别是与团队、订阅、用量相关的部分。让我开始探索代码库。在工作区搜索 '**/prisma/schema.prisma'T007Search Agent探索项目结构T007在工作区搜索 '**/prisma/**'在工作区搜索 '**/models/**'在"
+      }
+    ]
+  }
+}

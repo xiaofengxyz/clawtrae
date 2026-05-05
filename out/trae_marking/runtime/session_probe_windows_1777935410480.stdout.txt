@@ -1,0 +1,395 @@
+{
+  "ok": false,
+  "sessionId": "",
+  "clipboardPreview": "",
+  "copyAttempt": null,
+  "target": {
+    "title": "useReconciliation.test.ts - T010 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "inspectedTargetCount": 5,
+    "browser": "Chrome/142.0.7444.235"
+  },
+  "sessionIdSource": "",
+  "domScan": {
+    "sessionIds": [],
+    "sourceCount": 0,
+    "sources": []
+  },
+  "busyScan": {
+    "isBusy": true,
+    "topTaskCard": {
+      "text": "补齐乐观更新回滚和焦点管理测试 进行中 06:53",
+      "rect": {
+        "left": 12,
+        "top": 131,
+        "right": 387,
+        "bottom": 193,
+        "width": 375,
+        "height": 62,
+        "x": 199.5,
+        "y": 162
+      }
+    },
+    "busyTerms": [
+      "进行中"
+    ],
+    "incompletePlans": [
+      "0/6 已完成",
+      "1/6 已完成",
+      "2/6 已完成"
+    ],
+    "preview": "ached data before mutation', async () => { const idsToMark: Id[] = ['non-existent-id']; vi.mocked(reconciliationApi.batchMarkResolved).mockRejectedValueOnce( new Error('Mutation failed') ); const { result } = renderHook(() => useBatchMarkResolved(), { wrapper: ({ children }) => wrapper({ children, queryClient }), }); await act(async () => { try { await result.current.mutateAsync({ ids: idsToMark, resolutionType: 'adjustment' as ResolutionType, }); } catch (e) { // Expected error } }); await waitFor(() => { 资源管理器 文件 useAttachments.ts useDashboardStats.ts useGroupsAndRules.ts useReconciliation.test.ts useReconciliation.ts useTransactions.ts state index.ts useDashboardStore.ts useFilterStore.ts useSelectionStore.ts useUIStore.ts useWorkflowStore.ts test fixtures.ts setup.ts test-utils.tsx types attachment.ts common.ts errors.ts index.ts reconciliation.ts transaction.ts utils hooks src 大纲 时间线 Cue-Pro 暂无编辑建议，请先进行编码操作… 已处理 0/0 个变更点 Claude Code Codex 556 0 CUE TypeScript UTF-8 空格: 4 行 182，列 1"
+  },
+  "screenshotPath": "D:\\workplace\\openclaw-trae\\out\\trae_marking\\session_probe_diagnostics\\account_1_T010_round_3_monitor_0656.png",
+  "error": null,
+  "diagnostics": {
+    "title": "useReconciliation.test.ts - T010 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "contentCount": 3,
+    "composerTop": 724,
+    "labelCount": 0,
+    "candidateCount": 399,
+    "candidates": [
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 613,
+          "right": 464,
+          "bottom": 629,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 621
+        },
+        "contentText": "让我先探索项目结构和了解现有的测试环境，以便补齐需要的测试。T010在工作区搜索 '**/*.test.{ts,tsx}'src\\components\\BatchOperationPanel.tsxThought让我继续探索项目的测试配置和相关的 hooks 实现：package.jsonsrc\\hooks\\useRe"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 613,
+          "right": 464,
+          "bottom": 629,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 621
+        },
+        "contentText": "SOLO Coder思考过程让我先探索项目结构和了解现有的测试环境，以便补齐需要的测试。T010在工作区搜索 '**/*.test.{ts,tsx}'src\\components\\BatchOperationPanel.tsxThought让我继续探索项目的测试配置和相关的 hooks 实现：package.jsons"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 622,
+          "right": 464,
+          "bottom": 638,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 630
+        },
+        "contentText": "让我先探索项目结构和了解现有的测试环境，以便补齐需要的测试。T010在工作区搜索 '**/*.test.{ts,tsx}'src\\components\\BatchOperationPanel.tsxThought让我继续探索项目的测试配置和相关的 hooks 实现：package.jsonsrc\\hooks\\useRe"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 622,
+          "right": 464,
+          "bottom": 638,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 630
+        },
+        "contentText": "让我先探索项目结构和了解现有的测试环境，以便补齐需要的测试。T010在工作区搜索 '**/*.test.{ts,tsx}'src\\components\\BatchOperationPanel.tsxThought让我继续探索项目的测试配置和相关的 hooks 实现：package.jsonsrc\\hooks\\useRe"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 622,
+          "right": 464,
+          "bottom": 638,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 630
+        },
+        "contentText": "SOLO Coder思考过程让我先探索项目结构和了解现有的测试环境，以便补齐需要的测试。T010在工作区搜索 '**/*.test.{ts,tsx}'src\\components\\BatchOperationPanel.tsxThought让我继续探索项目的测试配置和相关的 hooks 实现：package.jsons"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 637,
+          "right": 464,
+          "bottom": 653,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 645
+        },
+        "contentText": "让我先探索项目结构和了解现有的测试环境，以便补齐需要的测试。T010在工作区搜索 '**/*.test.{ts,tsx}'src\\components\\BatchOperationPanel.tsxThought让我继续探索项目的测试配置和相关的 hooks 实现：package.jsonsrc\\hooks\\useRe"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 637,
+          "right": 464,
+          "bottom": 653,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 645
+        },
+        "contentText": "让我先探索项目结构和了解现有的测试环境，以便补齐需要的测试。T010在工作区搜索 '**/*.test.{ts,tsx}'src\\components\\BatchOperationPanel.tsxThought让我继续探索项目的测试配置和相关的 hooks 实现：package.jsonsrc\\hooks\\useRe"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 637,
+          "right": 464,
+          "bottom": 653,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 645
+        },
+        "contentText": "SOLO Coder思考过程让我先探索项目结构和了解现有的测试环境，以便补齐需要的测试。T010在工作区搜索 '**/*.test.{ts,tsx}'src\\components\\BatchOperationPanel.tsxThought让我继续探索项目的测试配置和相关的 hooks 实现：package.jsons"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 646,
+          "right": 464,
+          "bottom": 662,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 654
+        },
+        "contentText": "让我先探索项目结构和了解现有的测试环境，以便补齐需要的测试。T010在工作区搜索 '**/*.test.{ts,tsx}'src\\components\\BatchOperationPanel.tsxThought让我继续探索项目的测试配置和相关的 hooks 实现：package.jsonsrc\\hooks\\useRe"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 646,
+          "right": 464,
+          "bottom": 662,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 654
+        },
+        "contentText": "让我先探索项目结构和了解现有的测试环境，以便补齐需要的测试。T010在工作区搜索 '**/*.test.{ts,tsx}'src\\components\\BatchOperationPanel.tsxThought让我继续探索项目的测试配置和相关的 hooks 实现：package.jsonsrc\\hooks\\useRe"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 646,
+          "right": 464,
+          "bottom": 662,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 654
+        },
+        "contentText": "SOLO Coder思考过程让我先探索项目结构和了解现有的测试环境，以便补齐需要的测试。T010在工作区搜索 '**/*.test.{ts,tsx}'src\\components\\BatchOperationPanel.tsxThought让我继续探索项目的测试配置和相关的 hooks 实现：package.jsons"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 661,
+          "right": 464,
+          "bottom": 677,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 669
+        },
+        "contentText": "让我先探索项目结构和了解现有的测试环境，以便补齐需要的测试。T010在工作区搜索 '**/*.test.{ts,tsx}'src\\components\\BatchOperationPanel.tsxThought让我继续探索项目的测试配置和相关的 hooks 实现：package.jsonsrc\\hooks\\useRe"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 661,
+          "right": 464,
+          "bottom": 677,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 669
+        },
+        "contentText": "让我先探索项目结构和了解现有的测试环境，以便补齐需要的测试。T010在工作区搜索 '**/*.test.{ts,tsx}'src\\components\\BatchOperationPanel.tsxThought让我继续探索项目的测试配置和相关的 hooks 实现：package.jsonsrc\\hooks\\useRe"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 661,
+          "right": 464,
+          "bottom": 677,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 669
+        },
+        "contentText": "SOLO Coder思考过程让我先探索项目结构和了解现有的测试环境，以便补齐需要的测试。T010在工作区搜索 '**/*.test.{ts,tsx}'src\\components\\BatchOperationPanel.tsxThought让我继续探索项目的测试配置和相关的 hooks 实现：package.jsons"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 448,
+          "top": 670,
+          "right": 464,
+          "bottom": 686,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 678
+        },
+        "contentText": "让我先探索项目结构和了解现有的测试环境，以便补齐需要的测试。T010在工作区搜索 '**/*.test.{ts,tsx}'src\\components\\BatchOperationPanel.tsxThought让我继续探索项目的测试配置和相关的 hooks 实现：package.jsonsrc\\hooks\\useRe"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 448,
+          "top": 670,
+          "right": 464,
+          "bottom": 686,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 678
+        },
+        "contentText": "让我先探索项目结构和了解现有的测试环境，以便补齐需要的测试。T010在工作区搜索 '**/*.test.{ts,tsx}'src\\components\\BatchOperationPanel.tsxThought让我继续探索项目的测试配置和相关的 hooks 实现：package.jsonsrc\\hooks\\useRe"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 448,
+          "top": 670,
+          "right": 464,
+          "bottom": 686,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 678
+        },
+        "contentText": "SOLO Coder思考过程让我先探索项目结构和了解现有的测试环境，以便补齐需要的测试。T010在工作区搜索 '**/*.test.{ts,tsx}'src\\components\\BatchOperationPanel.tsxThought让我继续探索项目的测试配置和相关的 hooks 实现：package.jsons"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 694,
+          "right": 464,
+          "bottom": 710,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 702
+        },
+        "contentText": "让我先探索项目结构和了解现有的测试环境，以便补齐需要的测试。T010在工作区搜索 '**/*.test.{ts,tsx}'src\\components\\BatchOperationPanel.tsxThought让我继续探索项目的测试配置和相关的 hooks 实现：package.jsonsrc\\hooks\\useRe"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 694,
+          "right": 464,
+          "bottom": 710,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 702
+        },
+        "contentText": "让我先探索项目结构和了解现有的测试环境，以便补齐需要的测试。T010在工作区搜索 '**/*.test.{ts,tsx}'src\\components\\BatchOperationPanel.tsxThought让我继续探索项目的测试配置和相关的 hooks 实现：package.jsonsrc\\hooks\\useRe"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 694,
+          "right": 464,
+          "bottom": 710,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 702
+        },
+        "contentText": "SOLO Coder思考过程让我先探索项目结构和了解现有的测试环境，以便补齐需要的测试。T010在工作区搜索 '**/*.test.{ts,tsx}'src\\components\\BatchOperationPanel.tsxThought让我继续探索项目的测试配置和相关的 hooks 实现：package.jsons"
+      }
+    ]
+  }
+}

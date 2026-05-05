@@ -1,0 +1,25 @@
+{
+  "scripts": {
+    "dev": "remix vite:dev",
+    "test": "vitest",
+    "test:run": "vitest run"
+  },
+  "dependencies": {
+    "@remix-run/node": "latest",
+    "@remix-run/react": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "@prisma/client": "latest"
+  },
+  "devDependencies": {
+    "@remix-run/dev": "latest",
+    "vitest": "latest",
+    "vite": "latest",
+    "vite-tsconfig-paths": "latest",
+    "typescript": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "@types/node": "latest",
+    "prisma": "latest"
+  }
+}

@@ -1,0 +1,40 @@
+[2026-05-05T01:56:18+08:00] Starting Hermes cycle 1 for account_1; progress=3|147|0|T002:round_1
+Traceback (most recent call last):
+  File "/home/xiaofeng/.local/bin/hermes", line 8, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/xiaofeng/.venvs/hermes/lib/python3.12/site-packages/hermes_cli/main.py", line 8444, in main
+    args.func(args)
+  File "/home/xiaofeng/.venvs/hermes/lib/python3.12/site-packages/hermes_cli/main.py", line 1131, in cmd_chat
+    cli_main(**kwargs)
+  File "/home/xiaofeng/.venvs/hermes/lib/python3.12/site-packages/cli.py", line 10541, in main
+    result = cli.agent.run_conversation(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/xiaofeng/.venvs/hermes/lib/python3.12/site-packages/run_agent.py", line 11265, in run_conversation
+    self._execute_tool_calls(assistant_message, messages, effective_task_id, api_call_count)
+  File "/home/xiaofeng/.venvs/hermes/lib/python3.12/site-packages/run_agent.py", line 7717, in _execute_tool_calls
+    return self._execute_tool_calls_sequential(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/xiaofeng/.venvs/hermes/lib/python3.12/site-packages/run_agent.py", line 8404, in _execute_tool_calls_sequential
+    function_result = handle_function_call(
+                      ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/xiaofeng/.venvs/hermes/lib/python3.12/site-packages/model_tools.py", line 508, in handle_function_call
+    result = registry.dispatch(
+             ^^^^^^^^^^^^^^^^^^
+  File "/home/xiaofeng/.venvs/hermes/lib/python3.12/site-packages/tools/registry.py", line 306, in dispatch
+    return entry.handler(args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/xiaofeng/.venvs/hermes/lib/python3.12/site-packages/tools/terminal_tool.py", line 1736, in _handle_terminal
+    return terminal_tool(
+           ^^^^^^^^^^^^^^
+  File "/home/xiaofeng/.venvs/hermes/lib/python3.12/site-packages/tools/terminal_tool.py", line 1450, in terminal_tool
+    result = env.execute(command, **execute_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/xiaofeng/.venvs/hermes/lib/python3.12/site-packages/tools/environments/base.py", line 677, in execute
+    result = self._wait_for_process(proc, timeout=effective_timeout)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/xiaofeng/.venvs/hermes/lib/python3.12/site-packages/tools/environments/base.py", line 533, in _wait_for_process
+    time.sleep(0.2)
+  File "/home/xiaofeng/.venvs/hermes/lib/python3.12/site-packages/cli.py", line 10501, in _signal_handler_q
+    raise KeyboardInterrupt()
+KeyboardInterrupt

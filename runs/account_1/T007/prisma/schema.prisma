@@ -1,3 +1,158 @@
-datasource db { provider = "postgresql"; url = env("DATABASE_URL") }
-                    generator client { provider = "prisma-client-js" }
-                    model Item { id String @id @default(cuid()) name String createdAt DateTime @default(now()) }
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+enum PlanType {
+  FREE
+  PRO
+  ENTERPRISE
+}
+
+enum SubscriptionStatus {
+  ACTIVE
+  INACTIVE
+  PAUSED
+  CANCELED
+  EXPIRED
+}
+
+enum UsageType {
+  API_CALLS
+  STORAGE
+  USERS
+  BANDWIDTH
+}
+
+enum InvoiceStatus {
+  DRAFT
+  PENDING
+  PAID
+  OVERDUE
+  CANCELED
+}
+
+enum AlertType {
+  USAGE_WARNING
+  USAGE_EXCEEDED
+  BILLING_REMINDER
+  SUBSCRIPTION_EXPIRY
+}
+
+enum AlertStatus {
+  UNREAD
+  READ
+  DISMISSED
+}
+
+model Team {
+  id        String    @id @default(cuid())
+  name      String
+  createdAt DateTime  @default(now())
+  updatedAt DateTime  @updatedAt
+
+  subscriptions Subscription[]
+  usageEvents   UsageEvent[]
+  usageLimits   UsageLimit[]
+  invoices      Invoice[]
+  alerts        Alert[]
+}
+
+model Plan {
+  id          String    @id @default(cuid())
+  name        String
+  type        PlanType  @unique
+  description String?
+  price       Decimal   @default(0)
+  currency    String    @default("USD")
+  features    String[]
+  limits      Json
+
+  createdAt   DateTime    @default(now())
+  updatedAt DateTime    @updatedAt
+
+  subscriptions Subscription[]
+}
+
+model Subscription {
+  id        String             @id @default(cuid())
+  teamId    String
+  planId    String
+  status    SubscriptionStatus   @default(ACTIVE)
+  startDate DateTime
+  endDate   DateTime?
+
+  team      Team     @relation(fields: [teamId], references: [id], onDelete: Cascade)
+  plan      Plan     @relation(fields: [planId], references: [id], onDelete: Cascade)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([teamId, planId])
+}
+
+model UsageEvent {
+  id        String    @id @default(cuid())
+  teamId    String
+  type      UsageType
+  amount    Decimal   @default(0)
+  metadata  Json?
+  timestamp DateTime  @default(now())
+
+  team      Team      @relation(fields: [teamId], references: [id], onDelete: Cascade)
+
+  createdAt DateTime  @default(now())
+}
+
+model UsageLimit {
+  id          String    @id @default(cuid())
+  teamId      String
+  type        UsageType
+  limit       Decimal   @default(0)
+  softLimit   Decimal?
+  hardLimit   Decimal
+
+  team        Team      @relation(fields: [teamId], references: [id], onDelete: Cascade)
+
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+
+  @@unique([teamId, type])
+}
+
+model Invoice {
+  id          String        @id @default(cuid())
+  teamId      String
+  status      InvoiceStatus @default(DRAFT)
+  amount      Decimal       @default(0)
+  currency    String        @default("USD")
+  dueDate     DateTime?
+  paidAt      DateTime?
+  periodStart DateTime
+  periodEnd   DateTime
+  metadata    Json?
+
+  team        Team          @relation(fields: [teamId], references: [id], onDelete: Cascade)
+
+  createdAt   DateTime      @default(now())
+  updatedAt   DateTime      @updatedAt
+}
+
+model Alert {
+  id          String      @id @default(cuid())
+  teamId      String
+  type        AlertType
+  status      AlertStatus @default(UNREAD)
+  title       String
+  message     String
+  metadata    Json?
+
+  team        Team        @relation(fields: [teamId], references: [id], onDelete: Cascade)
+
+  createdAt   DateTime    @default(now())
+  updatedAt   DateTime    @updatedAt
+}

@@ -1,0 +1,11 @@
+export const GAME_CONFIG = {
+  TILE_SIZE: 48,
+  GRID_COLOR: 0x2a2a4e,
+  WALL_COLOR: 0x1a1a2e,
+  EMPTY_COLOR: 0x3a3a5e,
+  PLAYER_COLOR: 0xff6b6b,
+  GOAL_COLOR: 0x4ecdc4,
+  MOVE_SPEED: 150,
+  CANVAS_WIDTH: 800,
+  CANVAS_HEIGHT: 600
+} as const;
