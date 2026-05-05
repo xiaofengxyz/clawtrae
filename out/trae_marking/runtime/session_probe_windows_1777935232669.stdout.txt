@@ -1,0 +1,392 @@
+{
+  "ok": false,
+  "sessionId": "",
+  "clipboardPreview": "",
+  "copyAttempt": null,
+  "target": {
+    "title": "BatchOperationPanel.tsx - T010 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "inspectedTargetCount": 5,
+    "browser": "Chrome/142.0.7444.235"
+  },
+  "sessionIdSource": "",
+  "domScan": {
+    "sessionIds": [],
+    "sourceCount": 0,
+    "sources": []
+  },
+  "busyScan": {
+    "isBusy": true,
+    "topTaskCard": {
+      "text": "补齐乐观更新回滚和焦点管理测试 进行中 06:53",
+      "rect": {
+        "left": 12,
+        "top": 131,
+        "right": 387,
+        "bottom": 193,
+        "width": 375,
+        "height": 62,
+        "x": 199.5,
+        "y": 162
+      }
+    },
+    "busyTerms": [
+      "进行中",
+      "思考中"
+    ],
+    "incompletePlans": [],
+    "preview": "ingRule | null>(null); const [previewData, setPreviewData] = useState<{ affectedCount: number; affectedIds: Id[]; totalAmount: number; } | null>(null); const handlePreview = useCallback((rule: ProcessingRule) => { if (!differences) return; const preview = getRuleApplicationPreview(rule, differences.data); setPreviewRule(rule); setPreviewData(preview); }, [differences]); const handleRunRule = useCallback(async (rule: ProcessingRule, dryRun: boolean) => { try { const result = await runRuleMutation.mutateAsync({ if (dryRun) { 资源管理器 文件 node_modules src api client.ts index.ts mock.ts components AttachmentList.tsx AttachmentPreviewModal.tsx BatchOperationPanel.tsx Charts.tsx EmptyState.tsx ErrorBoundary.tsx index.ts UIStates.tsx hooks index.ts queryClient.ts useAttachments.ts useDashboardStats.ts useGroupsAndRules.ts useReconciliation.ts useTransactions.ts state index.ts 大纲 时间线 Cue-Pro 暂无编辑建议，请先进行编码操作… 已处理 0/0 个变更点 Claude Code Codex 553 0 MEM 91% CUE TypeScript JSX CRLF UTF-8 空格: 4 行 215，列 1"
+  },
+  "screenshotPath": "D:\\workplace\\openclaw-trae\\out\\trae_marking\\session_probe_diagnostics\\account_1_T010_round_3_monitor_after_send.png",
+  "error": null,
+  "diagnostics": {
+    "title": "BatchOperationPanel.tsx - T010 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "contentCount": 4,
+    "composerTop": 724,
+    "labelCount": 3,
+    "candidateCount": 262,
+    "candidates": [
+      {
+        "score": 24,
+        "tag": "div",
+        "className": "icd-avatar-name",
+        "text": "icd-avatar-name SOLO Coder",
+        "rect": {
+          "left": 441,
+          "top": 190,
+          "right": 507.15625,
+          "bottom": 208,
+          "width": 66.15625,
+          "height": 18,
+          "x": 474.078125,
+          "y": 199
+        },
+        "contentText": "SOLO Coder思考过程让我先探索项目结构和了解现有的测试环境，以便补齐需要的测试。T010在工作区搜索 '**/*.test.{ts,tsx}'src\\components\\BatchOperationPanel.tsxThought现在我需要了解更多关于项目的测试配置和思考中..."
+      },
+      {
+        "score": 24,
+        "tag": "div",
+        "className": "icd-avatar",
+        "text": "icd-avatar SOLO Coder",
+        "rect": {
+          "left": 415,
+          "top": 189,
+          "right": 507.15625,
+          "bottom": 209,
+          "width": 92.15625,
+          "height": 20,
+          "x": 461.078125,
+          "y": 199
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 24,
+        "tag": "div",
+        "className": "icd-avatar-name",
+        "text": "icd-avatar-name SOLO Coder",
+        "rect": {
+          "left": 441,
+          "top": 190,
+          "right": 507.15625,
+          "bottom": 208,
+          "width": 66.15625,
+          "height": 18,
+          "x": 474.078125,
+          "y": 199
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 24,
+        "tag": "span",
+        "className": "codicon codicon-icube-SmallRight ai-deep-thinking-state-bar__icon",
+        "text": "codicon codicon-icube-SmallRight ai-deep-thinking-state-bar__icon",
+        "rect": {
+          "left": 418.6000061035156,
+          "top": 232,
+          "right": 431.3999938964844,
+          "bottom": 248,
+          "width": 12.79998779296875,
+          "height": 16,
+          "x": 425,
+          "y": 240
+        },
+        "contentText": "SOLO Coder思考过程让我先探索项目结构和了解现有的测试环境，以便补齐需要的测试。T010在工作区搜索 '**/*.test.{ts,tsx}'src\\components\\BatchOperationPanel.tsxThought现在我需要了解更多关于项目的测试配置和思考中..."
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-avatar-img ai-avatar",
+        "text": "icd-avatar-img ai-avatar",
+        "rect": {
+          "left": 415,
+          "top": 189,
+          "right": 435,
+          "bottom": 209,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 199
+        },
+        "contentText": "SOLO Coder思考过程让我先探索项目结构和了解现有的测试环境，以便补齐需要的测试。T010在工作区搜索 '**/*.test.{ts,tsx}'src\\components\\BatchOperationPanel.tsxThought现在我需要了解更多关于项目的测试配置和思考中..."
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "agent-avatar-container dark builder-simple solo-coder",
+        "text": "agent-avatar-container dark builder-simple solo-coder",
+        "rect": {
+          "left": 415,
+          "top": 189,
+          "right": 435,
+          "bottom": 209,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 199
+        },
+        "contentText": "SOLO Coder思考过程让我先探索项目结构和了解现有的测试环境，以便补齐需要的测试。T010在工作区搜索 '**/*.test.{ts,tsx}'src\\components\\BatchOperationPanel.tsxThought现在我需要了解更多关于项目的测试配置和思考中..."
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-avatar-img ai-avatar",
+        "text": "icd-avatar-img ai-avatar",
+        "rect": {
+          "left": 415,
+          "top": 189,
+          "right": 435,
+          "bottom": 209,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 199
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "agent-avatar-container dark builder-simple solo-coder",
+        "text": "agent-avatar-container dark builder-simple solo-coder",
+        "rect": {
+          "left": 415,
+          "top": 189,
+          "right": 435,
+          "bottom": 209,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 199
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 293,
+          "right": 435,
+          "bottom": 313,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 303
+        },
+        "contentText": "让我先探索项目结构和了解现有的测试环境，以便补齐需要的测试。T010在工作区搜索 '**/*.test.{ts,tsx}'src\\components\\BatchOperationPanel.tsxThought现在我需要了解更多关于项目的测试配置和"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 293,
+          "right": 435,
+          "bottom": 313,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 303
+        },
+        "contentText": "让我先探索项目结构和了解现有的测试环境，以便补齐需要的测试。T010在工作区搜索 '**/*.test.{ts,tsx}'src\\components\\BatchOperationPanel.tsxThought现在我需要了解更多关于项目的测试配置和"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 293,
+          "right": 435,
+          "bottom": 313,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 303
+        },
+        "contentText": "SOLO Coder思考过程让我先探索项目结构和了解现有的测试环境，以便补齐需要的测试。T010在工作区搜索 '**/*.test.{ts,tsx}'src\\components\\BatchOperationPanel.tsxThought现在我需要了解更多关于项目的测试配置和思考中..."
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 353,
+          "right": 435,
+          "bottom": 373,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 363
+        },
+        "contentText": "让我先探索项目结构和了解现有的测试环境，以便补齐需要的测试。T010在工作区搜索 '**/*.test.{ts,tsx}'src\\components\\BatchOperationPanel.tsxThought现在我需要了解更多关于项目的测试配置和"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 353,
+          "right": 435,
+          "bottom": 373,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 363
+        },
+        "contentText": "让我先探索项目结构和了解现有的测试环境，以便补齐需要的测试。T010在工作区搜索 '**/*.test.{ts,tsx}'src\\components\\BatchOperationPanel.tsxThought现在我需要了解更多关于项目的测试配置和"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 353,
+          "right": 435,
+          "bottom": 373,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 363
+        },
+        "contentText": "SOLO Coder思考过程让我先探索项目结构和了解现有的测试环境，以便补齐需要的测试。T010在工作区搜索 '**/*.test.{ts,tsx}'src\\components\\BatchOperationPanel.tsxThought现在我需要了解更多关于项目的测试配置和思考中..."
+      },
+      {
+        "score": 116,
+        "tag": "div",
+        "className": "icd-avatar-img ai-avatar",
+        "text": "icd-avatar-img ai-avatar",
+        "rect": {
+          "left": 415,
+          "top": 189,
+          "right": 435,
+          "bottom": 209,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 199
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 116,
+        "tag": "div",
+        "className": "agent-avatar-container dark builder-simple solo-coder",
+        "text": "agent-avatar-container dark builder-simple solo-coder",
+        "rect": {
+          "left": 415,
+          "top": 189,
+          "right": 435,
+          "bottom": 209,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 199
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 116,
+        "tag": "svg",
+        "className": "",
+        "text": "",
+        "rect": {
+          "left": 417.96875,
+          "top": 194,
+          "right": 432.03125,
+          "bottom": 204,
+          "width": 14.0625,
+          "height": 10,
+          "x": 425,
+          "y": 199
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 116,
+        "tag": "div",
+        "className": "icd-avatar-img ai-avatar",
+        "text": "icd-avatar-img ai-avatar",
+        "rect": {
+          "left": 415,
+          "top": 189,
+          "right": 435,
+          "bottom": 209,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 199
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 116,
+        "tag": "div",
+        "className": "agent-avatar-container dark builder-simple solo-coder",
+        "text": "agent-avatar-container dark builder-simple solo-coder",
+        "rect": {
+          "left": 415,
+          "top": 189,
+          "right": 435,
+          "bottom": 209,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 199
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 116,
+        "tag": "svg",
+        "className": "",
+        "text": "",
+        "rect": {
+          "left": 417.96875,
+          "top": 194,
+          "right": 432.03125,
+          "bottom": 204,
+          "width": 14.0625,
+          "height": 10,
+          "x": 425,
+          "y": 199
+        },
+        "contentText": "SOLO Coder"
+      }
+    ]
+  }
+}

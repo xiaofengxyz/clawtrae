@@ -1,0 +1,395 @@
+{
+  "ok": false,
+  "sessionId": "",
+  "clipboardPreview": "",
+  "copyAttempt": null,
+  "target": {
+    "title": "index.ts - T010 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "inspectedTargetCount": 4,
+    "browser": "Chrome/142.0.7444.235"
+  },
+  "sessionIdSource": "",
+  "domScan": {
+    "sessionIds": [],
+    "sourceCount": 0,
+    "sources": []
+  },
+  "busyScan": {
+    "isBusy": true,
+    "topTaskCard": {
+      "text": "重构财务对账前端 进行中 06:27",
+      "rect": {
+        "left": 12,
+        "top": 131,
+        "right": 387,
+        "bottom": 193,
+        "width": 375,
+        "height": 62,
+        "x": 199.5,
+        "y": 162
+      }
+    },
+    "busyTerms": [
+      "进行中"
+    ],
+    "incompletePlans": [
+      "0/11 已完成",
+      "1/11 已完成",
+      "2/11 已完成"
+    ],
+    "preview": "> Promise<Transaction>; updateTransaction: (input: UpdateTransactionInput) => Promise<Transaction>; deleteTransaction: (id: Id) => Promise<void>; } export interface ReconciliationApi { getDifferences: (params?: DifferenceFilterParams & QueryParams) => Promise<PaginatedResponse<ReconciliationDifference>>; getDifference: (id: Id) => Promise<ReconciliationDifference>; updateDifference: (id: Id, data: Partial<ReconciliationDifference>) => Promise<ReconciliationDifference>; batchMarkResolved: (input: BatchMarkResolvedInput) => Promise<BatchOperationResult>; batchMarkByRule: (input: BatchMarkByRuleInput) => Promise<BatchOperationResult>; getGroups: () => Promise<DifferenceGroup[]>; Alt+N Alt+Y 资源管理器 文件 node_modules src api client.ts index.ts components state types attachment.ts common.ts errors.ts index.ts reconciliation.ts transaction.ts App.tsx package-lock.json package.json README.md 大纲 时间线 Cue-Pro 暂无编辑建议，请先进行编码操作… 已处理 0/0 个变更点 Claude Code Codex 3 0 CUE TypeScript CRLF UTF-8 空格: 4 行 1，列 1"
+  },
+  "screenshotPath": "D:\\workplace\\openclaw-trae\\out\\trae_marking\\session_probe_diagnostics\\account_1_T010_round_1_monitor_0632.png",
+  "error": null,
+  "diagnostics": {
+    "title": "index.ts - T010 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "contentCount": 3,
+    "composerTop": 724,
+    "labelCount": 0,
+    "candidateCount": 483,
+    "candidates": [
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 476,
+          "right": 464,
+          "bottom": 492,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 484
+        },
+        "contentText": "SOLO Coder思考过程我来分析当前项目的结构和相关代码，然后制定重构计划。T010Thoughtpackage.jsonThoughtsrc\\App.tsxsrc\\api\\client.tssrc\\state\\useDashboardStore.tsThought提问[1]项目状态我发现当前项目结构非常简单，只有"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-icon active",
+        "text": "icd-tasks-list-icon active",
+        "rect": {
+          "left": 448,
+          "top": 497,
+          "right": 464,
+          "bottom": 513,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 505
+        },
+        "contentText": "SOLO Coder思考过程我来分析当前项目的结构和相关代码，然后制定重构计划。T010Thoughtpackage.jsonThoughtsrc\\App.tsxsrc\\api\\client.tssrc\\state\\useDashboardStore.tsThought提问[1]项目状态我发现当前项目结构非常简单，只有"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 500,
+          "right": 464,
+          "bottom": 516,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 508
+        },
+        "contentText": "SOLO Coder思考过程我来分析当前项目的结构和相关代码，然后制定重构计划。T010Thoughtpackage.jsonThoughtsrc\\App.tsxsrc\\api\\client.tssrc\\state\\useDashboardStore.tsThought提问[1]项目状态我发现当前项目结构非常简单，只有"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 523,
+          "right": 464,
+          "bottom": 539,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 531
+        },
+        "contentText": "SOLO Coder思考过程我来分析当前项目的结构和相关代码，然后制定重构计划。T010Thoughtpackage.jsonThoughtsrc\\App.tsxsrc\\api\\client.tssrc\\state\\useDashboardStore.tsThought提问[1]项目状态我发现当前项目结构非常简单，只有"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 448,
+          "top": 524,
+          "right": 464,
+          "bottom": 540,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 532
+        },
+        "contentText": "SOLO Coder思考过程我来分析当前项目的结构和相关代码，然后制定重构计划。T010Thoughtpackage.jsonThoughtsrc\\App.tsxsrc\\api\\client.tssrc\\state\\useDashboardStore.tsThought提问[1]项目状态我发现当前项目结构非常简单，只有"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 448,
+          "top": 547,
+          "right": 464,
+          "bottom": 563,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 555
+        },
+        "contentText": "SOLO Coder思考过程我来分析当前项目的结构和相关代码，然后制定重构计划。T010Thoughtpackage.jsonThoughtsrc\\App.tsxsrc\\api\\client.tssrc\\state\\useDashboardStore.tsThought提问[1]项目状态我发现当前项目结构非常简单，只有"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 548,
+          "right": 464,
+          "bottom": 564,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 556
+        },
+        "contentText": "SOLO Coder思考过程我来分析当前项目的结构和相关代码，然后制定重构计划。T010Thoughtpackage.jsonThoughtsrc\\App.tsxsrc\\api\\client.tssrc\\state\\useDashboardStore.tsThought提问[1]项目状态我发现当前项目结构非常简单，只有"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 571,
+          "right": 464,
+          "bottom": 587,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 579
+        },
+        "contentText": "SOLO Coder思考过程我来分析当前项目的结构和相关代码，然后制定重构计划。T010Thoughtpackage.jsonThoughtsrc\\App.tsxsrc\\api\\client.tssrc\\state\\useDashboardStore.tsThought提问[1]项目状态我发现当前项目结构非常简单，只有"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 572,
+          "right": 464,
+          "bottom": 588,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 580
+        },
+        "contentText": "SOLO Coder思考过程我来分析当前项目的结构和相关代码，然后制定重构计划。T010Thoughtpackage.jsonThoughtsrc\\App.tsxsrc\\api\\client.tssrc\\state\\useDashboardStore.tsThought提问[1]项目状态我发现当前项目结构非常简单，只有"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 595,
+          "right": 464,
+          "bottom": 611,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 603
+        },
+        "contentText": "SOLO Coder思考过程我来分析当前项目的结构和相关代码，然后制定重构计划。T010Thoughtpackage.jsonThoughtsrc\\App.tsxsrc\\api\\client.tssrc\\state\\useDashboardStore.tsThought提问[1]项目状态我发现当前项目结构非常简单，只有"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 596,
+          "right": 464,
+          "bottom": 612,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 604
+        },
+        "contentText": "SOLO Coder思考过程我来分析当前项目的结构和相关代码，然后制定重构计划。T010Thoughtpackage.jsonThoughtsrc\\App.tsxsrc\\api\\client.tssrc\\state\\useDashboardStore.tsThought提问[1]项目状态我发现当前项目结构非常简单，只有"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 619,
+          "right": 464,
+          "bottom": 635,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 627
+        },
+        "contentText": "SOLO Coder思考过程我来分析当前项目的结构和相关代码，然后制定重构计划。T010Thoughtpackage.jsonThoughtsrc\\App.tsxsrc\\api\\client.tssrc\\state\\useDashboardStore.tsThought提问[1]项目状态我发现当前项目结构非常简单，只有"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 620,
+          "right": 464,
+          "bottom": 636,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 628
+        },
+        "contentText": "SOLO Coder思考过程我来分析当前项目的结构和相关代码，然后制定重构计划。T010Thoughtpackage.jsonThoughtsrc\\App.tsxsrc\\api\\client.tssrc\\state\\useDashboardStore.tsThought提问[1]项目状态我发现当前项目结构非常简单，只有"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 643,
+          "right": 464,
+          "bottom": 659,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 651
+        },
+        "contentText": "SOLO Coder思考过程我来分析当前项目的结构和相关代码，然后制定重构计划。T010Thoughtpackage.jsonThoughtsrc\\App.tsxsrc\\api\\client.tssrc\\state\\useDashboardStore.tsThought提问[1]项目状态我发现当前项目结构非常简单，只有"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 644,
+          "right": 464,
+          "bottom": 660,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 652
+        },
+        "contentText": "SOLO Coder思考过程我来分析当前项目的结构和相关代码，然后制定重构计划。T010Thoughtpackage.jsonThoughtsrc\\App.tsxsrc\\api\\client.tssrc\\state\\useDashboardStore.tsThought提问[1]项目状态我发现当前项目结构非常简单，只有"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 667,
+          "right": 464,
+          "bottom": 683,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 675
+        },
+        "contentText": "SOLO Coder思考过程我来分析当前项目的结构和相关代码，然后制定重构计划。T010Thoughtpackage.jsonThoughtsrc\\App.tsxsrc\\api\\client.tssrc\\state\\useDashboardStore.tsThought提问[1]项目状态我发现当前项目结构非常简单，只有"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 668,
+          "right": 464,
+          "bottom": 684,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 676
+        },
+        "contentText": "SOLO Coder思考过程我来分析当前项目的结构和相关代码，然后制定重构计划。T010Thoughtpackage.jsonThoughtsrc\\App.tsxsrc\\api\\client.tssrc\\state\\useDashboardStore.tsThought提问[1]项目状态我发现当前项目结构非常简单，只有"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 691,
+          "right": 464,
+          "bottom": 707,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 699
+        },
+        "contentText": "SOLO Coder思考过程我来分析当前项目的结构和相关代码，然后制定重构计划。T010Thoughtpackage.jsonThoughtsrc\\App.tsxsrc\\api\\client.tssrc\\state\\useDashboardStore.tsThought提问[1]项目状态我发现当前项目结构非常简单，只有"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 692,
+          "right": 464,
+          "bottom": 708,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 700
+        },
+        "contentText": "SOLO Coder思考过程我来分析当前项目的结构和相关代码，然后制定重构计划。T010Thoughtpackage.jsonThoughtsrc\\App.tsxsrc\\api\\client.tssrc\\state\\useDashboardStore.tsThought提问[1]项目状态我发现当前项目结构非常简单，只有"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 715,
+          "right": 464,
+          "bottom": 731,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 723
+        },
+        "contentText": "SOLO Coder思考过程我来分析当前项目的结构和相关代码，然后制定重构计划。T010Thoughtpackage.jsonThoughtsrc\\App.tsxsrc\\api\\client.tssrc\\state\\useDashboardStore.tsThought提问[1]项目状态我发现当前项目结构非常简单，只有"
+      }
+    ]
+  }
+}

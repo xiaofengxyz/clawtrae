@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>仓库库位 3D 可视化系统</title>
+  <link rel="stylesheet" href="/src/styles/main.css">
+</head>
+<body>
+  <canvas id="warehouse-canvas"></canvas>
+  
+  <div class="control-panel">
+    <h2>仓库库位 3D 可视化</h2>
+    
+    <div class="section">
+      <h3>操作说明</h3>
+      <ul class="instructions">
+        <li>🖱️ <strong>左键拖拽</strong> - 旋转视角</li>
+        <li>🖱️ <strong>右键拖拽</strong> - 平移视角</li>
+        <li>🖱️ <strong>滚轮</strong> - 缩放</li>
+        <li>🖱️ <strong>点击库位</strong> - 查看详情</li>
+      </ul>
+    </div>
+    
+    <div class="section">
+      <h3>热力图控制</h3>
+      <button id="toggle-heatmap" class="btn">显示热力图</button>
+      
+      <div class="control-group">
+        <label for="color-scheme">颜色方案:</label>
+        <select id="color-scheme" class="select">
+          <option value="greenToRed">绿 → 红 (默认)</option>
+          <option value="blueToRed">蓝 → 红</option>
+        </select>
+      </div>
+      
+      <div class="legend">
+        <h4>库存利用率图例</h4>
+        <div class="legend-items">
+          <div class="legend-item">
+            <span class="legend-color low"></span>
+            <span>低 (0-30%)</span>
+          </div>
+          <div class="legend-item">
+            <span class="legend-color medium"></span>
+            <span>中 (30%-70%)</span>
+          </div>
+          <div class="legend-item">
+            <span class="legend-color high"></span>
+            <span>高 (70%-100%)</span>
+          </div>
+          <div class="legend-item">
+            <span class="legend-color overflow"></span>
+            <span>超载 (>100%)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div id="stats-panel" class="section">
+      <h3>统计信息</h3>
+      <div class="stats-grid">
+        <div class="stat-item">
+          <span class="stat-label">总库位数</span>
+          <span id="total-locations" class="stat-value">0</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-label">总库存数</span>
+          <span id="total-inventory" class="stat-value">0</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-label">利用率</span>
+          <span id="utilization-rate" class="stat-value">0%</span>
+        </div>
+        <div class="stat-item status-empty">
+          <span class="stat-label">空库位</span>
+          <span id="empty-locations" class="stat-value">0</span>
+        </div>
+        <div class="stat-item status-partial">
+          <span class="stat-label">部分占用</span>
+          <span id="partial-locations" class="stat-value">0</span>
+        </div>
+        <div class="stat-item status-overloaded">
+          <span class="stat-label">超载</span>
+          <span id="overloaded-locations" class="stat-value">0</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div id="empty-state" class="empty-state hidden">
+    <div class="empty-state-content">
+      <div class="empty-state-icon">📦</div>
+      <h3>暂无数据</h3>
+      <p id="empty-state-message">当前没有可用的库位数据</p>
+    </div>
+  </div>
+  
+  <div id="toast-container" class="toast-container"></div>
+  
+  <div id="loading-overlay" class="loading-overlay hidden">
+    <div class="loading-spinner"></div>
+    <p id="loading-message">加载中...</p>
+  </div>
+  
+  <div id="details-panel" class="details-panel hidden">
+    <div class="panel-header">
+      <h3 id="location-id" class="location-title">库位详情</h3>
+      <button id="close-details" class="close-btn">×</button>
+    </div>
+    
+    <div class="panel-content">
+      <div class="detail-row">
+        <span class="detail-label">库存数量:</span>
+        <span id="inventory-display" class="detail-value">-</span>
+      </div>
+      
+      <div class="detail-row">
+        <span class="detail-label">状态:</span>
+        <span id="status-display" class="status-badge">-</span>
+      </div>
+      
+      <div class="detail-row">
+        <span class="detail-label">商品名称:</span>
+        <span id="product-display" class="detail-value">-</span>
+      </div>
+      
+      <div class="detail-row">
+        <span class="detail-label">最后更新:</span>
+        <span id="last-updated" class="detail-value">-</span>
+      </div>
+      
+      <div class="utilization-section">
+        <div class="detail-row">
+          <span class="detail-label">利用率:</span>
+        </div>
+        <div class="utilization-container">
+          <div id="utilization-bar" class="utilization-bar" style="width: 0%;"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

@@ -1,0 +1,397 @@
+{
+  "ok": false,
+  "sessionId": "",
+  "clipboardPreview": "",
+  "copyAttempt": null,
+  "target": {
+    "title": "tsconfig.node.json - T013 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "inspectedTargetCount": 4,
+    "browser": "Chrome/142.0.7444.235"
+  },
+  "sessionIdSource": "",
+  "domScan": {
+    "sessionIds": [],
+    "sourceCount": 0,
+    "sources": []
+  },
+  "busyScan": {
+    "isBusy": false,
+    "topTaskCard": {
+      "text": "实现任务看板拖拽、WIP和筛选持久化 任务完成 07:51",
+      "rect": {
+        "left": 12,
+        "top": 131,
+        "right": 387,
+        "bottom": 193,
+        "width": 375,
+        "height": 62,
+        "x": 199.5,
+        "y": 162
+      }
+    },
+    "busyTerms": [
+      "进行中"
+    ],
+    "incompletePlans": [
+      "0/9 已完成",
+      "1/9 已完成",
+      "2/9 已完成",
+      "3/9 已完成",
+      "8/9 已完成"
+    ],
+    "preview": "pi\\client.ts +132 -5 FilterBar.tsx D:\\workplace\\openclaw-trae\\runs\\account_1\\T013\\src\\components\\FilterBar.tsx +127 -0 TaskCard.tsx D:\\workplace\\openclaw-trae\\runs\\account_1\\T013\\src\\components\\TaskCard.tsx +83 -0 Lane.tsx D:\\workplace\\openclaw-trae\\runs\\account_1\\T013\\src\\components\\Lane.tsx +72 -0 Toast.tsx D:\\workplace\\openclaw-trae\\runs\\account_1\\T013\\src\\components\\Toast.tsx +66 -0 App.tsx D:\\workplace\\openclaw-trae\\runs\\account_1\\T013\\src\\App.tsx +623 -7 vite.config.ts D:\\workplace\\openclaw-trae\\runs\\account_1\\T013\\vite.config.ts +11 -0 index.html D:\\workplace\\openclaw-trae\\runs\\account_1\\T013\\index.html +14 -0 main.tsx D:\\workplace\\openclaw-trae\\runs\\account_1\\T013\\src\\main.tsx +10 -0 tsconfig.json D:\\workplace\\openclaw-trae\\runs\\account_1\\T013\\tsconfig.json +22 -0 tsconfig.node.json D:\\workplace\\openclaw-trae\\runs\\account_1\\T013\\tsconfig.node.json +11 -0 任务完成 代码变更 38% @SOLO Coder 您正在与 SOLO Coder 聊天，输入 '/' 获取更多能力，如 '/plan', '/spec' Seed-Code-DogFooding 实时跟随 powershell powershell"
+  },
+  "screenshotPath": "D:\\workplace\\openclaw-trae\\out\\trae_marking\\session_probe_diagnostics\\account_1_T013_round_1_after_scroll_up_resume.png",
+  "error": null,
+  "diagnostics": {
+    "title": "tsconfig.node.json - T013 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "contentCount": 4,
+    "composerTop": 724,
+    "labelCount": 3,
+    "candidateCount": 234,
+    "candidates": [
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 621,
+          "right": 464,
+          "bottom": 637,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 629
+        },
+        "contentText": "我需要先了解现有项目的结构和代码，然后制定实现计划。让我先探索一下项目结构。T013Thought让我查看一下项目的package.json和主要文件，了解现有代码结构和依赖。package.jsonsrc\\App.tsxsrc\\state\\useDashboardStore.tssrc\\api\\client.tssr"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 621,
+          "right": 464,
+          "bottom": 637,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 629
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解现有项目的结构和代码，然后制定实现计划。让我先探索一下项目结构。T013Thought让我查看一下项目的package.json和主要文件，了解现有代码结构和依赖。package.jsonsrc\\App.tsxsrc\\state\\useDashboardStore.tssrc\\a"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 629,
+          "right": 435,
+          "bottom": 649,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 639
+        },
+        "contentText": "我需要先了解现有项目的结构和代码，然后制定实现计划。让我先探索一下项目结构。T013Thought让我查看一下项目的package.json和主要文件，了解现有代码结构和依赖。package.jsonsrc\\App.tsxsrc\\state\\useDashboardStore.tssrc\\api\\client.tssr"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 629,
+          "right": 435,
+          "bottom": 649,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 639
+        },
+        "contentText": "我需要先了解现有项目的结构和代码，然后制定实现计划。让我先探索一下项目结构。T013Thought让我查看一下项目的package.json和主要文件，了解现有代码结构和依赖。package.jsonsrc\\App.tsxsrc\\state\\useDashboardStore.tssrc\\api\\client.tssr"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 629,
+          "right": 435,
+          "bottom": 649,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 639
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解现有项目的结构和代码，然后制定实现计划。让我先探索一下项目结构。T013Thought让我查看一下项目的package.json和主要文件，了解现有代码结构和依赖。package.jsonsrc\\App.tsxsrc\\state\\useDashboardStore.tssrc\\a"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 645,
+          "right": 464,
+          "bottom": 661,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 653
+        },
+        "contentText": "我需要先了解现有项目的结构和代码，然后制定实现计划。让我先探索一下项目结构。T013Thought让我查看一下项目的package.json和主要文件，了解现有代码结构和依赖。package.jsonsrc\\App.tsxsrc\\state\\useDashboardStore.tssrc\\api\\client.tssr"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 645,
+          "right": 464,
+          "bottom": 661,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 653
+        },
+        "contentText": "我需要先了解现有项目的结构和代码，然后制定实现计划。让我先探索一下项目结构。T013Thought让我查看一下项目的package.json和主要文件，了解现有代码结构和依赖。package.jsonsrc\\App.tsxsrc\\state\\useDashboardStore.tssrc\\api\\client.tssr"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 645,
+          "right": 464,
+          "bottom": 661,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 653
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解现有项目的结构和代码，然后制定实现计划。让我先探索一下项目结构。T013Thought让我查看一下项目的package.json和主要文件，了解现有代码结构和依赖。package.jsonsrc\\App.tsxsrc\\state\\useDashboardStore.tssrc\\a"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 669,
+          "right": 464,
+          "bottom": 685,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 677
+        },
+        "contentText": "我需要先了解现有项目的结构和代码，然后制定实现计划。让我先探索一下项目结构。T013Thought让我查看一下项目的package.json和主要文件，了解现有代码结构和依赖。package.jsonsrc\\App.tsxsrc\\state\\useDashboardStore.tssrc\\api\\client.tssr"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 669,
+          "right": 464,
+          "bottom": 685,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 677
+        },
+        "contentText": "我需要先了解现有项目的结构和代码，然后制定实现计划。让我先探索一下项目结构。T013Thought让我查看一下项目的package.json和主要文件，了解现有代码结构和依赖。package.jsonsrc\\App.tsxsrc\\state\\useDashboardStore.tssrc\\api\\client.tssr"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 669,
+          "right": 464,
+          "bottom": 685,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 677
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解现有项目的结构和代码，然后制定实现计划。让我先探索一下项目结构。T013Thought让我查看一下项目的package.json和主要文件，了解现有代码结构和依赖。package.jsonsrc\\App.tsxsrc\\state\\useDashboardStore.tssrc\\a"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 693,
+          "right": 464,
+          "bottom": 709,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 701
+        },
+        "contentText": "我需要先了解现有项目的结构和代码，然后制定实现计划。让我先探索一下项目结构。T013Thought让我查看一下项目的package.json和主要文件，了解现有代码结构和依赖。package.jsonsrc\\App.tsxsrc\\state\\useDashboardStore.tssrc\\api\\client.tssr"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 693,
+          "right": 464,
+          "bottom": 709,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 701
+        },
+        "contentText": "我需要先了解现有项目的结构和代码，然后制定实现计划。让我先探索一下项目结构。T013Thought让我查看一下项目的package.json和主要文件，了解现有代码结构和依赖。package.jsonsrc\\App.tsxsrc\\state\\useDashboardStore.tssrc\\api\\client.tssr"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 693,
+          "right": 464,
+          "bottom": 709,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 701
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解现有项目的结构和代码，然后制定实现计划。让我先探索一下项目结构。T013Thought让我查看一下项目的package.json和主要文件，了解现有代码结构和依赖。package.jsonsrc\\App.tsxsrc\\state\\useDashboardStore.tssrc\\a"
+      },
+      {
+        "score": 116,
+        "tag": "div",
+        "className": "icd-avatar-img ai-avatar",
+        "text": "icd-avatar-img ai-avatar",
+        "rect": {
+          "left": 415,
+          "top": 249,
+          "right": 435,
+          "bottom": 269,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 259
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 116,
+        "tag": "div",
+        "className": "agent-avatar-container dark builder-simple solo-coder",
+        "text": "agent-avatar-container dark builder-simple solo-coder",
+        "rect": {
+          "left": 415,
+          "top": 249,
+          "right": 435,
+          "bottom": 269,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 259
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 116,
+        "tag": "svg",
+        "className": "",
+        "text": "",
+        "rect": {
+          "left": 417.96875,
+          "top": 254,
+          "right": 432.03125,
+          "bottom": 264,
+          "width": 14.0625,
+          "height": 10,
+          "x": 425,
+          "y": 259
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 116,
+        "tag": "div",
+        "className": "icd-avatar-img ai-avatar",
+        "text": "icd-avatar-img ai-avatar",
+        "rect": {
+          "left": 415,
+          "top": 249,
+          "right": 435,
+          "bottom": 269,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 259
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 116,
+        "tag": "div",
+        "className": "agent-avatar-container dark builder-simple solo-coder",
+        "text": "agent-avatar-container dark builder-simple solo-coder",
+        "rect": {
+          "left": 415,
+          "top": 249,
+          "right": 435,
+          "bottom": 269,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 259
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 116,
+        "tag": "svg",
+        "className": "",
+        "text": "",
+        "rect": {
+          "left": 417.96875,
+          "top": 254,
+          "right": 432.03125,
+          "bottom": 264,
+          "width": 14.0625,
+          "height": 10,
+          "x": 425,
+          "y": 259
+        },
+        "contentText": "SOLO Coder"
+      }
+    ]
+  }
+}

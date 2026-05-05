@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/mnt/d/workplace/openclaw-trae/tools/hermes/trae_marking_watchdog.py", line 303, in <module>
+    raise SystemExit(main())
+  File "/mnt/d/workplace/openclaw-trae/tools/hermes/trae_marking_watchdog.py", line 228, in main
+    probe = probe_diagnostics(account, row) if not row.get("done") else {}
+  File "/mnt/d/workplace/openclaw-trae/tools/hermes/trae_marking_watchdog.py", line 113, in probe_diagnostics
+    proc = subprocess.run(
+  File "/usr/lib/python3.10/subprocess.py", line 505, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+  File "/usr/lib/python3.10/subprocess.py", line 1154, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+  File "/usr/lib/python3.10/subprocess.py", line 2059, in _communicate
+    stdout = self._translate_newlines(stdout,
+  File "/usr/lib/python3.10/subprocess.py", line 1031, in _translate_newlines
+    data = data.decode(encoding, errors)
+UnicodeDecodeError: 'utf-8' codec can't decode bytes in position 1041-1042: invalid continuation byte

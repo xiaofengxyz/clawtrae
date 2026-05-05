@@ -1,0 +1,62 @@
+{
+  "success": true,
+  "code": "OK",
+  "data": {
+    "sessionId": "773a2eea-30f5-483c-9fbd-c0b14ba471fe",
+    "session": {
+      "sessionId": "773a2eea-30f5-483c-9fbd-c0b14ba471fe",
+      "createdAt": "2026-05-04T19:19:34.438Z",
+      "updatedAt": "2026-05-04T19:19:37.101Z",
+      "status": "completed",
+      "metadata": {},
+      "lastRequestId": "d1b45414-0a1f-4ec7-ac09-8cb03c45018a",
+      "lastResult": {
+        "requestId": "d1b45414-0a1f-4ec7-ac09-8cb03c45018a",
+        "text": "SOLO Coder\n正在分析问题\n...",
+        "chunks": [
+          "SOLO Coder\n正在分析问题\n..."
+        ]
+      }
+    },
+    "sessionCreated": true,
+    "requestId": "d1b45414-0a1f-4ec7-ac09-8cb03c45018a",
+    "result": {
+      "status": "ok",
+      "requestId": "d1b45414-0a1f-4ec7-ac09-8cb03c45018a",
+      "channel": "trae:conversation:send",
+      "startedAt": "2026-05-04T19:19:34.478Z",
+      "finishedAt": "2026-05-04T19:19:37.100Z",
+      "events": [
+        {
+          "type": "replace",
+          "data": "SOLO Coder\n正在分析问题\n...",
+          "source": "new_nodes",
+          "snapshotCount": 1,
+          "requestId": "d1b45414-0a1f-4ec7-ac09-8cb03c45018a",
+          "channel": "trae:conversation:send"
+        },
+        {
+          "type": "done",
+          "requestId": "d1b45414-0a1f-4ec7-ac09-8cb03c45018a",
+          "channel": "trae:conversation:send"
+        }
+      ],
+      "chunks": [
+        "SOLO Coder\n正在分析问题\n..."
+      ],
+      "response": {
+        "text": "SOLO Coder\n正在分析问题\n..."
+      },
+      "target": {
+        "id": "5BE435EF223687A3BE608D151D24715C",
+        "title": "T004 - Trae CN",
+        "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html"
+      }
+    }
+  },
+  "meta": {
+    "requestId": "4a7f3a5e-2eef-4944-a8ee-08de8f284b68",
+    "idempotencyKey": null,
+    "replayed": false
+  }
+}

@@ -1,0 +1,25 @@
+[2026-05-05T01:44:07+08:00] Starting Hermes cycle 1 for account_1; progress=2|148|0|T001:round_3
+Traceback (most recent call last):
+  File "/home/xiaofeng/.local/bin/hermes", line 8, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/xiaofeng/.venvs/hermes/lib/python3.12/site-packages/hermes_cli/main.py", line 8444, in main
+    args.func(args)
+  File "/home/xiaofeng/.venvs/hermes/lib/python3.12/site-packages/hermes_cli/main.py", line 1131, in cmd_chat
+    cli_main(**kwargs)
+  File "/home/xiaofeng/.venvs/hermes/lib/python3.12/site-packages/cli.py", line 10541, in main
+    result = cli.agent.run_conversation(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/xiaofeng/.venvs/hermes/lib/python3.12/site-packages/run_agent.py", line 9400, in run_conversation
+    response = self._interruptible_streaming_api_call(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/xiaofeng/.venvs/hermes/lib/python3.12/site-packages/run_agent.py", line 6194, in _interruptible_streaming_api_call
+    t.join(timeout=0.3)
+  File "/home/xiaofeng/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/threading.py", line 1153, in join
+    self._wait_for_tstate_lock(timeout=max(timeout, 0))
+  File "/home/xiaofeng/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/threading.py", line 1169, in _wait_for_tstate_lock
+    if lock.acquire(block, timeout):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/xiaofeng/.venvs/hermes/lib/python3.12/site-packages/cli.py", line 10501, in _signal_handler_q
+    raise KeyboardInterrupt()
+KeyboardInterrupt

@@ -1,0 +1,64 @@
+{
+  "account": "account_1",
+  "pid": 20109,
+  "updated_at": "2026-05-05T01:58:32+08:00",
+  "auto_recover": true,
+  "interval": 60,
+  "timeout_seconds": 900,
+  "max_recoveries": 1,
+  "progress_signature": "3|147|0|T002:round_1",
+  "seconds_without_progress": 126,
+  "current_row": {
+    "account": "account_1",
+    "done": false,
+    "task_id": "T002",
+    "round_no": "1",
+    "window_no": "2",
+    "project_seed": "remix-learning",
+    "project_dir_wsl": "/mnt/d/workplace/openclaw-trae/runs/account_1/T002",
+    "project_dir_windows": "D:\\workplace\\openclaw-trae\\runs\\account_1\\T002",
+    "task_type": "Bug 修复",
+    "business_domain": "全栈 Web 应用",
+    "modification_scope": "跨模块多文件",
+    "difficulty": "normal",
+    "prompt": "当前项目是Remix + Prisma + PostgreSQL实现的在线课程学习平台，涉及课程、章节进度、测验结果。我发现线上问题：重复打开章节会把进度回退，测验重做次数在并发提交时不准确。请定位原因并修复，保持现有接口兼容，不要重写无关模块，完成后说明你改了哪些文件以及如何验证。",
+    "submission_csv": "/mnt/d/workplace/openclaw-trae/out/trae_marking/account_1_submission_ready.csv",
+    "copy_session_id": "node tools/traeclaw/trae_session_id_probe.js --copy-last --read-clipboard",
+    "mark_row_help": "python3 scripts/trae_marking_ops.py mark-row --account account_1 --task-id T002 --round-no 1 --session-id '<real Trae Session ID>' --task-completed '<完成|未完成>' --satisfaction '<满意|不满意>' --reason '<不满意原因或空>'",
+    "manual_session_pending_help": "python3 scripts/trae_marking_ops.py mark-row --account account_1 --task-id T002 --round-no 1 --manual-session-pending --task-completed '<完成|未完成>' --satisfaction '<满意|不满意>' --reason '<不满意原因或空>' --notes '<why Session ID needs manual copy>'",
+    "start_traeclaw": "powershell.exe -ExecutionPolicy Bypass -File tools/traeclaw/start-traeclaw-windows.ps1 -ProjectPath 'D:\\workplace\\openclaw-trae\\runs\\account_1\\T002'"
+  },
+  "hermes": {
+    "account": "account_1",
+    "running": true,
+    "pid": 20029,
+    "status_file": "/mnt/d/workplace/openclaw-trae/out/trae_marking/runtime/hermes_account_1_status.json"
+  },
+  "traeclaw": {
+    "base_url": "http://127.0.0.1:8787",
+    "success": true,
+    "status": "ready",
+    "ready": true,
+    "title": "DiffList.test.tsx - T001 - Trae CN",
+    "debug_port": 9333,
+    "composer_found": true,
+    "send_button_found": true,
+    "new_chat_found": true
+  },
+  "latest_probe": {
+    "ok": false,
+    "sessionIdPresent": false,
+    "sessionIdSource": "",
+    "dump_path": "/mnt/d/workplace/openclaw-trae/out/trae_marking/session_probe_diagnostics/watchdog_account_1_T002_round_1_20260505-015831.json",
+    "screenshotPath": "D:\\workplace\\openclaw-trae\\out\\trae_marking\\session_probe_diagnostics\\watchdog_account_1_T002_round_1_20260505-015831.png",
+    "target": {
+      "title": "DiffList.test.tsx - T001 - Trae CN",
+      "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+      "inspectedTargetCount": 4,
+      "browser": "Chrome/142.0.7444.235"
+    },
+    "contentCount": 4,
+    "candidateCount": 192
+  },
+  "recoveries": {}
+}

@@ -1,0 +1,395 @@
+{
+  "ok": false,
+  "sessionId": "",
+  "clipboardPreview": "",
+  "copyAttempt": null,
+  "target": {
+    "title": "quiz.server.ts - T011 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "inspectedTargetCount": 4,
+    "browser": "Chrome/142.0.7444.235"
+  },
+  "sessionIdSource": "",
+  "domScan": {
+    "sessionIds": [],
+    "sourceCount": 0,
+    "sources": []
+  },
+  "busyScan": {
+    "isBusy": true,
+    "topTaskCard": {
+      "text": "完善在线课程平台工程化能力 进行中 07:12",
+      "rect": {
+        "left": 12,
+        "top": 131,
+        "right": 387,
+        "bottom": 193,
+        "width": 375,
+        "height": 62,
+        "x": 199.5,
+        "y": 162
+      }
+    },
+    "busyTerms": [
+      "进行中"
+    ],
+    "incompletePlans": [
+      "0/9 已完成",
+      "1/9 已完成",
+      "2/9 已完成"
+    ],
+    "preview": " 实时跟随 编辑器 schema.prisma progress.server.ts quiz.server.ts app models quiz.server.ts 正在生成代码... 182 183 184 185 186 187 188 189 190 191 192 193 194 195 196 197 198 199 200 201 202 203 204 205 206 207 208 209 210 return { result, correctCount, totalQuestions, score, isPassed, passingScore: quiz.passingScore, attemptNumber, remainingAttempts: newAvailability.remainingAttempts, canAttemptAgain: newAvailability.canAttempt }; } catch (error) { if (error instanceof Error) { if ( error.message.includes(\"测验不存在\") || error.message.includes(\"缺少问题\") || error.message.includes(\"已达到最大尝试次数\") || error.message.includes(\"您已通过该测验\") ) { throw error; } throw new Error(`提交测验失败: ${error.message}`); } throw new Error(\"提交测验时发生未知错误\"); } } export async function getQuizResults(userId: string, quizId: string) { 资源管理器 文件 app models progress.server.ts quiz.server.ts routes prisma schema.prisma package.json README.md 大纲 时间线 Cue-Pro 暂无编辑建议，请先进行编码操作… 已处理 0/0 个变更点 Claude Code Codex 0 0 CUE TypeScript UTF-8 空格: 4 行 210，列 71"
+  },
+  "screenshotPath": "D:\\workplace\\openclaw-trae\\out\\trae_marking\\session_probe_diagnostics\\account_1_T011_round_1_monitor_after_keep_click_progress_server.png",
+  "error": null,
+  "diagnostics": {
+    "title": "quiz.server.ts - T011 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "contentCount": 3,
+    "composerTop": 724,
+    "labelCount": 0,
+    "candidateCount": 348,
+    "candidates": [
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-icon active",
+        "text": "icd-tasks-list-icon active",
+        "rect": {
+          "left": 448,
+          "top": 324,
+          "right": 464,
+          "bottom": 340,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 332
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构和配置情况，然后再进行工程化能力的补齐。让我先探索项目结构。T011Thought让我读取项目的关键文件，了解当前的配置和结构。package.jsonprisma\\schema.prismaREADME.mdThought让我查看现有的代码实现，了解当前的进度模型"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-icon active",
+        "text": "icd-tasks-list-icon active",
+        "rect": {
+          "left": 448,
+          "top": 329,
+          "right": 464,
+          "bottom": 345,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 337
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构和配置情况，然后再进行工程化能力的补齐。让我先探索项目结构。T011Thought让我读取项目的关键文件，了解当前的配置和结构。package.jsonprisma\\schema.prismaREADME.mdThought让我查看现有的代码实现，了解当前的进度模型"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 350,
+          "right": 464,
+          "bottom": 366,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 358
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构和配置情况，然后再进行工程化能力的补齐。让我先探索项目结构。T011Thought让我读取项目的关键文件，了解当前的配置和结构。package.jsonprisma\\schema.prismaREADME.mdThought让我查看现有的代码实现，了解当前的进度模型"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 448,
+          "top": 355,
+          "right": 464,
+          "bottom": 371,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 363
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构和配置情况，然后再进行工程化能力的补齐。让我先探索项目结构。T011Thought让我读取项目的关键文件，了解当前的配置和结构。package.jsonprisma\\schema.prismaREADME.mdThought让我查看现有的代码实现，了解当前的进度模型"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 374,
+          "right": 464,
+          "bottom": 390,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 382
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构和配置情况，然后再进行工程化能力的补齐。让我先探索项目结构。T011Thought让我读取项目的关键文件，了解当前的配置和结构。package.jsonprisma\\schema.prismaREADME.mdThought让我查看现有的代码实现，了解当前的进度模型"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 379,
+          "right": 464,
+          "bottom": 395,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 387
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构和配置情况，然后再进行工程化能力的补齐。让我先探索项目结构。T011Thought让我读取项目的关键文件，了解当前的配置和结构。package.jsonprisma\\schema.prismaREADME.mdThought让我查看现有的代码实现，了解当前的进度模型"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 448,
+          "top": 398,
+          "right": 464,
+          "bottom": 414,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 406
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构和配置情况，然后再进行工程化能力的补齐。让我先探索项目结构。T011Thought让我读取项目的关键文件，了解当前的配置和结构。package.jsonprisma\\schema.prismaREADME.mdThought让我查看现有的代码实现，了解当前的进度模型"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 403,
+          "right": 464,
+          "bottom": 419,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 411
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构和配置情况，然后再进行工程化能力的补齐。让我先探索项目结构。T011Thought让我读取项目的关键文件，了解当前的配置和结构。package.jsonprisma\\schema.prismaREADME.mdThought让我查看现有的代码实现，了解当前的进度模型"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 422,
+          "right": 464,
+          "bottom": 438,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 430
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构和配置情况，然后再进行工程化能力的补齐。让我先探索项目结构。T011Thought让我读取项目的关键文件，了解当前的配置和结构。package.jsonprisma\\schema.prismaREADME.mdThought让我查看现有的代码实现，了解当前的进度模型"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 427,
+          "right": 464,
+          "bottom": 443,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 435
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构和配置情况，然后再进行工程化能力的补齐。让我先探索项目结构。T011Thought让我读取项目的关键文件，了解当前的配置和结构。package.jsonprisma\\schema.prismaREADME.mdThought让我查看现有的代码实现，了解当前的进度模型"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 446,
+          "right": 464,
+          "bottom": 462,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 454
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构和配置情况，然后再进行工程化能力的补齐。让我先探索项目结构。T011Thought让我读取项目的关键文件，了解当前的配置和结构。package.jsonprisma\\schema.prismaREADME.mdThought让我查看现有的代码实现，了解当前的进度模型"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 451,
+          "right": 464,
+          "bottom": 467,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 459
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构和配置情况，然后再进行工程化能力的补齐。让我先探索项目结构。T011Thought让我读取项目的关键文件，了解当前的配置和结构。package.jsonprisma\\schema.prismaREADME.mdThought让我查看现有的代码实现，了解当前的进度模型"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 470,
+          "right": 464,
+          "bottom": 486,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 478
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构和配置情况，然后再进行工程化能力的补齐。让我先探索项目结构。T011Thought让我读取项目的关键文件，了解当前的配置和结构。package.jsonprisma\\schema.prismaREADME.mdThought让我查看现有的代码实现，了解当前的进度模型"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 475,
+          "right": 464,
+          "bottom": 491,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 483
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构和配置情况，然后再进行工程化能力的补齐。让我先探索项目结构。T011Thought让我读取项目的关键文件，了解当前的配置和结构。package.jsonprisma\\schema.prismaREADME.mdThought让我查看现有的代码实现，了解当前的进度模型"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 494,
+          "right": 464,
+          "bottom": 510,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 502
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构和配置情况，然后再进行工程化能力的补齐。让我先探索项目结构。T011Thought让我读取项目的关键文件，了解当前的配置和结构。package.jsonprisma\\schema.prismaREADME.mdThought让我查看现有的代码实现，了解当前的进度模型"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 499,
+          "right": 464,
+          "bottom": 515,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 507
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构和配置情况，然后再进行工程化能力的补齐。让我先探索项目结构。T011Thought让我读取项目的关键文件，了解当前的配置和结构。package.jsonprisma\\schema.prismaREADME.mdThought让我查看现有的代码实现，了解当前的进度模型"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 518,
+          "right": 464,
+          "bottom": 534,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 526
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构和配置情况，然后再进行工程化能力的补齐。让我先探索项目结构。T011Thought让我读取项目的关键文件，了解当前的配置和结构。package.jsonprisma\\schema.prismaREADME.mdThought让我查看现有的代码实现，了解当前的进度模型"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 523,
+          "right": 464,
+          "bottom": 539,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 531
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构和配置情况，然后再进行工程化能力的补齐。让我先探索项目结构。T011Thought让我读取项目的关键文件，了解当前的配置和结构。package.jsonprisma\\schema.prismaREADME.mdThought让我查看现有的代码实现，了解当前的进度模型"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 542,
+          "right": 464,
+          "bottom": 558,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 550
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构和配置情况，然后再进行工程化能力的补齐。让我先探索项目结构。T011Thought让我读取项目的关键文件，了解当前的配置和结构。package.jsonprisma\\schema.prismaREADME.mdThought让我查看现有的代码实现，了解当前的进度模型"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 547,
+          "right": 464,
+          "bottom": 563,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 555
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构和配置情况，然后再进行工程化能力的补齐。让我先探索项目结构。T011Thought让我读取项目的关键文件，了解当前的配置和结构。package.jsonprisma\\schema.prismaREADME.mdThought让我查看现有的代码实现，了解当前的进度模型"
+      }
+    ]
+  }
+}

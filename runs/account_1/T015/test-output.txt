@@ -1,0 +1,14 @@
+﻿检索不到变量“$LASTEXITCODE”，因为未设置该变量。
+所在位置 D:\Program Files\nodejs\npx.ps1:17 字符: 5
++ if ($LASTEXITCODE -ne 0) {
++     ~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (LASTEXITCODE:String) []，RuntimeException
+    + FullyQualifiedErrorId : VariableIsUndefined
+ 
+检索不到变量“$LASTEXITCODE”，因为未设置该变量。
+所在位置 D:\Program Files\nodejs\npx.ps1:50 字符: 6
++ exit $LASTEXITCODE
++      ~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (LASTEXITCODE:String) []，RuntimeException
+    + FullyQualifiedErrorId : VariableIsUndefined
+ 

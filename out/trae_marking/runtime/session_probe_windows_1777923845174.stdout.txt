@@ -1,0 +1,397 @@
+{
+  "ok": false,
+  "sessionId": "",
+  "clipboardPreview": "",
+  "copyAttempt": null,
+  "target": {
+    "title": "useDashboardStore.filter-persistence.test.ts - T004 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "inspectedTargetCount": 5,
+    "browser": "Chrome/142.0.7444.235"
+  },
+  "sessionIdSource": "",
+  "domScan": {
+    "sessionIds": [],
+    "sourceCount": 0,
+    "sources": []
+  },
+  "busyScan": {
+    "isBusy": true,
+    "topTaskCard": {
+      "text": "补齐工程化验收：拖拽回滚、WIP、筛选 进行中 03:39",
+      "rect": {
+        "left": 12,
+        "top": 131,
+        "right": 387,
+        "bottom": 193,
+        "width": 375,
+        "height": 62,
+        "x": 199.5,
+        "y": 162
+      }
+    },
+    "busyTerms": [
+      "进行中"
+    ],
+    "incompletePlans": [
+      "0/10 已完成",
+      "1/10 已完成",
+      "3/10 已完成",
+      "5/10 已完成",
+      "8/10 已完成"
+    ],
+    "preview": " => { it('设置筛选条件后应该保存到 localStorage', () => { const { swimlanes, tasks } = createFullMockState(); useDashboardStore.setState({ swimlanes, tasks }); const newFilters = createMockFilterCriteria({ searchText: '测试', priorities: ['high', 'urgent'], tags: ['安全', '核心'], assignees: ['张三', '李四'], }); useDashboardStore.getState().setFilters(newFilters); const stateAfter = useDashboardStore.getState(); expect(stateAfter.filters.searchText).toBe('测试'); expect(stateAfter.filters.priorities).toEqual(['high', 'urgent']); Alt+N Alt+Y 资源管理器 文件 node_modules src api client.ts components AddTaskModal.tsx Dashboard.tsx EmptyState.tsx ErrorDisplay.tsx FilterBar.tsx Swimlane.tsx TaskCard.tsx state useDashboardStore.drag-rollback.test.ts useDashboardStore.filter-persistence.test.ts useDashboardStore.ts useDashboardStore.wip-limit.test.ts test mocks.ts setup.ts types index.ts App.tsx main.tsx index.html 大纲 时间线 Cue-Pro 暂无编辑建议，请先进行编码操作… 已处理 0/0 个变更点 Claude Code Codex 128 0 CUE TypeScript CRLF UTF-8 空格: 4 行 1，列 1"
+  },
+  "screenshotPath": "D:\\workplace\\openclaw-trae\\out\\trae_marking\\session_probe_diagnostics\\account_1_T004_round_3_monitor_0630.png",
+  "error": null,
+  "diagnostics": {
+    "title": "useDashboardStore.filter-persistence.test.ts - T004 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "contentCount": 3,
+    "composerTop": 724,
+    "labelCount": 0,
+    "candidateCount": 597,
+    "candidates": [
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 673,
+          "right": 464,
+          "bottom": 689,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 681
+        },
+        "contentText": "我需要先了解当前项目的状态和上一轮的工作内容。让我先查看相关文件。src\\state\\useDashboardStore.tsT004Thought让我查看更多项目配置和类型定义，以便更好地理解项目结构。package.jsonsrc\\types\\index.tsREADME.mdThought让我查看更多组件代码，了"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 673,
+          "right": 464,
+          "bottom": 689,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 681
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的状态和上一轮的工作内容。让我先查看相关文件。src\\state\\useDashboardStore.tsT004Thought让我查看更多项目配置和类型定义，以便更好地理解项目结构。package.jsonsrc\\types\\index.tsREADME.mdThoug"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 678,
+          "right": 464,
+          "bottom": 694,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 686
+        },
+        "contentText": "我需要先了解当前项目的状态和上一轮的工作内容。让我先查看相关文件。src\\state\\useDashboardStore.tsT004Thought让我查看更多项目配置和类型定义，以便更好地理解项目结构。package.jsonsrc\\types\\index.tsREADME.mdThought让我查看更多组件代码，了"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 678,
+          "right": 464,
+          "bottom": 694,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 686
+        },
+        "contentText": "我需要先了解当前项目的状态和上一轮的工作内容。让我先查看相关文件。src\\state\\useDashboardStore.tsT004Thought让我查看更多项目配置和类型定义，以便更好地理解项目结构。package.jsonsrc\\types\\index.tsREADME.mdThought让我查看更多组件代码，了"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 678,
+          "right": 464,
+          "bottom": 694,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 686
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的状态和上一轮的工作内容。让我先查看相关文件。src\\state\\useDashboardStore.tsT004Thought让我查看更多项目配置和类型定义，以便更好地理解项目结构。package.jsonsrc\\types\\index.tsREADME.mdThoug"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 686,
+          "right": 464,
+          "bottom": 702,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 694
+        },
+        "contentText": "我需要先了解当前项目的状态和上一轮的工作内容。让我先查看相关文件。src\\state\\useDashboardStore.tsT004Thought让我查看更多项目配置和类型定义，以便更好地理解项目结构。package.jsonsrc\\types\\index.tsREADME.mdThought让我查看更多组件代码，了"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 686,
+          "right": 464,
+          "bottom": 702,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 694
+        },
+        "contentText": "我需要先了解当前项目的状态和上一轮的工作内容。让我先查看相关文件。src\\state\\useDashboardStore.tsT004Thought让我查看更多项目配置和类型定义，以便更好地理解项目结构。package.jsonsrc\\types\\index.tsREADME.mdThought让我查看更多组件代码，了"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 686,
+          "right": 464,
+          "bottom": 702,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 694
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的状态和上一轮的工作内容。让我先查看相关文件。src\\state\\useDashboardStore.tsT004Thought让我查看更多项目配置和类型定义，以便更好地理解项目结构。package.jsonsrc\\types\\index.tsREADME.mdThoug"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 691,
+          "right": 464,
+          "bottom": 707,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 699
+        },
+        "contentText": "我需要先了解当前项目的状态和上一轮的工作内容。让我先查看相关文件。src\\state\\useDashboardStore.tsT004Thought让我查看更多项目配置和类型定义，以便更好地理解项目结构。package.jsonsrc\\types\\index.tsREADME.mdThought让我查看更多组件代码，了"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 691,
+          "right": 464,
+          "bottom": 707,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 699
+        },
+        "contentText": "我需要先了解当前项目的状态和上一轮的工作内容。让我先查看相关文件。src\\state\\useDashboardStore.tsT004Thought让我查看更多项目配置和类型定义，以便更好地理解项目结构。package.jsonsrc\\types\\index.tsREADME.mdThought让我查看更多组件代码，了"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 691,
+          "right": 464,
+          "bottom": 707,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 699
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的状态和上一轮的工作内容。让我先查看相关文件。src\\state\\useDashboardStore.tsT004Thought让我查看更多项目配置和类型定义，以便更好地理解项目结构。package.jsonsrc\\types\\index.tsREADME.mdThoug"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 697,
+          "right": 464,
+          "bottom": 713,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 705
+        },
+        "contentText": "我需要先了解当前项目的状态和上一轮的工作内容。让我先查看相关文件。src\\state\\useDashboardStore.tsT004Thought让我查看更多项目配置和类型定义，以便更好地理解项目结构。package.jsonsrc\\types\\index.tsREADME.mdThought让我查看更多组件代码，了"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 697,
+          "right": 464,
+          "bottom": 713,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 705
+        },
+        "contentText": "我需要先了解当前项目的状态和上一轮的工作内容。让我先查看相关文件。src\\state\\useDashboardStore.tsT004Thought让我查看更多项目配置和类型定义，以便更好地理解项目结构。package.jsonsrc\\types\\index.tsREADME.mdThought让我查看更多组件代码，了"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 697,
+          "right": 464,
+          "bottom": 713,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 705
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的状态和上一轮的工作内容。让我先查看相关文件。src\\state\\useDashboardStore.tsT004Thought让我查看更多项目配置和类型定义，以便更好地理解项目结构。package.jsonsrc\\types\\index.tsREADME.mdThoug"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 702,
+          "right": 464,
+          "bottom": 718,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 710
+        },
+        "contentText": "我需要先了解当前项目的状态和上一轮的工作内容。让我先查看相关文件。src\\state\\useDashboardStore.tsT004Thought让我查看更多项目配置和类型定义，以便更好地理解项目结构。package.jsonsrc\\types\\index.tsREADME.mdThought让我查看更多组件代码，了"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 702,
+          "right": 464,
+          "bottom": 718,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 710
+        },
+        "contentText": "我需要先了解当前项目的状态和上一轮的工作内容。让我先查看相关文件。src\\state\\useDashboardStore.tsT004Thought让我查看更多项目配置和类型定义，以便更好地理解项目结构。package.jsonsrc\\types\\index.tsREADME.mdThought让我查看更多组件代码，了"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 702,
+          "right": 464,
+          "bottom": 718,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 710
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的状态和上一轮的工作内容。让我先查看相关文件。src\\state\\useDashboardStore.tsT004Thought让我查看更多项目配置和类型定义，以便更好地理解项目结构。package.jsonsrc\\types\\index.tsREADME.mdThoug"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 710,
+          "right": 464,
+          "bottom": 726,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 718
+        },
+        "contentText": "我需要先了解当前项目的状态和上一轮的工作内容。让我先查看相关文件。src\\state\\useDashboardStore.tsT004Thought让我查看更多项目配置和类型定义，以便更好地理解项目结构。package.jsonsrc\\types\\index.tsREADME.mdThought让我查看更多组件代码，了"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 710,
+          "right": 464,
+          "bottom": 726,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 718
+        },
+        "contentText": "我需要先了解当前项目的状态和上一轮的工作内容。让我先查看相关文件。src\\state\\useDashboardStore.tsT004Thought让我查看更多项目配置和类型定义，以便更好地理解项目结构。package.jsonsrc\\types\\index.tsREADME.mdThought让我查看更多组件代码，了"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 710,
+          "right": 464,
+          "bottom": 726,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 718
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的状态和上一轮的工作内容。让我先查看相关文件。src\\state\\useDashboardStore.tsT004Thought让我查看更多项目配置和类型定义，以便更好地理解项目结构。package.jsonsrc\\types\\index.tsREADME.mdThoug"
+      }
+    ]
+  }
+}

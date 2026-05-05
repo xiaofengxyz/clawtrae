@@ -1,0 +1,398 @@
+{
+  "ok": false,
+  "sessionId": "",
+  "clipboardPreview": "",
+  "copyAttempt": null,
+  "target": {
+    "title": "test-utils.ts - T011 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "inspectedTargetCount": 4,
+    "browser": "Chrome/142.0.7444.235"
+  },
+  "sessionIdSource": "",
+  "domScan": {
+    "sessionIds": [],
+    "sourceCount": 0,
+    "sources": []
+  },
+  "busyScan": {
+    "isBusy": true,
+    "topTaskCard": {
+      "text": "补齐测试和边界验证 进行中 07:24",
+      "rect": {
+        "left": 12,
+        "top": 131,
+        "right": 387,
+        "bottom": 193,
+        "width": 375,
+        "height": 62,
+        "x": 199.5,
+        "y": 162
+      }
+    },
+    "busyTerms": [
+      "进行中",
+      "思考中"
+    ],
+    "incompletePlans": [
+      "0/5 已完成",
+      "1/5 已完成",
+      "2/5 已完成",
+      "3/5 已完成",
+      "4/5 已完成"
+    ],
+    "preview": "om`, name: \"Test User\", ...overrides } }); } export async function createTestCourse(overrides = {}) { return prisma.course.create({ data: { title: \"Test Course\", description: \"Test Course Description\", ...overrides try { await prisma.$connect(); } catch (error) { console.warn(\"无法连接到数据库。请确保 DATABASE_URL 环境变量已正确设置，并且 PostgreSQL 数据库正在运行。\"); console.warn(\"测试需要一个可用的 PostgreSQL 数据库连接。\"); throw error; } } export async function disconnectDatabase() { await prisma.$disconnect(); } export async function createTestUser(overrides: Record<string, unknown> = {}) { Alt+N Alt+Y 资源管理器 文件 .github\\workflows ci.yml app models __tests__ certificate.server.test.ts progress.server.test.ts quiz.server.test.ts test-utils.ts certificate.server.ts progress.server.ts quiz.server.ts routes prisma schema.prisma .env.example .gitignore package.json README.md tsconfig.json vite.config.ts vitest.config.ts 大纲 时间线 Cue-Pro 暂无编辑建议，请先进行编码操作… 已处理 0/0 个变更点 Claude Code Codex 2 0 MEM 91% CUE TypeScript CRLF UTF-8 空格: 4 行 1，列 1"
+  },
+  "screenshotPath": "D:\\workplace\\openclaw-trae\\out\\trae_marking\\session_probe_diagnostics\\account_1_T011_round_3_monitor_0730.png",
+  "error": null,
+  "diagnostics": {
+    "title": "test-utils.ts - T011 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "contentCount": 3,
+    "composerTop": 724,
+    "labelCount": 0,
+    "candidateCount": 495,
+    "candidates": [
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-icon active",
+        "text": "icd-tasks-list-icon active",
+        "rect": {
+          "left": 448,
+          "top": 477,
+          "right": 464,
+          "bottom": 493,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 485
+        },
+        "contentText": "我需要先了解当前项目的代码结构和测试框架，以便补齐测试。让我先探索一下相关文件。app\\models\\quiz.server.ts在工作区搜索 '**/*.test.{ts,js}'在工作区搜索 '**/*.spec.{ts,js}'Thought让我查看项目的配置文件和依赖，了解测试框架：package.json在工"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-icon active",
+        "text": "icd-tasks-list-icon active",
+        "rect": {
+          "left": 448,
+          "top": 477,
+          "right": 464,
+          "bottom": 493,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 485
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的代码结构和测试框架，以便补齐测试。让我先探索一下相关文件。app\\models\\quiz.server.ts在工作区搜索 '**/*.test.{ts,js}'在工作区搜索 '**/*.spec.{ts,js}'Thought让我查看项目的配置文件和依赖，了解测试框架："
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 503,
+          "right": 464,
+          "bottom": 519,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 511
+        },
+        "contentText": "我需要先了解当前项目的代码结构和测试框架，以便补齐测试。让我先探索一下相关文件。app\\models\\quiz.server.ts在工作区搜索 '**/*.test.{ts,js}'在工作区搜索 '**/*.spec.{ts,js}'Thought让我查看项目的配置文件和依赖，了解测试框架：package.json在工"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 503,
+          "right": 464,
+          "bottom": 519,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 511
+        },
+        "contentText": "我需要先了解当前项目的代码结构和测试框架，以便补齐测试。让我先探索一下相关文件。app\\models\\quiz.server.ts在工作区搜索 '**/*.test.{ts,js}'在工作区搜索 '**/*.spec.{ts,js}'Thought让我查看项目的配置文件和依赖，了解测试框架：package.json在工"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 503,
+          "right": 464,
+          "bottom": 519,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 511
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的代码结构和测试框架，以便补齐测试。让我先探索一下相关文件。app\\models\\quiz.server.ts在工作区搜索 '**/*.test.{ts,js}'在工作区搜索 '**/*.spec.{ts,js}'Thought让我查看项目的配置文件和依赖，了解测试框架："
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 448,
+          "top": 527,
+          "right": 464,
+          "bottom": 543,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 535
+        },
+        "contentText": "我需要先了解当前项目的代码结构和测试框架，以便补齐测试。让我先探索一下相关文件。app\\models\\quiz.server.ts在工作区搜索 '**/*.test.{ts,js}'在工作区搜索 '**/*.spec.{ts,js}'Thought让我查看项目的配置文件和依赖，了解测试框架：package.json在工"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 448,
+          "top": 527,
+          "right": 464,
+          "bottom": 543,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 535
+        },
+        "contentText": "我需要先了解当前项目的代码结构和测试框架，以便补齐测试。让我先探索一下相关文件。app\\models\\quiz.server.ts在工作区搜索 '**/*.test.{ts,js}'在工作区搜索 '**/*.spec.{ts,js}'Thought让我查看项目的配置文件和依赖，了解测试框架：package.json在工"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 448,
+          "top": 527,
+          "right": 464,
+          "bottom": 543,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 535
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的代码结构和测试框架，以便补齐测试。让我先探索一下相关文件。app\\models\\quiz.server.ts在工作区搜索 '**/*.test.{ts,js}'在工作区搜索 '**/*.spec.{ts,js}'Thought让我查看项目的配置文件和依赖，了解测试框架："
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 551,
+          "right": 464,
+          "bottom": 567,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 559
+        },
+        "contentText": "我需要先了解当前项目的代码结构和测试框架，以便补齐测试。让我先探索一下相关文件。app\\models\\quiz.server.ts在工作区搜索 '**/*.test.{ts,js}'在工作区搜索 '**/*.spec.{ts,js}'Thought让我查看项目的配置文件和依赖，了解测试框架：package.json在工"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 551,
+          "right": 464,
+          "bottom": 567,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 559
+        },
+        "contentText": "我需要先了解当前项目的代码结构和测试框架，以便补齐测试。让我先探索一下相关文件。app\\models\\quiz.server.ts在工作区搜索 '**/*.test.{ts,js}'在工作区搜索 '**/*.spec.{ts,js}'Thought让我查看项目的配置文件和依赖，了解测试框架：package.json在工"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 551,
+          "right": 464,
+          "bottom": 567,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 559
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的代码结构和测试框架，以便补齐测试。让我先探索一下相关文件。app\\models\\quiz.server.ts在工作区搜索 '**/*.test.{ts,js}'在工作区搜索 '**/*.spec.{ts,js}'Thought让我查看项目的配置文件和依赖，了解测试框架："
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 575,
+          "right": 464,
+          "bottom": 591,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 583
+        },
+        "contentText": "我需要先了解当前项目的代码结构和测试框架，以便补齐测试。让我先探索一下相关文件。app\\models\\quiz.server.ts在工作区搜索 '**/*.test.{ts,js}'在工作区搜索 '**/*.spec.{ts,js}'Thought让我查看项目的配置文件和依赖，了解测试框架：package.json在工"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 575,
+          "right": 464,
+          "bottom": 591,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 583
+        },
+        "contentText": "我需要先了解当前项目的代码结构和测试框架，以便补齐测试。让我先探索一下相关文件。app\\models\\quiz.server.ts在工作区搜索 '**/*.test.{ts,js}'在工作区搜索 '**/*.spec.{ts,js}'Thought让我查看项目的配置文件和依赖，了解测试框架：package.json在工"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 575,
+          "right": 464,
+          "bottom": 591,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 583
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的代码结构和测试框架，以便补齐测试。让我先探索一下相关文件。app\\models\\quiz.server.ts在工作区搜索 '**/*.test.{ts,js}'在工作区搜索 '**/*.spec.{ts,js}'Thought让我查看项目的配置文件和依赖，了解测试框架："
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 599,
+          "right": 464,
+          "bottom": 615,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 607
+        },
+        "contentText": "我需要先了解当前项目的代码结构和测试框架，以便补齐测试。让我先探索一下相关文件。app\\models\\quiz.server.ts在工作区搜索 '**/*.test.{ts,js}'在工作区搜索 '**/*.spec.{ts,js}'Thought让我查看项目的配置文件和依赖，了解测试框架：package.json在工"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 599,
+          "right": 464,
+          "bottom": 615,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 607
+        },
+        "contentText": "我需要先了解当前项目的代码结构和测试框架，以便补齐测试。让我先探索一下相关文件。app\\models\\quiz.server.ts在工作区搜索 '**/*.test.{ts,js}'在工作区搜索 '**/*.spec.{ts,js}'Thought让我查看项目的配置文件和依赖，了解测试框架：package.json在工"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 599,
+          "right": 464,
+          "bottom": 615,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 607
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的代码结构和测试框架，以便补齐测试。让我先探索一下相关文件。app\\models\\quiz.server.ts在工作区搜索 '**/*.test.{ts,js}'在工作区搜索 '**/*.spec.{ts,js}'Thought让我查看项目的配置文件和依赖，了解测试框架："
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 439,
+          "top": 611,
+          "right": 459,
+          "bottom": 631,
+          "width": 20,
+          "height": 20,
+          "x": 449,
+          "y": 621
+        },
+        "contentText": "我需要先了解当前项目的代码结构和测试框架，以便补齐测试。让我先探索一下相关文件。app\\models\\quiz.server.ts在工作区搜索 '**/*.test.{ts,js}'在工作区搜索 '**/*.spec.{ts,js}'Thought让我查看项目的配置文件和依赖，了解测试框架：package.json在工"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 439,
+          "top": 611,
+          "right": 459,
+          "bottom": 631,
+          "width": 20,
+          "height": 20,
+          "x": 449,
+          "y": 621
+        },
+        "contentText": "我需要先了解当前项目的代码结构和测试框架，以便补齐测试。让我先探索一下相关文件。app\\models\\quiz.server.ts在工作区搜索 '**/*.test.{ts,js}'在工作区搜索 '**/*.spec.{ts,js}'Thought让我查看项目的配置文件和依赖，了解测试框架：package.json在工"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 439,
+          "top": 611,
+          "right": 459,
+          "bottom": 631,
+          "width": 20,
+          "height": 20,
+          "x": 449,
+          "y": 621
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的代码结构和测试框架，以便补齐测试。让我先探索一下相关文件。app\\models\\quiz.server.ts在工作区搜索 '**/*.test.{ts,js}'在工作区搜索 '**/*.spec.{ts,js}'Thought让我查看项目的配置文件和依赖，了解测试框架："
+      }
+    ]
+  }
+}

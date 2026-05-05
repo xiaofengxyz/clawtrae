@@ -1,0 +1,396 @@
+{
+  "ok": false,
+  "sessionId": "",
+  "clipboardPreview": "",
+  "copyAttempt": null,
+  "target": {
+    "title": "TROUBLESHOOTING.md (Preview) - T004 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "inspectedTargetCount": 5,
+    "browser": "Chrome/142.0.7444.235"
+  },
+  "sessionIdSource": "",
+  "domScan": {
+    "sessionIds": [],
+    "sourceCount": 0,
+    "sources": []
+  },
+  "busyScan": {
+    "isBusy": false,
+    "topTaskCard": {
+      "text": "补齐工程化验收：拖拽回滚、WIP、筛选 任务完成 03:39",
+      "rect": {
+        "left": 12,
+        "top": 131,
+        "right": 387,
+        "bottom": 193,
+        "width": 375,
+        "height": 62,
+        "x": 199.5,
+        "y": 162
+      }
+    },
+    "busyTerms": [],
+    "incompletePlans": [
+      "0/10 已完成",
+      "1/10 已完成",
+      "3/10 已完成",
+      "5/10 已完成",
+      "8/10 已完成",
+      "9/10 已完成"
+    ],
+    "preview": "/CD 集成建议 GitHub Actions 示例 yaml 1 2 3 4 5 6 7 8 9 10 name: Test on: [push, pull_request] jobs: test: runs-on: ubuntu-latest steps: - uses: actions/ checkout@v4 - uses: actions/ setup-node@v 4 with: node-ver sion: '20' 版本要求 Node.js: >= 18.0.0 npm: >= 9.0.0 Vite: latest Vitest: latest React: latest 快速检查表 开发环境 □ npm install 成功运行 □ npm run dev 启动开发服务器 □ 浏览器访问 http://localhost:3000 测试环境 □ npm run test:run 所有测试通过 □ npm run test:coverage 生成覆盖率报告 □ 三个核心测试套件全部通过 构建环境 □ npm run build 成功构建 □ npm run preview 正常预览 资源管理器 文件 Dashboard.tsx EmptyState.tsx ErrorDisplay.tsx FilterBar.tsx Swimlane.tsx TaskCard.tsx state useDashboardStore.drag-rollback.test.ts useDashboardStore.filter-persistence.test.ts useDashboardStore.ts useDashboardStore.wip-limit.test.ts test mocks.ts setup.ts types index.ts App.tsx main.tsx index.html package-lock.json package.json README.md TROUBLESHOOTING.md vite.config.ts vitest.config.ts components src 大纲 时间线 Cue-Pro 暂无编辑建议，请先进行编码操作… 已处理 0/0 个变更点 Claude Code Codex 128 0 CUE 查看文件"
+  },
+  "screenshotPath": "D:\\workplace\\openclaw-trae\\out\\trae_marking\\session_probe_diagnostics\\account_1_T004_round_3_locate_after_scroll_up.png",
+  "error": null,
+  "diagnostics": {
+    "title": "TROUBLESHOOTING.md (Preview) - T004 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "contentCount": 4,
+    "composerTop": 142,
+    "labelCount": 0,
+    "candidateCount": 148,
+    "candidates": [
+      {
+        "score": 11,
+        "tag": "div",
+        "className": "index-module__new-task-icon___s7jgW",
+        "text": "index-module__new-task-icon___s7jgW",
+        "rect": {
+          "left": 21,
+          "top": 64,
+          "right": 37,
+          "bottom": 80,
+          "width": 16,
+          "height": 16,
+          "x": 29,
+          "y": 72
+        },
+        "contentText": "我需要先了解当前项目的状态和上一轮的工作内容。让我先查看相关文件。src\\state\\useDashboardStore.tsT004Thought让我查看更多项目配置和类型定义，以便更好地理解项目结构。package.jsonsrc\\types\\index.tsREADME.mdThought让我查看更多组件代码，了"
+      },
+      {
+        "score": 11,
+        "tag": "div",
+        "className": "index-module__new-task-icon___s7jgW",
+        "text": "index-module__new-task-icon___s7jgW",
+        "rect": {
+          "left": 21,
+          "top": 64,
+          "right": 37,
+          "bottom": 80,
+          "width": 16,
+          "height": 16,
+          "x": 29,
+          "y": 72
+        },
+        "contentText": "我需要先了解当前项目的状态和上一轮的工作内容。让我先查看相关文件。src\\state\\useDashboardStore.tsT004Thought让我查看更多项目配置和类型定义，以便更好地理解项目结构。package.jsonsrc\\types\\index.tsREADME.mdThought让我查看更多组件代码，了"
+      },
+      {
+        "score": 11,
+        "tag": "div",
+        "className": "index-module__new-task-icon___s7jgW",
+        "text": "index-module__new-task-icon___s7jgW",
+        "rect": {
+          "left": 21,
+          "top": 64,
+          "right": 37,
+          "bottom": 80,
+          "width": 16,
+          "height": 16,
+          "x": 29,
+          "y": 72
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的状态和上一轮的工作内容。让我先查看相关文件。src\\state\\useDashboardStore.tsT004Thought让我查看更多项目配置和类型定义，以便更好地理解项目结构。package.jsonsrc\\types\\index.tsREADME.mdThoug"
+      },
+      {
+        "score": 11,
+        "tag": "div",
+        "className": "index-module__new-task-icon___s7jgW",
+        "text": "index-module__new-task-icon___s7jgW",
+        "rect": {
+          "left": 21,
+          "top": 64,
+          "right": 37,
+          "bottom": 80,
+          "width": 16,
+          "height": 16,
+          "x": 29,
+          "y": 72
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 11,
+        "tag": "a",
+        "className": "action-label codicon codicon-icube-MoreSimple",
+        "text": "更多 action-label codicon codicon-icube-MoreSimple",
+        "rect": {
+          "left": 1407,
+          "top": 83,
+          "right": 1429,
+          "bottom": 105,
+          "width": 22,
+          "height": 22,
+          "x": 1418,
+          "y": 94
+        },
+        "contentText": "我需要先了解当前项目的状态和上一轮的工作内容。让我先查看相关文件。src\\state\\useDashboardStore.tsT004Thought让我查看更多项目配置和类型定义，以便更好地理解项目结构。package.jsonsrc\\types\\index.tsREADME.mdThought让我查看更多组件代码，了"
+      },
+      {
+        "score": 11,
+        "tag": "a",
+        "className": "action-label codicon codicon-icube-MoreSimple",
+        "text": "更多 action-label codicon codicon-icube-MoreSimple",
+        "rect": {
+          "left": 1407,
+          "top": 83,
+          "right": 1429,
+          "bottom": 105,
+          "width": 22,
+          "height": 22,
+          "x": 1418,
+          "y": 94
+        },
+        "contentText": "我需要先了解当前项目的状态和上一轮的工作内容。让我先查看相关文件。src\\state\\useDashboardStore.tsT004Thought让我查看更多项目配置和类型定义，以便更好地理解项目结构。package.jsonsrc\\types\\index.tsREADME.mdThought让我查看更多组件代码，了"
+      },
+      {
+        "score": 11,
+        "tag": "a",
+        "className": "action-label codicon codicon-icube-MoreSimple",
+        "text": "更多 action-label codicon codicon-icube-MoreSimple",
+        "rect": {
+          "left": 1407,
+          "top": 83,
+          "right": 1429,
+          "bottom": 105,
+          "width": 22,
+          "height": 22,
+          "x": 1418,
+          "y": 94
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的状态和上一轮的工作内容。让我先查看相关文件。src\\state\\useDashboardStore.tsT004Thought让我查看更多项目配置和类型定义，以便更好地理解项目结构。package.jsonsrc\\types\\index.tsREADME.mdThoug"
+      },
+      {
+        "score": 11,
+        "tag": "a",
+        "className": "action-label codicon codicon-icube-MoreSimple",
+        "text": "更多 action-label codicon codicon-icube-MoreSimple",
+        "rect": {
+          "left": 1407,
+          "top": 83,
+          "right": 1429,
+          "bottom": 105,
+          "width": 22,
+          "height": 22,
+          "x": 1418,
+          "y": 94
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 11,
+        "tag": "span",
+        "className": "codicon codicon-icube-Copy copy-icon",
+        "text": "codicon codicon-icube-Copy copy-icon",
+        "rect": {
+          "left": 423,
+          "top": 99,
+          "right": 439,
+          "bottom": 115,
+          "width": 16,
+          "height": 16,
+          "x": 431,
+          "y": 107
+        },
+        "contentText": "我需要先了解当前项目的状态和上一轮的工作内容。让我先查看相关文件。src\\state\\useDashboardStore.tsT004Thought让我查看更多项目配置和类型定义，以便更好地理解项目结构。package.jsonsrc\\types\\index.tsREADME.mdThought让我查看更多组件代码，了"
+      },
+      {
+        "score": 11,
+        "tag": "div",
+        "className": "icon-wrapper",
+        "text": "icon-wrapper",
+        "rect": {
+          "left": 469,
+          "top": 97,
+          "right": 489,
+          "bottom": 117,
+          "width": 20,
+          "height": 20,
+          "x": 479,
+          "y": 107
+        },
+        "contentText": "我需要先了解当前项目的状态和上一轮的工作内容。让我先查看相关文件。src\\state\\useDashboardStore.tsT004Thought让我查看更多项目配置和类型定义，以便更好地理解项目结构。package.jsonsrc\\types\\index.tsREADME.mdThought让我查看更多组件代码，了"
+      },
+      {
+        "score": 11,
+        "tag": "span",
+        "className": "codicon codicon-icube-Copy copy-icon",
+        "text": "codicon codicon-icube-Copy copy-icon",
+        "rect": {
+          "left": 423,
+          "top": 99,
+          "right": 439,
+          "bottom": 115,
+          "width": 16,
+          "height": 16,
+          "x": 431,
+          "y": 107
+        },
+        "contentText": "我需要先了解当前项目的状态和上一轮的工作内容。让我先查看相关文件。src\\state\\useDashboardStore.tsT004Thought让我查看更多项目配置和类型定义，以便更好地理解项目结构。package.jsonsrc\\types\\index.tsREADME.mdThought让我查看更多组件代码，了"
+      },
+      {
+        "score": 11,
+        "tag": "div",
+        "className": "icon-wrapper",
+        "text": "icon-wrapper",
+        "rect": {
+          "left": 469,
+          "top": 97,
+          "right": 489,
+          "bottom": 117,
+          "width": 20,
+          "height": 20,
+          "x": 479,
+          "y": 107
+        },
+        "contentText": "我需要先了解当前项目的状态和上一轮的工作内容。让我先查看相关文件。src\\state\\useDashboardStore.tsT004Thought让我查看更多项目配置和类型定义，以便更好地理解项目结构。package.jsonsrc\\types\\index.tsREADME.mdThought让我查看更多组件代码，了"
+      },
+      {
+        "score": 11,
+        "tag": "span",
+        "className": "codicon codicon-icube-Copy copy-icon",
+        "text": "codicon codicon-icube-Copy copy-icon",
+        "rect": {
+          "left": 423,
+          "top": 99,
+          "right": 439,
+          "bottom": 115,
+          "width": 16,
+          "height": 16,
+          "x": 431,
+          "y": 107
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的状态和上一轮的工作内容。让我先查看相关文件。src\\state\\useDashboardStore.tsT004Thought让我查看更多项目配置和类型定义，以便更好地理解项目结构。package.jsonsrc\\types\\index.tsREADME.mdThoug"
+      },
+      {
+        "score": 11,
+        "tag": "div",
+        "className": "icon-wrapper",
+        "text": "icon-wrapper",
+        "rect": {
+          "left": 469,
+          "top": 97,
+          "right": 489,
+          "bottom": 117,
+          "width": 20,
+          "height": 20,
+          "x": 479,
+          "y": 107
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的状态和上一轮的工作内容。让我先查看相关文件。src\\state\\useDashboardStore.tsT004Thought让我查看更多项目配置和类型定义，以便更好地理解项目结构。package.jsonsrc\\types\\index.tsREADME.mdThoug"
+      },
+      {
+        "score": 11,
+        "tag": "span",
+        "className": "codicon codicon-icube-Copy copy-icon",
+        "text": "codicon codicon-icube-Copy copy-icon",
+        "rect": {
+          "left": 423,
+          "top": 99,
+          "right": 439,
+          "bottom": 115,
+          "width": 16,
+          "height": 16,
+          "x": 431,
+          "y": 107
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 11,
+        "tag": "div",
+        "className": "icon-wrapper",
+        "text": "icon-wrapper",
+        "rect": {
+          "left": 469,
+          "top": 97,
+          "right": 489,
+          "bottom": 117,
+          "width": 20,
+          "height": 20,
+          "x": 479,
+          "y": 107
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 14,
+        "tag": "img",
+        "className": "",
+        "text": "avatar",
+        "rect": {
+          "left": 749.46875,
+          "top": 57,
+          "right": 769.46875,
+          "bottom": 77,
+          "width": 20,
+          "height": 20,
+          "x": 759.46875,
+          "y": 67
+        },
+        "contentText": "我需要先了解当前项目的状态和上一轮的工作内容。让我先查看相关文件。src\\state\\useDashboardStore.tsT004Thought让我查看更多项目配置和类型定义，以便更好地理解项目结构。package.jsonsrc\\types\\index.tsREADME.mdThought让我查看更多组件代码，了"
+      },
+      {
+        "score": 14,
+        "tag": "img",
+        "className": "",
+        "text": "avatar",
+        "rect": {
+          "left": 749.46875,
+          "top": 57,
+          "right": 769.46875,
+          "bottom": 77,
+          "width": 20,
+          "height": 20,
+          "x": 759.46875,
+          "y": 67
+        },
+        "contentText": "我需要先了解当前项目的状态和上一轮的工作内容。让我先查看相关文件。src\\state\\useDashboardStore.tsT004Thought让我查看更多项目配置和类型定义，以便更好地理解项目结构。package.jsonsrc\\types\\index.tsREADME.mdThought让我查看更多组件代码，了"
+      },
+      {
+        "score": 14,
+        "tag": "img",
+        "className": "",
+        "text": "avatar",
+        "rect": {
+          "left": 749.46875,
+          "top": 57,
+          "right": 769.46875,
+          "bottom": 77,
+          "width": 20,
+          "height": 20,
+          "x": 759.46875,
+          "y": 67
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的状态和上一轮的工作内容。让我先查看相关文件。src\\state\\useDashboardStore.tsT004Thought让我查看更多项目配置和类型定义，以便更好地理解项目结构。package.jsonsrc\\types\\index.tsREADME.mdThoug"
+      },
+      {
+        "score": 14,
+        "tag": "img",
+        "className": "",
+        "text": "avatar",
+        "rect": {
+          "left": 749.46875,
+          "top": 57,
+          "right": 769.46875,
+          "bottom": 77,
+          "width": 20,
+          "height": 20,
+          "x": 759.46875,
+          "y": 67
+        },
+        "contentText": "SOLO Coder"
+      }
+    ]
+  }
+}

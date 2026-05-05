@@ -1,0 +1,395 @@
+{
+  "ok": false,
+  "sessionId": "",
+  "clipboardPreview": "",
+  "copyAttempt": null,
+  "target": {
+    "title": "tsconfig.json - T002 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "inspectedTargetCount": 4,
+    "browser": "Chrome/142.0.7444.235"
+  },
+  "sessionIdSource": "",
+  "domScan": {
+    "sessionIds": [],
+    "sourceCount": 0,
+    "sources": []
+  },
+  "busyScan": {
+    "isBusy": false,
+    "topTaskCard": {
+      "text": "修复课程进度与测验并发问题 任务完成 02:00",
+      "rect": {
+        "left": 12,
+        "top": 131,
+        "right": 387,
+        "bottom": 193,
+        "width": 375,
+        "height": 62,
+        "x": 199.5,
+        "y": 162
+      }
+    },
+    "busyTerms": [],
+    "incompletePlans": [
+      "0/5 已完成",
+      "1/5 已完成",
+      "2/5 已完成",
+      "3/5 已完成",
+      "4/5 已完成"
+    ],
+    "preview": "ackspace 保留 Ctrl+Enter 1/1 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 { \"include\": [ \"**/*.ts\", \"**/*.tsx\", \"**/.server/**/*.ts\", \"**/.server/**/*.tsx\", \"**/.client/**/*.ts\", \"**/.client/**/*.tsx\" ], \"compilerOptions\": { \"lib\": [\"DOM\", \"DOM.Iterable\", \"ES2022\"], \"types\": [\"@remix-run/node\", \"vite/client\", \"node\"], \"isolatedModules\": true, \"esModuleInterop\": true, \"jsx\": \"react-jsx\", \"module\": \"ESNext\", \"moduleResolution\": \"Bundler\", \"resolveJsonModule\": true, \"target\": \"ES2022\", \"strict\": true, \"allowJs\": true, \"skipLibCheck\": true, \"forceConsistentCasingInFileNames\": true, \"baseUrl\": \".\", \"paths\": { \"~/*\": [\"./app/*\"] }, \"noEmit\": true } } Alt+N Alt+Y 资源管理器 文件 app models progress.server.test.ts progress.server.ts quizResult.server.ts routes utils db.server.ts prisma schema.prisma package.json README.md tsconfig.json vite.config.ts 大纲 时间线 Cue-Pro 暂无编辑建议，请先进行编码操作… 已处理 0/0 个变更点 Claude Code Codex 15 0 CUE JSON with Comments CRLF UTF-8 空格: 4 行 1，列 1"
+  },
+  "screenshotPath": "D:\\workplace\\openclaw-trae\\out\\trae_marking\\session_probe_diagnostics\\account_1_T002_round_1_scroll_up_2700.png",
+  "error": null,
+  "diagnostics": {
+    "title": "tsconfig.json - T002 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "contentCount": 3,
+    "composerTop": 724,
+    "labelCount": 0,
+    "candidateCount": 199,
+    "candidates": [
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 136,
+          "right": 435,
+          "bottom": 156,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 146
+        },
+        "contentText": "我来分析这个问题。首先需要了解项目结构和相关代码逻辑，特别是章节进度和测验结果的处理。Search Agent探索项目结构和进度逻辑T002在工作区搜索 '**/prisma/**'在工作区搜索 '**/api/**'在工作区搜索 '**/models/**'在工作区搜索 'progress|quiz|test'pri"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 136,
+          "right": 435,
+          "bottom": 156,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 146
+        },
+        "contentText": "SOLO Coder思考过程我来分析这个问题。首先需要了解项目结构和相关代码逻辑，特别是章节进度和测验结果的处理。Search Agent探索项目结构和进度逻辑T002在工作区搜索 '**/prisma/**'在工作区搜索 '**/api/**'在工作区搜索 '**/models/**'在工作区搜索 'progress"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 168,
+          "right": 435,
+          "bottom": 188,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 178
+        },
+        "contentText": "我来分析这个问题。首先需要了解项目结构和相关代码逻辑，特别是章节进度和测验结果的处理。Search Agent探索项目结构和进度逻辑T002在工作区搜索 '**/prisma/**'在工作区搜索 '**/api/**'在工作区搜索 '**/models/**'在工作区搜索 'progress|quiz|test'pri"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 168,
+          "right": 435,
+          "bottom": 188,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 178
+        },
+        "contentText": "我来分析这个问题。首先需要了解项目结构和相关代码逻辑，特别是章节进度和测验结果的处理。Search Agent探索项目结构和进度逻辑T002在工作区搜索 '**/prisma/**'在工作区搜索 '**/api/**'在工作区搜索 '**/models/**'在工作区搜索 'progress|quiz|test'pri"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 168,
+          "right": 435,
+          "bottom": 188,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 178
+        },
+        "contentText": "SOLO Coder思考过程我来分析这个问题。首先需要了解项目结构和相关代码逻辑，特别是章节进度和测验结果的处理。Search Agent探索项目结构和进度逻辑T002在工作区搜索 '**/prisma/**'在工作区搜索 '**/api/**'在工作区搜索 '**/models/**'在工作区搜索 'progress"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 320,
+          "right": 435,
+          "bottom": 340,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 330
+        },
+        "contentText": "我来分析这个问题。首先需要了解项目结构和相关代码逻辑，特别是章节进度和测验结果的处理。Search Agent探索项目结构和进度逻辑T002在工作区搜索 '**/prisma/**'在工作区搜索 '**/api/**'在工作区搜索 '**/models/**'在工作区搜索 'progress|quiz|test'pri"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 320,
+          "right": 435,
+          "bottom": 340,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 330
+        },
+        "contentText": "我来分析这个问题。首先需要了解项目结构和相关代码逻辑，特别是章节进度和测验结果的处理。Search Agent探索项目结构和进度逻辑T002在工作区搜索 '**/prisma/**'在工作区搜索 '**/api/**'在工作区搜索 '**/models/**'在工作区搜索 'progress|quiz|test'pri"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 320,
+          "right": 435,
+          "bottom": 340,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 330
+        },
+        "contentText": "SOLO Coder思考过程我来分析这个问题。首先需要了解项目结构和相关代码逻辑，特别是章节进度和测验结果的处理。Search Agent探索项目结构和进度逻辑T002在工作区搜索 '**/prisma/**'在工作区搜索 '**/api/**'在工作区搜索 '**/models/**'在工作区搜索 'progress"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 472,
+          "right": 435,
+          "bottom": 492,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 482
+        },
+        "contentText": "我来分析这个问题。首先需要了解项目结构和相关代码逻辑，特别是章节进度和测验结果的处理。Search Agent探索项目结构和进度逻辑T002在工作区搜索 '**/prisma/**'在工作区搜索 '**/api/**'在工作区搜索 '**/models/**'在工作区搜索 'progress|quiz|test'pri"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 472,
+          "right": 435,
+          "bottom": 492,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 482
+        },
+        "contentText": "我来分析这个问题。首先需要了解项目结构和相关代码逻辑，特别是章节进度和测验结果的处理。Search Agent探索项目结构和进度逻辑T002在工作区搜索 '**/prisma/**'在工作区搜索 '**/api/**'在工作区搜索 '**/models/**'在工作区搜索 'progress|quiz|test'pri"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 472,
+          "right": 435,
+          "bottom": 492,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 482
+        },
+        "contentText": "SOLO Coder思考过程我来分析这个问题。首先需要了解项目结构和相关代码逻辑，特别是章节进度和测验结果的处理。Search Agent探索项目结构和进度逻辑T002在工作区搜索 '**/prisma/**'在工作区搜索 '**/api/**'在工作区搜索 '**/models/**'在工作区搜索 'progress"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 504,
+          "right": 435,
+          "bottom": 524,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 514
+        },
+        "contentText": "我来分析这个问题。首先需要了解项目结构和相关代码逻辑，特别是章节进度和测验结果的处理。Search Agent探索项目结构和进度逻辑T002在工作区搜索 '**/prisma/**'在工作区搜索 '**/api/**'在工作区搜索 '**/models/**'在工作区搜索 'progress|quiz|test'pri"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 504,
+          "right": 435,
+          "bottom": 524,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 514
+        },
+        "contentText": "我来分析这个问题。首先需要了解项目结构和相关代码逻辑，特别是章节进度和测验结果的处理。Search Agent探索项目结构和进度逻辑T002在工作区搜索 '**/prisma/**'在工作区搜索 '**/api/**'在工作区搜索 '**/models/**'在工作区搜索 'progress|quiz|test'pri"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 504,
+          "right": 435,
+          "bottom": 524,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 514
+        },
+        "contentText": "SOLO Coder思考过程我来分析这个问题。首先需要了解项目结构和相关代码逻辑，特别是章节进度和测验结果的处理。Search Agent探索项目结构和进度逻辑T002在工作区搜索 '**/prisma/**'在工作区搜索 '**/api/**'在工作区搜索 '**/models/**'在工作区搜索 'progress"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 536,
+          "right": 435,
+          "bottom": 556,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 546
+        },
+        "contentText": "我来分析这个问题。首先需要了解项目结构和相关代码逻辑，特别是章节进度和测验结果的处理。Search Agent探索项目结构和进度逻辑T002在工作区搜索 '**/prisma/**'在工作区搜索 '**/api/**'在工作区搜索 '**/models/**'在工作区搜索 'progress|quiz|test'pri"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 536,
+          "right": 435,
+          "bottom": 556,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 546
+        },
+        "contentText": "我来分析这个问题。首先需要了解项目结构和相关代码逻辑，特别是章节进度和测验结果的处理。Search Agent探索项目结构和进度逻辑T002在工作区搜索 '**/prisma/**'在工作区搜索 '**/api/**'在工作区搜索 '**/models/**'在工作区搜索 'progress|quiz|test'pri"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 536,
+          "right": 435,
+          "bottom": 556,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 546
+        },
+        "contentText": "SOLO Coder思考过程我来分析这个问题。首先需要了解项目结构和相关代码逻辑，特别是章节进度和测验结果的处理。Search Agent探索项目结构和进度逻辑T002在工作区搜索 '**/prisma/**'在工作区搜索 '**/api/**'在工作区搜索 '**/models/**'在工作区搜索 'progress"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 632,
+          "right": 435,
+          "bottom": 652,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 642
+        },
+        "contentText": "我来分析这个问题。首先需要了解项目结构和相关代码逻辑，特别是章节进度和测验结果的处理。Search Agent探索项目结构和进度逻辑T002在工作区搜索 '**/prisma/**'在工作区搜索 '**/api/**'在工作区搜索 '**/models/**'在工作区搜索 'progress|quiz|test'pri"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 632,
+          "right": 435,
+          "bottom": 652,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 642
+        },
+        "contentText": "我来分析这个问题。首先需要了解项目结构和相关代码逻辑，特别是章节进度和测验结果的处理。Search Agent探索项目结构和进度逻辑T002在工作区搜索 '**/prisma/**'在工作区搜索 '**/api/**'在工作区搜索 '**/models/**'在工作区搜索 'progress|quiz|test'pri"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 632,
+          "right": 435,
+          "bottom": 652,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 642
+        },
+        "contentText": "SOLO Coder思考过程我来分析这个问题。首先需要了解项目结构和相关代码逻辑，特别是章节进度和测验结果的处理。Search Agent探索项目结构和进度逻辑T002在工作区搜索 '**/prisma/**'在工作区搜索 '**/api/**'在工作区搜索 '**/models/**'在工作区搜索 'progress"
+      }
+    ]
+  }
+}
