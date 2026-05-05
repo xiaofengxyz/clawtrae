@@ -11,6 +11,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import platform
 import subprocess
 import sys
 import time
@@ -171,14 +172,21 @@ def task_round_key(row: dict[str, Any]) -> str:
 def recover_current_row(account: str, row: dict[str, Any], log_file: Path) -> dict[str, Any]:
     task_id = row.get("task_id")
     project_dir_windows = row.get("project_dir_windows")
-    if not task_id or not project_dir_windows:
-        return {"ok": False, "reason": "missing task_id or project_dir_windows"}
+    project_dir_host = row.get("project_dir_wsl") or project_dir_windows
+    if not task_id or not project_dir_host:
+        return {"ok": False, "reason": "missing task_id or project directory"}
 
     steps: list[dict[str, Any]] = []
-    commands = [
-        ["bash", "tools/hermes/start_trae_marking_account.sh", account, "stop"],
-        ["python3", "scripts/trae_marking_ops.py", "restore-snapshot", "--account", account, "--task-id", task_id],
-        [
+    if platform.system() == "Darwin":
+        start_traeclaw_cmd = [
+            "bash",
+            "tools/traeclaw/start-traeclaw-macos.sh",
+            "--project-path",
+            project_dir_host,
+            "--force-fresh",
+        ]
+    else:
+        start_traeclaw_cmd = [
             "powershell.exe",
             "-ExecutionPolicy",
             "Bypass",
@@ -187,7 +195,11 @@ def recover_current_row(account: str, row: dict[str, Any], log_file: Path) -> di
             "-ProjectPath",
             project_dir_windows,
             "-ForceFresh",
-        ],
+        ]
+    commands = [
+        ["bash", "tools/hermes/start_trae_marking_account.sh", account, "stop"],
+        ["python3", "scripts/trae_marking_ops.py", "restore-snapshot", "--account", account, "--task-id", task_id],
+        start_traeclaw_cmd,
         ["python3", "tools/traeclaw/traeclaw_client.py", "wait-ready", "--seconds", "90"],
         ["bash", "tools/hermes/start_trae_marking_account.sh", account, "start"],
     ]

@@ -7,7 +7,7 @@
 1. 读 `AGENTS.md`。
 2. `python3 scripts/trae_marking_ops.py prepare-workdirs --account account_2`
 3. 循环执行 `python3 scripts/trae_marking_ops.py next --account account_2 --skip-manual-session-pending`。
-4. 对输出的 `project_dir_windows` 运行 `powershell.exe -ExecutionPolicy Bypass -File tools/traeclaw/start-traeclaw-windows.ps1 -ProjectPath "<project_dir_windows>"`。新 `task_id`、恢复重试、Trae 循环后重开时追加 `-ForceFresh`；同一 `task_id` 的后续轮次复用原窗口。
+4. 对 `next` 输出的 `start_traeclaw` 命令运行 TraeClaw。macOS 使用 `tools/traeclaw/start-traeclaw-macos.sh --project-path "<project_dir_wsl>"`；Windows/WSL 使用 `powershell.exe -ExecutionPolicy Bypass -File tools/traeclaw/start-traeclaw-windows.ps1 -ProjectPath "<project_dir_windows>"`。新 `task_id`、恢复重试、Trae 循环后重开时追加 fresh 参数（macOS: `--force-fresh`；Windows: `-ForceFresh`）；同一 `task_id` 的后续轮次复用原窗口。
 5. 用 `python3 tools/traeclaw/traeclaw_client.py status` 确认 TraeClaw ready。
 6. 每轮发送前运行 `python3 scripts/trae_marking_ops.py snapshot-task --account account_2 --task-id <task_id> --label round_<round_no>_before_send`。
 7. 把 `prompt` 原文交给 Trae；优先用 `python3 tools/traeclaw/traeclaw_client.py send --prompt "<prompt>" --timeout 900`。注意：该命令返回里的 `sessionId`/UUID 只是 TraeClaw 内部会话 ID，不是 Trae Session ID，绝对不能写入 `trae_session_id`，也不能据此判断 Trae 已完成。

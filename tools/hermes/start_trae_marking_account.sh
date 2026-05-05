@@ -5,6 +5,7 @@ SCRIPT_PATH="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)/$(basename "${BASH_SO
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 ACCOUNT="${1:-account_1}"
 MODE="${2:-start}"
+export PATH="$HOME/.local/bin:$PATH"
 
 case "$ACCOUNT" in
   account_1|account_2|account_3) ;;
@@ -22,7 +23,7 @@ STATUS_FILE="$STATUS_DIR/hermes_${ACCOUNT}_status.json"
 MAX_TURNS="${HERMES_MAX_TURNS:-60}"
 MAX_CYCLES="${HERMES_MAX_CYCLES:-200}"
 NO_PROGRESS_LIMIT="${HERMES_NO_PROGRESS_LIMIT:-1}"
-HERMES_MODEL="${HERMES_MODEL:-qwen-flash}"
+HERMES_MODEL="${HERMES_MODEL:-qwen3-coder-flash}"
 
 mkdir -p "$LOG_DIR" "$STATUS_DIR"
 

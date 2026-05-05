@@ -10,6 +10,7 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import platform
 import shutil
 from collections import Counter, defaultdict
 from datetime import datetime
@@ -344,6 +345,16 @@ def print_next(account: str, skip_manual_session_pending: bool = False) -> None:
         print(json.dumps({"account": account, "done": True}, ensure_ascii=False, indent=2))
         return
     project_dir = RUNS / account / row["task_id"]
+    start_traeclaw = (
+        "powershell.exe -ExecutionPolicy Bypass -File "
+        "tools/traeclaw/start-traeclaw-windows.ps1 "
+        f"-ProjectPath '{wsl_to_windows_path(project_dir)}'"
+    )
+    if platform.system() == "Darwin":
+        start_traeclaw = (
+            "tools/traeclaw/start-traeclaw-macos.sh "
+            f"--project-path '{project_dir}'"
+        )
     payload = {
         "account": account,
         "done": False,
@@ -373,11 +384,7 @@ def print_next(account: str, skip_manual_session_pending: bool = False) -> None:
             "--satisfaction '<满意|不满意>' --reason '<不满意原因或空>' "
             "--notes '<why Session ID needs manual copy>'"
         ),
-        "start_traeclaw": (
-            "powershell.exe -ExecutionPolicy Bypass -File "
-            "tools/traeclaw/start-traeclaw-windows.ps1 "
-            f"-ProjectPath '{wsl_to_windows_path(project_dir)}'"
-        ),
+        "start_traeclaw": start_traeclaw,
     }
     print(json.dumps(payload, ensure_ascii=False, indent=2))
 

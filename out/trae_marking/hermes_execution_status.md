@@ -182,3 +182,9 @@ Last updated: 2026-05-05T05:16:34+08:00
 - Manual backlog: `python3 scripts/trae_marking_ops.py manual-pending --account account_X`.
 - If Trae/IDE/network produces no valid answer, do not write a submission row; restore the pre-round snapshot and retry.
 - If a valid answer exists but Session ID automation fails, use `mark-row --manual-session-pending`; never invent or reuse a Session ID.
+
+## Account 2 Execution
+
+- 2026-05-05: Account_2 execution is tracked separately in `out/trae_marking/hermes_account_2_execution_status.md` to avoid mixing audit notes with account_1 history.
+- Initial account_2 state: 150 empty rows, first actionable row `T051:round_1`.
+- 2026-05-05 11:38 CST: Hermes CLI/model setup is complete for account_2. macOS TraeClaw is ready on `T051` (`127.0.0.1:8787`, debug port `9333`). Next step is starting the account_2 Hermes runner/watchdog.
