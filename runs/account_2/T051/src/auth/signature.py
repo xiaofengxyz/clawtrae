@@ -15,11 +15,20 @@ class SignatureUtils:
         if exclude_keys is None:
             exclude_keys = ["signature", "sign"]
         
+        def is_empty_value(value: Any) -> bool:
+            if value is None:
+                return True
+            if value == "":
+                return True
+            if isinstance(value, (list, dict)) and len(value) == 0:
+                return True
+            return False
+        
         sorted_keys = sorted([k for k in params.keys() if k not in exclude_keys])
         sign_parts = []
         for key in sorted_keys:
             value = params[key]
-            if value is not None and value != "":
+            if not is_empty_value(value):
                 sign_parts.append(f"{key}={value}")
         
         return "&".join(sign_parts)
