@@ -1,0 +1,392 @@
+{
+  "ok": false,
+  "sessionId": "",
+  "clipboardPreview": "",
+  "copyAttempt": null,
+  "target": {
+    "title": "test_cli.py - T044 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "inspectedTargetCount": 4,
+    "browser": "Chrome/142.0.7444.235"
+  },
+  "sessionIdSource": "",
+  "domScan": {
+    "sessionIds": [],
+    "sourceCount": 0,
+    "sources": []
+  },
+  "busyScan": {
+    "isBusy": false,
+    "topTaskCard": {
+      "text": "CLI Toolkit 发布前检查 任务完成 08:10",
+      "rect": {
+        "left": 12,
+        "top": 130.33334350585938,
+        "right": 387,
+        "bottom": 191.66667938232422,
+        "width": 375,
+        "height": 61.333335876464844,
+        "x": 199.5,
+        "y": 161.0000114440918
+      }
+    },
+    "busyTerms": [],
+    "incompletePlans": [
+      "0/5 已完成",
+      "5/6 已完成"
+    ],
+    "preview": "-env-vars VAR1,VAR2 检查必需的环境变量是否已设置 --json 输出 JSON 格式报告 --base-path PATH 指定检查的基础路径 (默认 .) CI 友好特性: 非零退出码 - 任一检查失败时 typer.Exit(code=1) JSON 报告输出 - --json 选项输出结构化报告: JSON 1 2 3 4 5 6 7 8 { \"success\": false, \"checks\": { \"version\": {\"passed\": true, \"message\": \"Version 1.0.0 is valid\"}, \"migrations\": {\"passed\": false, \"message\": \"Migrations directory not found...\"}, \"env_vars\": {\"passed\": true, \"message\": \"...\"} } } 使用示例: Bash 运行 1 2 3 4 5 6 7 8 # 验证版本号 python src/cli.py check run --version 1.0.0 # 检查所有项并输出 JSON python src/cli.py check run --version 1.0.0 --migrations --env-vars DATABASE_URL,API_KEY --json # 指定基础路径 python src/cli.py check run --migrations --base-path /app 测试已更新并覆盖版本校验、迁移目录检查和环境变量检查的核心功能。 产物汇总 2个文件已更改 +148 -2 查看变更 cli.py D:\\workplace\\openclaw-trae\\runs\\account_1\\T044\\src\\cli.py +107 -1 test_cli.py D:\\workplace\\openclaw-trae\\runs\\account_1\\T044\\tests\\test_cli.py +41 -1 任务完成 代码变更 12% @SOLO Coder 您正在与 SOLO Coder 聊天，输入 '/' 获取更多能力，如 '/plan', '/spec' Auto 实时跟随 powershell powershell"
+  },
+  "screenshotPath": "D:\\workplace\\openclaw-trae\\out\\trae_marking\\session_probe_diagnostics\\T044_r1_poll_2.png",
+  "error": null,
+  "diagnostics": {
+    "title": "test_cli.py - T044 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "contentCount": 3,
+    "composerTop": 725.3333740234375,
+    "labelCount": 0,
+    "candidateCount": 251,
+    "candidates": [
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 393.66668701171875,
+          "right": 463.66668701171875,
+          "bottom": 409.66668701171875,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 401.66668701171875
+        },
+        "contentText": "SOLO Coder思考过程调用技能: find-skillsThought在工作区搜索 '**/*.{ts,js,json}'T044Thoughtsrc\\cli.pypyproject.tomlThoughtImplement version number validation check & Implement "
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 417.66668701171875,
+          "right": 463.66668701171875,
+          "bottom": 433.66668701171875,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 425.66668701171875
+        },
+        "contentText": "调用技能: find-skillsThought在工作区搜索 '**/*.{ts,js,json}'T044Thoughtsrc\\cli.pypyproject.tomlThoughtImplement version number validation check & Implement migration file"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 417.66668701171875,
+          "right": 463.66668701171875,
+          "bottom": 433.66668701171875,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 425.66668701171875
+        },
+        "contentText": "调用技能: find-skillsThought在工作区搜索 '**/*.{ts,js,json}'T044Thoughtsrc\\cli.pypyproject.tomlThoughtImplement version number validation check & Implement migration file"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 417.66668701171875,
+          "right": 463.66668701171875,
+          "bottom": 433.66668701171875,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 425.66668701171875
+        },
+        "contentText": "SOLO Coder思考过程调用技能: find-skillsThought在工作区搜索 '**/*.{ts,js,json}'T044Thoughtsrc\\cli.pypyproject.tomlThoughtImplement version number validation check & Implement "
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 441.66668701171875,
+          "right": 463.66668701171875,
+          "bottom": 457.66668701171875,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 449.66668701171875
+        },
+        "contentText": "调用技能: find-skillsThought在工作区搜索 '**/*.{ts,js,json}'T044Thoughtsrc\\cli.pypyproject.tomlThoughtImplement version number validation check & Implement migration file"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 441.66668701171875,
+          "right": 463.66668701171875,
+          "bottom": 457.66668701171875,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 449.66668701171875
+        },
+        "contentText": "调用技能: find-skillsThought在工作区搜索 '**/*.{ts,js,json}'T044Thoughtsrc\\cli.pypyproject.tomlThoughtImplement version number validation check & Implement migration file"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 441.66668701171875,
+          "right": 463.66668701171875,
+          "bottom": 457.66668701171875,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 449.66668701171875
+        },
+        "contentText": "SOLO Coder思考过程调用技能: find-skillsThought在工作区搜索 '**/*.{ts,js,json}'T044Thoughtsrc\\cli.pypyproject.tomlThoughtImplement version number validation check & Implement "
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 465.66668701171875,
+          "right": 463.66668701171875,
+          "bottom": 481.66668701171875,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 473.66668701171875
+        },
+        "contentText": "调用技能: find-skillsThought在工作区搜索 '**/*.{ts,js,json}'T044Thoughtsrc\\cli.pypyproject.tomlThoughtImplement version number validation check & Implement migration file"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 465.66668701171875,
+          "right": 463.66668701171875,
+          "bottom": 481.66668701171875,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 473.66668701171875
+        },
+        "contentText": "调用技能: find-skillsThought在工作区搜索 '**/*.{ts,js,json}'T044Thoughtsrc\\cli.pypyproject.tomlThoughtImplement version number validation check & Implement migration file"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 465.66668701171875,
+          "right": 463.66668701171875,
+          "bottom": 481.66668701171875,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 473.66668701171875
+        },
+        "contentText": "SOLO Coder思考过程调用技能: find-skillsThought在工作区搜索 '**/*.{ts,js,json}'T044Thoughtsrc\\cli.pypyproject.tomlThoughtImplement version number validation check & Implement "
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 489.66668701171875,
+          "right": 463.66668701171875,
+          "bottom": 505.66668701171875,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 497.66668701171875
+        },
+        "contentText": "调用技能: find-skillsThought在工作区搜索 '**/*.{ts,js,json}'T044Thoughtsrc\\cli.pypyproject.tomlThoughtImplement version number validation check & Implement migration file"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 489.66668701171875,
+          "right": 463.66668701171875,
+          "bottom": 505.66668701171875,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 497.66668701171875
+        },
+        "contentText": "调用技能: find-skillsThought在工作区搜索 '**/*.{ts,js,json}'T044Thoughtsrc\\cli.pypyproject.tomlThoughtImplement version number validation check & Implement migration file"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 489.66668701171875,
+          "right": 463.66668701171875,
+          "bottom": 505.66668701171875,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 497.66668701171875
+        },
+        "contentText": "SOLO Coder思考过程调用技能: find-skillsThought在工作区搜索 '**/*.{ts,js,json}'T044Thoughtsrc\\cli.pypyproject.tomlThoughtImplement version number validation check & Implement "
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "task-artifact-code-header-icon",
+        "text": "task-artifact-code-header-icon",
+        "rect": {
+          "left": 423.66668701171875,
+          "top": 644.3333740234375,
+          "right": 447.66668701171875,
+          "bottom": 668.3333740234375,
+          "width": 24,
+          "height": 24,
+          "x": 435.66668701171875,
+          "y": 656.3333740234375
+        },
+        "contentText": "调用技能: find-skillsThought在工作区搜索 '**/*.{ts,js,json}'T044Thoughtsrc\\cli.pypyproject.tomlThoughtImplement version number validation check & Implement migration file"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "task-artifact-code-header-icon",
+        "text": "task-artifact-code-header-icon",
+        "rect": {
+          "left": 423.66668701171875,
+          "top": 644.3333740234375,
+          "right": 447.66668701171875,
+          "bottom": 668.3333740234375,
+          "width": 24,
+          "height": 24,
+          "x": 435.66668701171875,
+          "y": 656.3333740234375
+        },
+        "contentText": "SOLO Coder思考过程调用技能: find-skillsThought在工作区搜索 '**/*.{ts,js,json}'T044Thoughtsrc\\cli.pypyproject.tomlThoughtImplement version number validation check & Implement "
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "task-artifact-code-file-icon task-artifact-code-file-icon--modified",
+        "text": "task-artifact-code-file-icon task-artifact-code-file-icon--modified",
+        "rect": {
+          "left": 427.66668701171875,
+          "top": 688.9896240234375,
+          "right": 443.66668701171875,
+          "bottom": 704.9896240234375,
+          "width": 16,
+          "height": 16,
+          "x": 435.66668701171875,
+          "y": 696.9896240234375
+        },
+        "contentText": "调用技能: find-skillsThought在工作区搜索 '**/*.{ts,js,json}'T044Thoughtsrc\\cli.pypyproject.tomlThoughtImplement version number validation check & Implement migration file"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "task-artifact-code-file-icon task-artifact-code-file-icon--modified",
+        "text": "task-artifact-code-file-icon task-artifact-code-file-icon--modified",
+        "rect": {
+          "left": 427.66668701171875,
+          "top": 688.9896240234375,
+          "right": 443.66668701171875,
+          "bottom": 704.9896240234375,
+          "width": 16,
+          "height": 16,
+          "x": 435.66668701171875,
+          "y": 696.9896240234375
+        },
+        "contentText": "SOLO Coder思考过程调用技能: find-skillsThought在工作区搜索 '**/*.{ts,js,json}'T044Thoughtsrc\\cli.pypyproject.tomlThoughtImplement version number validation check & Implement "
+      },
+      {
+        "score": 27,
+        "tag": "span",
+        "className": "icon-wrapper",
+        "text": "icon-wrapper",
+        "rect": {
+          "left": 415,
+          "top": 691,
+          "right": 431,
+          "bottom": 707,
+          "width": 16,
+          "height": 16,
+          "x": 423,
+          "y": 699
+        },
+        "contentText": "SOLO Coder思考过程调用技能: find-skillsThought在工作区搜索 '**/*.{ts,js,json}'T044Thoughtsrc\\cli.pypyproject.tomlThoughtImplement version number validation check & Implement "
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "task-artifact-code-file-icon task-artifact-code-file-icon--modified",
+        "text": "task-artifact-code-file-icon task-artifact-code-file-icon--modified",
+        "rect": {
+          "left": 427.66668701171875,
+          "top": 716.9896240234375,
+          "right": 443.66668701171875,
+          "bottom": 732.9896240234375,
+          "width": 16,
+          "height": 16,
+          "x": 435.66668701171875,
+          "y": 724.9896240234375
+        },
+        "contentText": "调用技能: find-skillsThought在工作区搜索 '**/*.{ts,js,json}'T044Thoughtsrc\\cli.pypyproject.tomlThoughtImplement version number validation check & Implement migration file"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "task-artifact-code-file-icon task-artifact-code-file-icon--modified",
+        "text": "task-artifact-code-file-icon task-artifact-code-file-icon--modified",
+        "rect": {
+          "left": 427.66668701171875,
+          "top": 716.9896240234375,
+          "right": 443.66668701171875,
+          "bottom": 732.9896240234375,
+          "width": 16,
+          "height": 16,
+          "x": 435.66668701171875,
+          "y": 724.9896240234375
+        },
+        "contentText": "SOLO Coder思考过程调用技能: find-skillsThought在工作区搜索 '**/*.{ts,js,json}'T044Thoughtsrc\\cli.pypyproject.tomlThoughtImplement version number validation check & Implement "
+      }
+    ]
+  }
+}

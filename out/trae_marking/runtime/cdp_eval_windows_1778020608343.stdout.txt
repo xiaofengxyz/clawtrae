@@ -1,0 +1,146 @@
+[
+  {
+    "tag": "DIV",
+    "role": null,
+    "text": "Thought 问题根因分析 问题1：切换仓库后 ETA 缓存没有失效 根因：RoutePlanningWorkbench.tsx 中的 useEffect 只在组件初次加载时执行，没有监听 selectedWarehouse 变化 影响：切换仓库时没有重新加载数据，导致当前仓库的 ETA 缓存被保留 问题2：手动锁定失败时路线仍显示已锁定 根因：Route",
+    "left": 439,
+    "top": -104,
+    "width": 418,
+    "height": 495.3333435058594
+  },
+  {
+    "tag": "DIV",
+    "role": null,
+    "text": "问题根因分析 问题1：切换仓库后 ETA 缓存没有失效 根因：RoutePlanningWorkbench.tsx 中的 useEffect 只在组件初次加载时执行，没有监听 selectedWarehouse 变化 影响：切换仓库时没有重新加载数据，导致当前仓库的 ETA 缓存被保留 问题2：手动锁定失败时路线仍显示已锁定 根因：RouteList.tsx",
+    "left": 439,
+    "top": -72,
+    "width": 418,
+    "height": 320
+  },
+  {
+    "tag": "DIV",
+    "role": null,
+    "text": "问题根因分析 问题1：切换仓库后 ETA 缓存没有失效 根因：RoutePlanningWorkbench.tsx 中的 useEffect 只在组件初次加载时执行，没有监听 selectedWarehouse 变化 影响：切换仓库时没有重新加载数据，导致当前仓库的 ETA 缓存被保留 问题2：手动锁定失败时路线仍显示已锁定 根因：RouteList.tsx",
+    "left": 439,
+    "top": -60,
+    "width": 418,
+    "height": 308
+  },
+  {
+    "tag": "DIV",
+    "role": null,
+    "text": "变更已完成，请确认是否采纳。 撤销 Ctrl+Backspace 保留 Ctrl+Enter 1/11 变更已完成，请确认是否采纳。撤销Ctrl+Backspace保留Ctrl+Enter1/11取消完成",
+    "left": 884,
+    "top": 102,
+    "width": 376,
+    "height": 37.333335876464844
+  },
+  {
+    "tag": "DIV",
+    "role": null,
+    "text": "变更已完成，请确认是否采纳。 撤销 Ctrl+Backspace 保留 Ctrl+Enter 1/11 变更已完成，请确认是否采纳。撤销Ctrl+Backspace保留Ctrl+Enter1/11取消完成",
+    "left": 884,
+    "top": 102,
+    "width": 376,
+    "height": 37.333335876464844
+  },
+  {
+    "tag": "DIV",
+    "role": null,
+    "text": "撤销 Ctrl+Backspace 保留 Ctrl+Enter 1/11 撤销Ctrl+Backspace保留Ctrl+Enter1/11",
+    "left": 912.0833740234375,
+    "top": 104.66667175292969,
+    "width": 339.25,
+    "height": 36
+  },
+  {
+    "tag": "DIV",
+    "role": null,
+    "text": "撤销 Ctrl+Backspace 保留 Ctrl+Enter 1/11 撤销Ctrl+Backspace保留Ctrl+Enter1/11",
+    "left": 912.0833740234375,
+    "top": 104.66667175292969,
+    "width": 339.25,
+    "height": 36
+  },
+  {
+    "tag": "DIV",
+    "role": null,
+    "text": "变更已完成，请确认是否采纳。 撤销 Ctrl+Backspace 保留 Ctrl+Enter 1/11 变更已完成，请确认是否采纳。撤销Ctrl+Backspace保留Ctrl+Enter1/11取消完成",
+    "left": 892,
+    "top": 106,
+    "width": 360,
+    "height": 33.333335876464844
+  },
+  {
+    "tag": "A",
+    "role": "button",
+    "text": "撤销 Ctrl+Backspace 撤销Ctrl+Backspace",
+    "left": 920.0833740234375,
+    "top": 110.66667175292969,
+    "width": 121.75,
+    "height": 24
+  },
+  {
+    "tag": "A",
+    "role": "button",
+    "text": "保留 Ctrl+Enter 保留Ctrl+Enter",
+    "left": 1047.8333740234375,
+    "top": 110.66667175292969,
+    "width": 98.66667175292969,
+    "height": 24
+  },
+  {
+    "tag": "SPAN",
+    "role": null,
+    "text": "Ctrl+Enter Ctrl+Enter",
+    "left": 1081.8333740234375,
+    "top": 113.66667175292969,
+    "width": 60.66666793823242,
+    "height": 18
+  },
+  {
+    "tag": "SPAN",
+    "role": null,
+    "text": "撤销 撤销",
+    "left": 928.0833740234375,
+    "top": 114.66667175292969,
+    "width": 22,
+    "height": 16
+  },
+  {
+    "tag": "SPAN",
+    "role": null,
+    "text": "保留 保留",
+    "left": 1055.8333740234375,
+    "top": 114.66667175292969,
+    "width": 22,
+    "height": 16
+  },
+  {
+    "tag": "DIV",
+    "role": null,
+    "text": "Alt+Y Alt+Y",
+    "left": 948,
+    "top": 318.3333435058594,
+    "width": 33.35416793823242,
+    "height": 22
+  },
+  {
+    "tag": "DIV",
+    "role": null,
+    "text": "拒绝变更 (Alt+N) Alt+N Alt+N撤销",
+    "left": 924,
+    "top": 321.3333435058594,
+    "width": 14,
+    "height": 16
+  },
+  {
+    "tag": "DIV",
+    "role": null,
+    "text": "接受变更 (Alt+Y) Alt+Y Alt+Y保留",
+    "left": 941,
+    "top": 321.3333435058594,
+    "width": 14,
+    "height": 16
+  }
+]

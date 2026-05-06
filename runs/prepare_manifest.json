@@ -2,12 +2,24 @@
   "accounts": {
     "account_1": {
       "tasks": 50,
+      "created": 0,
+      "copied": 0,
+      "skipped_existing": 50
+    },
+    "account_2": {
+      "tasks": 50,
+      "created": 8,
+      "copied": 0,
+      "skipped_existing": 42
+    },
+    "account_3": {
+      "tasks": 50,
       "created": 8,
       "copied": 0,
       "skipped_existing": 42
     }
   },
-  "created": 8,
+  "created": 16,
   "copied": 0,
-  "skipped_existing": 42
+  "skipped_existing": 134
 }

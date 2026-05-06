@@ -1,0 +1,394 @@
+{
+  "ok": false,
+  "sessionId": "",
+  "clipboardPreview": "",
+  "copyAttempt": null,
+  "target": {
+    "title": "quizResult.server.test.ts - T020 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "inspectedTargetCount": 4,
+    "browser": "Chrome/142.0.7444.235"
+  },
+  "sessionIdSource": "",
+  "domScan": {
+    "sessionIds": [],
+    "sourceCount": 0,
+    "sources": []
+  },
+  "busyScan": {
+    "isBusy": false,
+    "topTaskCard": {
+      "text": "修复课程进度与测验并发问题 任务完成 13:06",
+      "rect": {
+        "left": 12,
+        "top": 131,
+        "right": 387,
+        "bottom": 193,
+        "width": 375,
+        "height": 62,
+        "x": 199.5,
+        "y": 162
+      }
+    },
+    "busyTerms": [],
+    "incompletePlans": [
+      "0/4 已完成",
+      "1/4 已完成",
+      "2/4 已完成",
+      "3/4 已完成"
+    ],
+    "preview": " 34 35 import { describe, it, expect, vi, beforeEach } from \"vitest\"; import { PrismaClient } from \"@prisma/client\"; vi.mock(\"@prisma/client\", () => { const mockPrisma = { quizResult: { findUnique: vi.fn(), findMany: vi.fn(), upsert: vi.fn(), }, }; return { PrismaClient: vi.fn(() => mockPrisma) }; }); const prisma = new PrismaClient(); describe(\"quizResult.server\", () => { beforeEach(() => { vi.clearAllMocks(); }); describe(\"submitQuizResult\", () => { it(\"首次提交应该设置 attemptCount 为 1\", async () => { const { submitQuizResult } = await import(\"./quizResult.server\"); const mockResult = { id: \"1\", quizId: \"quiz-1\", userId: \"user-1\", score: 80, totalPoints: 100, attemptCount: 1, isPassed: true, submittedAt: new Date(), }; 资源管理器 文件 app models progress.server.test.ts progress.server.ts quizResult.server.test.ts quizResult.server.ts routes prisma schema.prisma package.json README.md 大纲 时间线 Cue-Pro 暂无编辑建议，请先进行编码操作… 已处理 0/0 个变更点 Claude Code Codex 5 0 DISK 99% CUE TypeScript CRLF UTF-8 空格: 4 行 1，列 1"
+  },
+  "screenshotPath": "D:\\workplace\\openclaw-trae\\out\\trae_marking\\session_probe_diagnostics\\account_1_T020_round_1_after_final_keep_click.png",
+  "error": null,
+  "diagnostics": {
+    "title": "quizResult.server.test.ts - T020 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "contentCount": 3,
+    "composerTop": 724,
+    "labelCount": 0,
+    "candidateCount": 258,
+    "candidates": [
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 448,
+          "top": 97,
+          "right": 464,
+          "bottom": 113,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 105
+        },
+        "contentText": "我需要先了解项目结构，定位与课程进度和测验结果相关的代码，以便分析并修复这两个并发问题。T020Thought让我查看项目的核心文件，了解数据模型和进度管理逻辑：prisma\\schema.prismaapp\\models\\progress.server.tsapp\\routes\\_index.tsxpackage.j"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 448,
+          "top": 97,
+          "right": 464,
+          "bottom": 113,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 105
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解项目结构，定位与课程进度和测验结果相关的代码，以便分析并修复这两个并发问题。T020Thought让我查看项目的核心文件，了解数据模型和进度管理逻辑：prisma\\schema.prismaapp\\models\\progress.server.tsapp\\routes\\_inde"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 102,
+          "right": 464,
+          "bottom": 118,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 110
+        },
+        "contentText": "我需要先了解项目结构，定位与课程进度和测验结果相关的代码，以便分析并修复这两个并发问题。T020Thought让我查看项目的核心文件，了解数据模型和进度管理逻辑：prisma\\schema.prismaapp\\models\\progress.server.tsapp\\routes\\_index.tsxpackage.j"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 102,
+          "right": 464,
+          "bottom": 118,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 110
+        },
+        "contentText": "我需要先了解项目结构，定位与课程进度和测验结果相关的代码，以便分析并修复这两个并发问题。T020Thought让我查看项目的核心文件，了解数据模型和进度管理逻辑：prisma\\schema.prismaapp\\models\\progress.server.tsapp\\routes\\_index.tsxpackage.j"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 102,
+          "right": 464,
+          "bottom": 118,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 110
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解项目结构，定位与课程进度和测验结果相关的代码，以便分析并修复这两个并发问题。T020Thought让我查看项目的核心文件，了解数据模型和进度管理逻辑：prisma\\schema.prismaapp\\models\\progress.server.tsapp\\routes\\_inde"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 121,
+          "right": 464,
+          "bottom": 137,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 129
+        },
+        "contentText": "我需要先了解项目结构，定位与课程进度和测验结果相关的代码，以便分析并修复这两个并发问题。T020Thought让我查看项目的核心文件，了解数据模型和进度管理逻辑：prisma\\schema.prismaapp\\models\\progress.server.tsapp\\routes\\_index.tsxpackage.j"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 121,
+          "right": 464,
+          "bottom": 137,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 129
+        },
+        "contentText": "我需要先了解项目结构，定位与课程进度和测验结果相关的代码，以便分析并修复这两个并发问题。T020Thought让我查看项目的核心文件，了解数据模型和进度管理逻辑：prisma\\schema.prismaapp\\models\\progress.server.tsapp\\routes\\_index.tsxpackage.j"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 121,
+          "right": 464,
+          "bottom": 137,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 129
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解项目结构，定位与课程进度和测验结果相关的代码，以便分析并修复这两个并发问题。T020Thought让我查看项目的核心文件，了解数据模型和进度管理逻辑：prisma\\schema.prismaapp\\models\\progress.server.tsapp\\routes\\_inde"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 126,
+          "right": 464,
+          "bottom": 142,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 134
+        },
+        "contentText": "我需要先了解项目结构，定位与课程进度和测验结果相关的代码，以便分析并修复这两个并发问题。T020Thought让我查看项目的核心文件，了解数据模型和进度管理逻辑：prisma\\schema.prismaapp\\models\\progress.server.tsapp\\routes\\_index.tsxpackage.j"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 126,
+          "right": 464,
+          "bottom": 142,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 134
+        },
+        "contentText": "我需要先了解项目结构，定位与课程进度和测验结果相关的代码，以便分析并修复这两个并发问题。T020Thought让我查看项目的核心文件，了解数据模型和进度管理逻辑：prisma\\schema.prismaapp\\models\\progress.server.tsapp\\routes\\_index.tsxpackage.j"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 126,
+          "right": 464,
+          "bottom": 142,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 134
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解项目结构，定位与课程进度和测验结果相关的代码，以便分析并修复这两个并发问题。T020Thought让我查看项目的核心文件，了解数据模型和进度管理逻辑：prisma\\schema.prismaapp\\models\\progress.server.tsapp\\routes\\_inde"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 145,
+          "right": 464,
+          "bottom": 161,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 153
+        },
+        "contentText": "我需要先了解项目结构，定位与课程进度和测验结果相关的代码，以便分析并修复这两个并发问题。T020Thought让我查看项目的核心文件，了解数据模型和进度管理逻辑：prisma\\schema.prismaapp\\models\\progress.server.tsapp\\routes\\_index.tsxpackage.j"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 145,
+          "right": 464,
+          "bottom": 161,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 153
+        },
+        "contentText": "我需要先了解项目结构，定位与课程进度和测验结果相关的代码，以便分析并修复这两个并发问题。T020Thought让我查看项目的核心文件，了解数据模型和进度管理逻辑：prisma\\schema.prismaapp\\models\\progress.server.tsapp\\routes\\_index.tsxpackage.j"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 145,
+          "right": 464,
+          "bottom": 161,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 153
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解项目结构，定位与课程进度和测验结果相关的代码，以便分析并修复这两个并发问题。T020Thought让我查看项目的核心文件，了解数据模型和进度管理逻辑：prisma\\schema.prismaapp\\models\\progress.server.tsapp\\routes\\_inde"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 150,
+          "right": 464,
+          "bottom": 166,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 158
+        },
+        "contentText": "我需要先了解项目结构，定位与课程进度和测验结果相关的代码，以便分析并修复这两个并发问题。T020Thought让我查看项目的核心文件，了解数据模型和进度管理逻辑：prisma\\schema.prismaapp\\models\\progress.server.tsapp\\routes\\_index.tsxpackage.j"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 150,
+          "right": 464,
+          "bottom": 166,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 158
+        },
+        "contentText": "我需要先了解项目结构，定位与课程进度和测验结果相关的代码，以便分析并修复这两个并发问题。T020Thought让我查看项目的核心文件，了解数据模型和进度管理逻辑：prisma\\schema.prismaapp\\models\\progress.server.tsapp\\routes\\_index.tsxpackage.j"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 150,
+          "right": 464,
+          "bottom": 166,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 158
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解项目结构，定位与课程进度和测验结果相关的代码，以便分析并修复这两个并发问题。T020Thought让我查看项目的核心文件，了解数据模型和进度管理逻辑：prisma\\schema.prismaapp\\models\\progress.server.tsapp\\routes\\_inde"
+      },
+      {
+        "score": 27,
+        "tag": "span",
+        "className": "file-icon prisma-lang-file-icon monaco-icon-label ai-ng-file-icon ",
+        "text": "file-icon prisma-lang-file-icon monaco-icon-label ai-ng-file-icon prisma",
+        "rect": {
+          "left": 424,
+          "top": 305,
+          "right": 486.875,
+          "bottom": 327,
+          "width": 62.875,
+          "height": 22,
+          "x": 455.4375,
+          "y": 316
+        },
+        "contentText": "我需要先了解项目结构，定位与课程进度和测验结果相关的代码，以便分析并修复这两个并发问题。T020Thought让我查看项目的核心文件，了解数据模型和进度管理逻辑：prisma\\schema.prismaapp\\models\\progress.server.tsapp\\routes\\_index.tsxpackage.j"
+      },
+      {
+        "score": 27,
+        "tag": "span",
+        "className": "file-icon prisma-lang-file-icon monaco-icon-label ai-ng-file-icon ",
+        "text": "file-icon prisma-lang-file-icon monaco-icon-label ai-ng-file-icon prisma",
+        "rect": {
+          "left": 424,
+          "top": 305,
+          "right": 486.875,
+          "bottom": 327,
+          "width": 62.875,
+          "height": 22,
+          "x": 455.4375,
+          "y": 316
+        },
+        "contentText": "我需要先了解项目结构，定位与课程进度和测验结果相关的代码，以便分析并修复这两个并发问题。T020Thought让我查看项目的核心文件，了解数据模型和进度管理逻辑：prisma\\schema.prismaapp\\models\\progress.server.tsapp\\routes\\_index.tsxpackage.j"
+      },
+      {
+        "score": 27,
+        "tag": "span",
+        "className": "file-icon prisma-lang-file-icon monaco-icon-label ai-ng-file-icon ",
+        "text": "file-icon prisma-lang-file-icon monaco-icon-label ai-ng-file-icon prisma",
+        "rect": {
+          "left": 424,
+          "top": 305,
+          "right": 486.875,
+          "bottom": 327,
+          "width": 62.875,
+          "height": 22,
+          "x": 455.4375,
+          "y": 316
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解项目结构，定位与课程进度和测验结果相关的代码，以便分析并修复这两个并发问题。T020Thought让我查看项目的核心文件，了解数据模型和进度管理逻辑：prisma\\schema.prismaapp\\models\\progress.server.tsapp\\routes\\_inde"
+      }
+    ]
+  }
+}

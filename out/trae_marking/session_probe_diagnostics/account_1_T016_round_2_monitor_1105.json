@@ -1,0 +1,394 @@
+{
+  "ok": false,
+  "sessionId": "",
+  "clipboardPreview": "",
+  "copyAttempt": null,
+  "target": {
+    "title": "route.ts - T016 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "inspectedTargetCount": 4,
+    "browser": "Chrome/142.0.7444.235"
+  },
+  "sessionIdSource": "",
+  "domScan": {
+    "sessionIds": [],
+    "sourceCount": 0,
+    "sources": []
+  },
+  "busyScan": {
+    "isBusy": true,
+    "topTaskCard": {
+      "text": "修复团队切换后账单缓存失效问题 进行中 11:00",
+      "rect": {
+        "left": 12,
+        "top": 131,
+        "right": 387,
+        "bottom": 193,
+        "width": 375,
+        "height": 62,
+        "x": 199.5,
+        "y": 162
+      }
+    },
+    "busyTerms": [
+      "进行中",
+      "思考中"
+    ],
+    "incompletePlans": [
+      "1/4 已完成"
+    ],
+    "preview": "st response = NextResponse.json(data, init); response.headers.set('Cache-Control', CACHE_CONTROL); return response; } export async function GET( request: NextRequest, { params }: { params: { teamId: string } } ) { try { const team = await prisma.team.findUnique({ where: { id: params.teamId }, include: { subscriptions: { include: { plan: true } }, invoices: { take: 10, orderBy: { createdAt: 'desc' } }, }, }); if (!team) { return jsonResponse({ error: 'Team not found' }, { status: 404 }); } return jsonResponse({ team }); } catch (error) { return jsonResponse( { error: 'Failed to fetch team', message: (error as Error).message }, { status: 500 } Alt+N Alt+Y 资源管理器 文件 app api alerts route.ts caps [capId] route.ts route.ts estimation route.ts invoices route.ts plans [planId] route.ts route.ts subscriptions [subscriptionId] route.ts route.ts teams [teamId] route.ts route.ts usage 大纲 时间线 Cue-Pro 暂无编辑建议，请先进行编码操作… 已处理 0/0 个变更点 Claude Code Codex 3 0 DISK 99% CUE TypeScript CRLF UTF-8 空格: 4 行 1，列 1"
+  },
+  "screenshotPath": "D:\\workplace\\openclaw-trae\\out\\trae_marking\\session_probe_diagnostics\\account_1_T016_round_2_monitor_1105.png",
+  "error": null,
+  "diagnostics": {
+    "title": "route.ts - T016 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "contentCount": 4,
+    "composerTop": 724,
+    "labelCount": 3,
+    "candidateCount": 468,
+    "candidates": [
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 661,
+          "right": 464,
+          "bottom": 677,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 669
+        },
+        "contentText": "分析并确定缓存失效的根本原因我需要先分析代码库，了解团队切换和账单缓存的实现机制，找出根本原因。让我搜索相关代码。Search Agent查找团队切换和账单缓存在工作区搜索 '**/*team*'在工作区搜索 '**/*bill*'在工作区搜索 'team.*switch|switch.*team'在工作区搜索 'bi"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 661,
+          "right": 464,
+          "bottom": 677,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 669
+        },
+        "contentText": "分析并确定缓存失效的根本原因我需要先分析代码库，了解团队切换和账单缓存的实现机制，找出根本原因。让我搜索相关代码。Search Agent查找团队切换和账单缓存在工作区搜索 '**/*team*'在工作区搜索 '**/*bill*'在工作区搜索 'team.*switch|switch.*team'在工作区搜索 'bi"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 661,
+          "right": 464,
+          "bottom": 677,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 669
+        },
+        "contentText": "SOLO Coder思考过程分析并确定缓存失效的根本原因我需要先分析代码库，了解团队切换和账单缓存的实现机制，找出根本原因。让我搜索相关代码。Search Agent查找团队切换和账单缓存在工作区搜索 '**/*team*'在工作区搜索 '**/*bill*'在工作区搜索 'team.*switch|switch.*t"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 448,
+          "top": 685,
+          "right": 464,
+          "bottom": 701,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 693
+        },
+        "contentText": "分析并确定缓存失效的根本原因我需要先分析代码库，了解团队切换和账单缓存的实现机制，找出根本原因。让我搜索相关代码。Search Agent查找团队切换和账单缓存在工作区搜索 '**/*team*'在工作区搜索 '**/*bill*'在工作区搜索 'team.*switch|switch.*team'在工作区搜索 'bi"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 448,
+          "top": 685,
+          "right": 464,
+          "bottom": 701,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 693
+        },
+        "contentText": "分析并确定缓存失效的根本原因我需要先分析代码库，了解团队切换和账单缓存的实现机制，找出根本原因。让我搜索相关代码。Search Agent查找团队切换和账单缓存在工作区搜索 '**/*team*'在工作区搜索 '**/*bill*'在工作区搜索 'team.*switch|switch.*team'在工作区搜索 'bi"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 448,
+          "top": 685,
+          "right": 464,
+          "bottom": 701,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 693
+        },
+        "contentText": "SOLO Coder思考过程分析并确定缓存失效的根本原因我需要先分析代码库，了解团队切换和账单缓存的实现机制，找出根本原因。让我搜索相关代码。Search Agent查找团队切换和账单缓存在工作区搜索 '**/*team*'在工作区搜索 '**/*bill*'在工作区搜索 'team.*switch|switch.*t"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 709,
+          "right": 464,
+          "bottom": 725,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 717
+        },
+        "contentText": "分析并确定缓存失效的根本原因我需要先分析代码库，了解团队切换和账单缓存的实现机制，找出根本原因。让我搜索相关代码。Search Agent查找团队切换和账单缓存在工作区搜索 '**/*team*'在工作区搜索 '**/*bill*'在工作区搜索 'team.*switch|switch.*team'在工作区搜索 'bi"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 709,
+          "right": 464,
+          "bottom": 725,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 717
+        },
+        "contentText": "分析并确定缓存失效的根本原因我需要先分析代码库，了解团队切换和账单缓存的实现机制，找出根本原因。让我搜索相关代码。Search Agent查找团队切换和账单缓存在工作区搜索 '**/*team*'在工作区搜索 '**/*bill*'在工作区搜索 'team.*switch|switch.*team'在工作区搜索 'bi"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 709,
+          "right": 464,
+          "bottom": 725,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 717
+        },
+        "contentText": "SOLO Coder思考过程分析并确定缓存失效的根本原因我需要先分析代码库，了解团队切换和账单缓存的实现机制，找出根本原因。让我搜索相关代码。Search Agent查找团队切换和账单缓存在工作区搜索 '**/*team*'在工作区搜索 '**/*bill*'在工作区搜索 'team.*switch|switch.*t"
+      },
+      {
+        "score": 99.5,
+        "tag": "action-label",
+        "className": "codicon codicon-icube-PanelLeft",
+        "text": "codicon codicon-icube-PanelLeft",
+        "rect": {
+          "left": 371.3125,
+          "top": 12,
+          "right": 386.6875,
+          "bottom": 28,
+          "width": 15.375,
+          "height": 16,
+          "x": 379,
+          "y": 20
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 99.5,
+        "tag": "action-label",
+        "className": "codicon codicon-icube-PanelLeft",
+        "text": "codicon codicon-icube-PanelLeft",
+        "rect": {
+          "left": 371.3125,
+          "top": 12,
+          "right": 386.6875,
+          "bottom": 28,
+          "width": 15.375,
+          "height": 16,
+          "x": 379,
+          "y": 20
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 106,
+        "tag": "action-label",
+        "className": "codicon codicon-icube-PanelLeft",
+        "text": "codicon codicon-icube-PanelLeft",
+        "rect": {
+          "left": 371.3125,
+          "top": 12,
+          "right": 386.6875,
+          "bottom": 28,
+          "width": 15.375,
+          "height": 16,
+          "x": 379,
+          "y": 20
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 111.25,
+        "tag": "svg",
+        "className": "",
+        "text": "",
+        "rect": {
+          "left": 442,
+          "top": 6,
+          "right": 456,
+          "bottom": 20,
+          "width": 14,
+          "height": 14,
+          "x": 449,
+          "y": 13
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 111.25,
+        "tag": "svg",
+        "className": "",
+        "text": "",
+        "rect": {
+          "left": 442,
+          "top": 6,
+          "right": 456,
+          "bottom": 20,
+          "width": 14,
+          "height": 14,
+          "x": 449,
+          "y": 13
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 116,
+        "tag": "div",
+        "className": "icd-avatar-img ai-avatar",
+        "text": "icd-avatar-img ai-avatar",
+        "rect": {
+          "left": 415,
+          "top": 30,
+          "right": 435,
+          "bottom": 50,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 40
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 116,
+        "tag": "div",
+        "className": "agent-avatar-container dark builder-simple solo-coder",
+        "text": "agent-avatar-container dark builder-simple solo-coder",
+        "rect": {
+          "left": 415,
+          "top": 30,
+          "right": 435,
+          "bottom": 50,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 40
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 116,
+        "tag": "svg",
+        "className": "",
+        "text": "",
+        "rect": {
+          "left": 417.96875,
+          "top": 35,
+          "right": 432.03125,
+          "bottom": 45,
+          "width": 14.0625,
+          "height": 10,
+          "x": 425,
+          "y": 40
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 116,
+        "tag": "div",
+        "className": "icd-avatar-img ai-avatar",
+        "text": "icd-avatar-img ai-avatar",
+        "rect": {
+          "left": 415,
+          "top": 30,
+          "right": 435,
+          "bottom": 50,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 40
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 116,
+        "tag": "div",
+        "className": "agent-avatar-container dark builder-simple solo-coder",
+        "text": "agent-avatar-container dark builder-simple solo-coder",
+        "rect": {
+          "left": 415,
+          "top": 30,
+          "right": 435,
+          "bottom": 50,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 40
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 116,
+        "tag": "svg",
+        "className": "",
+        "text": "",
+        "rect": {
+          "left": 417.96875,
+          "top": 35,
+          "right": 432.03125,
+          "bottom": 45,
+          "width": 14.0625,
+          "height": 10,
+          "x": 425,
+          "y": 40
+        },
+        "contentText": "SOLO Coder"
+      }
+    ]
+  }
+}

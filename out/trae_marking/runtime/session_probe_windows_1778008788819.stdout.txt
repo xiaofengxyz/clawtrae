@@ -1,0 +1,393 @@
+{
+  "ok": false,
+  "sessionId": "",
+  "clipboardPreview": "",
+  "copyAttempt": null,
+  "target": {
+    "title": "vitest.config.ts - T032 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "inspectedTargetCount": 4,
+    "browser": "Chrome/142.0.7444.235"
+  },
+  "sessionIdSource": "",
+  "domScan": {
+    "sessionIds": [],
+    "sourceCount": 0,
+    "sources": []
+  },
+  "busyScan": {
+    "isBusy": false,
+    "topTaskCard": {
+      "text": "补齐测试：团队隔离与SLA 任务完成 03:15",
+      "rect": {
+        "left": 12,
+        "top": 130.33334350585938,
+        "right": 387,
+        "bottom": 191.66667938232422,
+        "width": 375,
+        "height": 61.333335876464844,
+        "x": 199.5,
+        "y": 161.0000114440918
+      }
+    },
+    "busyTerms": [],
+    "incompletePlans": [
+      "0/7 已完成",
+      "1/7 已完成",
+      "6/7 已完成"
+    ],
+    "preview": "了以下测试用例： 升级规则触发测试（10 个测试）： SLA 百分比达到触发阈值时应触发升级 SLA 百分比未达到触发阈值时不应触发升级 只触发与工单 SLA 策略匹配的规则 可以触发多个升级规则 升级规则按触发百分比从小到大排序触发 执行升级动作应创建通知任务 验证不同动作类型（NOTIFY_TEAM、ESCALATE_TO_MANAGER、CHANGE_PRIORITY）的接收者类型 创建的通知任务状态应为 PENDING 3. vitest.config.ts - Vitest 配置文件 配置了测试运行环境和测试文件包含规则。 如何运行测试 项目使用 Vitest 作为测试框架，您可以通过以下命令运行测试： Bash 运行 1 npm test 或者直接使用： Bash 运行 1 npx vitest run 测试命令在 package.json 中已配置好，所有测试都遵循 Vitest 的测试规范，失败信息会清晰显示。 测试覆盖范围 ✅ 团队隔离 - 6 个测试 ✅ SLA 暂停 - 5 个测试 ✅ 升级规则触发 - 10 个测试 ✅ 内部备注权限 - 6 个测试 ✅ 客户可见回复 - 3 个测试 总计 30 个测试用例，全面覆盖了您要求的功能！ 产物汇总 3个文件已更改 +352 -0 查看变更 tickets.test.ts D:\\workplace\\openclaw-trae\\runs\\account_1\\T032\\src\\__tests__\\tickets.test.ts +170 -0 escalation.test.ts D:\\workplace\\openclaw-trae\\runs\\account_1\\T032\\src\\__tests__\\escalation.test.ts +172 -0 vitest.config.ts D:\\workplace\\openclaw-trae\\runs\\account_1\\T032\\vitest.config.ts +10 -0 任务完成 代码变更 26% @SOLO Coder 您正在与 SOLO Coder 聊天，输入 '/' 获取更多能力，如 '/plan', '/spec' Auto 实时跟随 powershell powershell powershell powershell powershell"
+  },
+  "screenshotPath": "D:\\workplace\\openclaw-trae\\out\\trae_marking\\session_probe_diagnostics\\T032_r4_watch_4.png",
+  "error": null,
+  "diagnostics": {
+    "title": "vitest.config.ts - T032 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "contentCount": 3,
+    "composerTop": 725.3333740234375,
+    "labelCount": 0,
+    "candidateCount": 173,
+    "candidates": [
+      {
+        "score": 22,
+        "tag": "button",
+        "className": "icd-btn feedback-unlike  icd-btn-default icd-btn-small icd-btn-icon-only",
+        "text": "踩 icd-btn feedback-unlike icd-btn-default icd-btn-small icd-btn-icon-only",
+        "rect": {
+          "left": 795,
+          "top": 689.3333740234375,
+          "right": 815,
+          "bottom": 709.3333740234375,
+          "width": 20,
+          "height": 20,
+          "x": 805,
+          "y": 699.3333740234375
+        },
+        "contentText": "SOLO Coder思考过程让我先探索一下当前项目的结构，了解已有的测试文件和项目配置。T032src\\app\\page.tsxThought让我查看项目的 package.json 和相关的源代码文件，以了解测试框架和业务逻辑。package.jsonsrc\\lib\\ticket-actions.tssrc\\lib\\"
+      },
+      {
+        "score": 22,
+        "tag": "button",
+        "className": "icd-btn copy-all icd-btn-default icd-btn-small icd-btn-icon-only",
+        "text": "复制全部 icd-btn copy-all icd-btn-default icd-btn-small icd-btn-icon-only",
+        "rect": {
+          "left": 819,
+          "top": 689.3333740234375,
+          "right": 839,
+          "bottom": 709.3333740234375,
+          "width": 20,
+          "height": 20,
+          "x": 829,
+          "y": 699.3333740234375
+        },
+        "contentText": "SOLO Coder思考过程让我先探索一下当前项目的结构，了解已有的测试文件和项目配置。T032src\\app\\page.tsxThought让我查看项目的 package.json 和相关的源代码文件，以了解测试框架和业务逻辑。package.jsonsrc\\lib\\ticket-actions.tssrc\\lib\\"
+      },
+      {
+        "score": 22,
+        "tag": "button",
+        "className": "icd-btn retry icd-btn-default icd-btn-small icd-btn-icon-only",
+        "text": "重试 icd-btn retry icd-btn-default icd-btn-small icd-btn-icon-only",
+        "rect": {
+          "left": 843,
+          "top": 689.3333740234375,
+          "right": 863,
+          "bottom": 709.3333740234375,
+          "width": 20,
+          "height": 20,
+          "x": 853,
+          "y": 699.3333740234375
+        },
+        "contentText": "SOLO Coder思考过程让我先探索一下当前项目的结构，了解已有的测试文件和项目配置。T032src\\app\\page.tsxThought让我查看项目的 package.json 和相关的源代码文件，以了解测试框架和业务逻辑。package.jsonsrc\\lib\\ticket-actions.tssrc\\lib\\"
+      },
+      {
+        "score": 22,
+        "tag": "svg",
+        "className": "",
+        "text": "",
+        "rect": {
+          "left": 427.66668701171875,
+          "top": 717.3229370117188,
+          "right": 443.66668701171875,
+          "bottom": 733.3229370117188,
+          "width": 16,
+          "height": 16,
+          "x": 435.66668701171875,
+          "y": 725.3229370117188
+        },
+        "contentText": "让我先探索一下当前项目的结构，了解已有的测试文件和项目配置。T032src\\app\\page.tsxThought让我查看项目的 package.json 和相关的源代码文件，以了解测试框架和业务逻辑。package.jsonsrc\\lib\\ticket-actions.tssrc\\lib\\escalation-act"
+      },
+      {
+        "score": 22,
+        "tag": "svg",
+        "className": "",
+        "text": "",
+        "rect": {
+          "left": 427.66668701171875,
+          "top": 717.3229370117188,
+          "right": 443.66668701171875,
+          "bottom": 733.3229370117188,
+          "width": 16,
+          "height": 16,
+          "x": 435.66668701171875,
+          "y": 725.3229370117188
+        },
+        "contentText": "SOLO Coder思考过程让我先探索一下当前项目的结构，了解已有的测试文件和项目配置。T032src\\app\\page.tsxThought让我查看项目的 package.json 和相关的源代码文件，以了解测试框架和业务逻辑。package.jsonsrc\\lib\\ticket-actions.tssrc\\lib\\"
+      },
+      {
+        "score": 24,
+        "tag": "span",
+        "className": "codicon codicon-code",
+        "text": "codicon codicon-code",
+        "rect": {
+          "left": 428.66668701171875,
+          "top": 649.6666870117188,
+          "right": 442.66668701171875,
+          "bottom": 663.6666870117188,
+          "width": 14,
+          "height": 14,
+          "x": 435.66668701171875,
+          "y": 656.6666870117188
+        },
+        "contentText": "让我先探索一下当前项目的结构，了解已有的测试文件和项目配置。T032src\\app\\page.tsxThought让我查看项目的 package.json 和相关的源代码文件，以了解测试框架和业务逻辑。package.jsonsrc\\lib\\ticket-actions.tssrc\\lib\\escalation-act"
+      },
+      {
+        "score": 24,
+        "tag": "span",
+        "className": "codicon codicon-code",
+        "text": "codicon codicon-code",
+        "rect": {
+          "left": 428.66668701171875,
+          "top": 649.6666870117188,
+          "right": 442.66668701171875,
+          "bottom": 663.6666870117188,
+          "width": 14,
+          "height": 14,
+          "x": 435.66668701171875,
+          "y": 656.6666870117188
+        },
+        "contentText": "SOLO Coder思考过程让我先探索一下当前项目的结构，了解已有的测试文件和项目配置。T032src\\app\\page.tsxThought让我查看项目的 package.json 和相关的源代码文件，以了解测试框架和业务逻辑。package.jsonsrc\\lib\\ticket-actions.tssrc\\lib\\"
+      },
+      {
+        "score": 27,
+        "tag": "span",
+        "className": "file-icon shellscript-lang-file-icon monaco-icon-label ai-ng-file-icon ",
+        "text": "file-icon shellscript-lang-file-icon monaco-icon-label ai-ng-file-icon Bash",
+        "rect": {
+          "left": 423.66668701171875,
+          "top": 153,
+          "right": 474.7812728881836,
+          "bottom": 175,
+          "width": 51.114585876464844,
+          "height": 22,
+          "x": 449.2239799499512,
+          "y": 164
+        },
+        "contentText": "让我先探索一下当前项目的结构，了解已有的测试文件和项目配置。T032src\\app\\page.tsxThought让我查看项目的 package.json 和相关的源代码文件，以了解测试框架和业务逻辑。package.jsonsrc\\lib\\ticket-actions.tssrc\\lib\\escalation-act"
+      },
+      {
+        "score": 27,
+        "tag": "span",
+        "className": "file-icon shellscript-lang-file-icon monaco-icon-label ai-ng-file-icon ",
+        "text": "file-icon shellscript-lang-file-icon monaco-icon-label ai-ng-file-icon Bash",
+        "rect": {
+          "left": 423.66668701171875,
+          "top": 153,
+          "right": 474.7812728881836,
+          "bottom": 175,
+          "width": 51.114585876464844,
+          "height": 22,
+          "x": 449.2239799499512,
+          "y": 164
+        },
+        "contentText": "让我先探索一下当前项目的结构，了解已有的测试文件和项目配置。T032src\\app\\page.tsxThought让我查看项目的 package.json 和相关的源代码文件，以了解测试框架和业务逻辑。package.jsonsrc\\lib\\ticket-actions.tssrc\\lib\\escalation-act"
+      },
+      {
+        "score": 27,
+        "tag": "span",
+        "className": "file-icon shellscript-lang-file-icon monaco-icon-label ai-ng-file-icon ",
+        "text": "file-icon shellscript-lang-file-icon monaco-icon-label ai-ng-file-icon Bash",
+        "rect": {
+          "left": 423.66668701171875,
+          "top": 153,
+          "right": 474.7812728881836,
+          "bottom": 175,
+          "width": 51.114585876464844,
+          "height": 22,
+          "x": 449.2239799499512,
+          "y": 164
+        },
+        "contentText": "SOLO Coder思考过程让我先探索一下当前项目的结构，了解已有的测试文件和项目配置。T032src\\app\\page.tsxThought让我查看项目的 package.json 和相关的源代码文件，以了解测试框架和业务逻辑。package.jsonsrc\\lib\\ticket-actions.tssrc\\lib\\"
+      },
+      {
+        "score": 27,
+        "tag": "span",
+        "className": "file-icon shellscript-lang-file-icon monaco-icon-label ai-ng-file-icon ",
+        "text": "file-icon shellscript-lang-file-icon monaco-icon-label ai-ng-file-icon Bash",
+        "rect": {
+          "left": 423.66668701171875,
+          "top": 277.3333435058594,
+          "right": 474.7812728881836,
+          "bottom": 299.3333435058594,
+          "width": 51.114585876464844,
+          "height": 22,
+          "x": 449.2239799499512,
+          "y": 288.3333435058594
+        },
+        "contentText": "让我先探索一下当前项目的结构，了解已有的测试文件和项目配置。T032src\\app\\page.tsxThought让我查看项目的 package.json 和相关的源代码文件，以了解测试框架和业务逻辑。package.jsonsrc\\lib\\ticket-actions.tssrc\\lib\\escalation-act"
+      },
+      {
+        "score": 27,
+        "tag": "span",
+        "className": "file-icon shellscript-lang-file-icon monaco-icon-label ai-ng-file-icon ",
+        "text": "file-icon shellscript-lang-file-icon monaco-icon-label ai-ng-file-icon Bash",
+        "rect": {
+          "left": 423.66668701171875,
+          "top": 277.3333435058594,
+          "right": 474.7812728881836,
+          "bottom": 299.3333435058594,
+          "width": 51.114585876464844,
+          "height": 22,
+          "x": 449.2239799499512,
+          "y": 288.3333435058594
+        },
+        "contentText": "让我先探索一下当前项目的结构，了解已有的测试文件和项目配置。T032src\\app\\page.tsxThought让我查看项目的 package.json 和相关的源代码文件，以了解测试框架和业务逻辑。package.jsonsrc\\lib\\ticket-actions.tssrc\\lib\\escalation-act"
+      },
+      {
+        "score": 27,
+        "tag": "span",
+        "className": "file-icon shellscript-lang-file-icon monaco-icon-label ai-ng-file-icon ",
+        "text": "file-icon shellscript-lang-file-icon monaco-icon-label ai-ng-file-icon Bash",
+        "rect": {
+          "left": 423.66668701171875,
+          "top": 277.3333435058594,
+          "right": 474.7812728881836,
+          "bottom": 299.3333435058594,
+          "width": 51.114585876464844,
+          "height": 22,
+          "x": 449.2239799499512,
+          "y": 288.3333435058594
+        },
+        "contentText": "SOLO Coder思考过程让我先探索一下当前项目的结构，了解已有的测试文件和项目配置。T032src\\app\\page.tsxThought让我查看项目的 package.json 和相关的源代码文件，以了解测试框架和业务逻辑。package.jsonsrc\\lib\\ticket-actions.tssrc\\lib\\"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "task-artifact-code-header-icon",
+        "text": "task-artifact-code-header-icon",
+        "rect": {
+          "left": 423.66668701171875,
+          "top": 644.6666870117188,
+          "right": 447.66668701171875,
+          "bottom": 668.6666870117188,
+          "width": 24,
+          "height": 24,
+          "x": 435.66668701171875,
+          "y": 656.6666870117188
+        },
+        "contentText": "让我先探索一下当前项目的结构，了解已有的测试文件和项目配置。T032src\\app\\page.tsxThought让我查看项目的 package.json 和相关的源代码文件，以了解测试框架和业务逻辑。package.jsonsrc\\lib\\ticket-actions.tssrc\\lib\\escalation-act"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "task-artifact-code-header-icon",
+        "text": "task-artifact-code-header-icon",
+        "rect": {
+          "left": 423.66668701171875,
+          "top": 644.6666870117188,
+          "right": 447.66668701171875,
+          "bottom": 668.6666870117188,
+          "width": 24,
+          "height": 24,
+          "x": 435.66668701171875,
+          "y": 656.6666870117188
+        },
+        "contentText": "SOLO Coder思考过程让我先探索一下当前项目的结构，了解已有的测试文件和项目配置。T032src\\app\\page.tsxThought让我查看项目的 package.json 和相关的源代码文件，以了解测试框架和业务逻辑。package.jsonsrc\\lib\\ticket-actions.tssrc\\lib\\"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "task-artifact-code-file-icon task-artifact-code-file-icon--added",
+        "text": "task-artifact-code-file-icon task-artifact-code-file-icon--added",
+        "rect": {
+          "left": 427.66668701171875,
+          "top": 689.3229370117188,
+          "right": 443.66668701171875,
+          "bottom": 705.3229370117188,
+          "width": 16,
+          "height": 16,
+          "x": 435.66668701171875,
+          "y": 697.3229370117188
+        },
+        "contentText": "让我先探索一下当前项目的结构，了解已有的测试文件和项目配置。T032src\\app\\page.tsxThought让我查看项目的 package.json 和相关的源代码文件，以了解测试框架和业务逻辑。package.jsonsrc\\lib\\ticket-actions.tssrc\\lib\\escalation-act"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "task-artifact-code-file-icon task-artifact-code-file-icon--added",
+        "text": "task-artifact-code-file-icon task-artifact-code-file-icon--added",
+        "rect": {
+          "left": 427.66668701171875,
+          "top": 689.3229370117188,
+          "right": 443.66668701171875,
+          "bottom": 705.3229370117188,
+          "width": 16,
+          "height": 16,
+          "x": 435.66668701171875,
+          "y": 697.3229370117188
+        },
+        "contentText": "SOLO Coder思考过程让我先探索一下当前项目的结构，了解已有的测试文件和项目配置。T032src\\app\\page.tsxThought让我查看项目的 package.json 和相关的源代码文件，以了解测试框架和业务逻辑。package.jsonsrc\\lib\\ticket-actions.tssrc\\lib\\"
+      },
+      {
+        "score": 27,
+        "tag": "span",
+        "className": "icon-wrapper",
+        "text": "icon-wrapper",
+        "rect": {
+          "left": 415,
+          "top": 691.3333740234375,
+          "right": 431,
+          "bottom": 707.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 423,
+          "y": 699.3333740234375
+        },
+        "contentText": "SOLO Coder思考过程让我先探索一下当前项目的结构，了解已有的测试文件和项目配置。T032src\\app\\page.tsxThought让我查看项目的 package.json 和相关的源代码文件，以了解测试框架和业务逻辑。package.jsonsrc\\lib\\ticket-actions.tssrc\\lib\\"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "task-artifact-code-file-icon task-artifact-code-file-icon--added",
+        "text": "task-artifact-code-file-icon task-artifact-code-file-icon--added",
+        "rect": {
+          "left": 427.66668701171875,
+          "top": 717.3229370117188,
+          "right": 443.66668701171875,
+          "bottom": 733.3229370117188,
+          "width": 16,
+          "height": 16,
+          "x": 435.66668701171875,
+          "y": 725.3229370117188
+        },
+        "contentText": "让我先探索一下当前项目的结构，了解已有的测试文件和项目配置。T032src\\app\\page.tsxThought让我查看项目的 package.json 和相关的源代码文件，以了解测试框架和业务逻辑。package.jsonsrc\\lib\\ticket-actions.tssrc\\lib\\escalation-act"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "task-artifact-code-file-icon task-artifact-code-file-icon--added",
+        "text": "task-artifact-code-file-icon task-artifact-code-file-icon--added",
+        "rect": {
+          "left": 427.66668701171875,
+          "top": 717.3229370117188,
+          "right": 443.66668701171875,
+          "bottom": 733.3229370117188,
+          "width": 16,
+          "height": 16,
+          "x": 435.66668701171875,
+          "y": 725.3229370117188
+        },
+        "contentText": "SOLO Coder思考过程让我先探索一下当前项目的结构，了解已有的测试文件和项目配置。T032src\\app\\page.tsxThought让我查看项目的 package.json 和相关的源代码文件，以了解测试框架和业务逻辑。package.jsonsrc\\lib\\ticket-actions.tssrc\\lib\\"
+      }
+    ]
+  }
+}

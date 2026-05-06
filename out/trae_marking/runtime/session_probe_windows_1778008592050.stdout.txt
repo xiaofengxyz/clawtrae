@@ -1,0 +1,393 @@
+{
+  "ok": false,
+  "sessionId": "",
+  "clipboardPreview": "",
+  "copyAttempt": null,
+  "target": {
+    "title": "tickets.test.ts - T032 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "inspectedTargetCount": 4,
+    "browser": "Chrome/142.0.7444.235"
+  },
+  "sessionIdSource": "",
+  "domScan": {
+    "sessionIds": [],
+    "sourceCount": 0,
+    "sources": []
+  },
+  "busyScan": {
+    "isBusy": true,
+    "topTaskCard": {
+      "text": "补齐测试：团队隔离与SLA 进行中 03:15",
+      "rect": {
+        "left": 12,
+        "top": 130.33334350585938,
+        "right": 387,
+        "bottom": 191.66667938232422,
+        "width": 375,
+        "height": 61.333335876464844,
+        "x": 199.5,
+        "y": 161.0000114440918
+      }
+    },
+    "busyTerms": [
+      "进行中"
+    ],
+    "incompletePlans": [
+      "0/7 已完成"
+    ],
+    "preview": "am-1\", \"team-1\")).toBe(true); }); it(\"不同团队成员不能查看异团队的单个备注\", () => { expect(canViewInternalNotes(\"PARTNER\", \"team-1\", \"team-2\")).toBe(false); }); }); describe(\"SLA 暂停测试\", () => { it(\"暂停状态的工单 SLA 状态应为 ON_TRACK\", () => { const deadline = new Date(Date.now() + 1000 * 60 * 60); const result = calculateSlaStatus(deadline, \"PAUSED\"); expect(result.status).toBe(\"ON_TRACK\"); }); it(\"暂停状态的工单 SLA 完成百分比正常计算\", () => { const deadline = new Date(Date.now() + 1000 * 60 * 60); const result = calculateSlaStatus(deadline, \"PAUSED\"); expect(result.percentComplete).toBeGreaterThanOrEqual(0); expect 资源管理器 文件 node_modules prisma schema.prisma src __tests__ tickets.test.ts app escalation-audit page.tsx escalation-rules page.tsx tickets [id] page.tsx page.tsx page.tsx components AddInternalNoteForm.tsx AddReplyForm.tsx SlaCountdown.tsx lib escalation-actions.ts portal.ts ticket-actions.ts tickets.ts 大纲 时间线 Cue-Pro 暂无编辑建议，请先进行编码操作… 已处理 0/0 个变更点 Claude Code Codex 66 0 DISK 99% CUE TypeScript UTF-8 空格: 4 行 50，列 11"
+  },
+  "screenshotPath": "D:\\workplace\\openclaw-trae\\out\\trae_marking\\session_probe_diagnostics\\T032_r4_watch_1.png",
+  "error": null,
+  "diagnostics": {
+    "title": "tickets.test.ts - T032 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "contentCount": 3,
+    "composerTop": 725.3333740234375,
+    "labelCount": 0,
+    "candidateCount": 261,
+    "candidates": [
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 199,
+          "right": 463.66668701171875,
+          "bottom": 215,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 207
+        },
+        "contentText": "让我先探索一下当前项目的结构，了解已有的测试文件和项目配置。T032src\\app\\page.tsxThought让我查看项目的 package.json 和相关的源代码文件，以了解测试框架和业务逻辑。package.jsonsrc\\lib\\ticket-actions.tssrc\\lib\\escalation-act"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 199,
+          "right": 463.66668701171875,
+          "bottom": 215,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 207
+        },
+        "contentText": "SOLO Coder思考过程让我先探索一下当前项目的结构，了解已有的测试文件和项目配置。T032src\\app\\page.tsxThought让我查看项目的 package.json 和相关的源代码文件，以了解测试框架和业务逻辑。package.jsonsrc\\lib\\ticket-actions.tssrc\\lib\\"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 223,
+          "right": 463.66668701171875,
+          "bottom": 239,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 231
+        },
+        "contentText": "让我先探索一下当前项目的结构，了解已有的测试文件和项目配置。T032src\\app\\page.tsxThought让我查看项目的 package.json 和相关的源代码文件，以了解测试框架和业务逻辑。package.jsonsrc\\lib\\ticket-actions.tssrc\\lib\\escalation-act"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 223,
+          "right": 463.66668701171875,
+          "bottom": 239,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 231
+        },
+        "contentText": "让我先探索一下当前项目的结构，了解已有的测试文件和项目配置。T032src\\app\\page.tsxThought让我查看项目的 package.json 和相关的源代码文件，以了解测试框架和业务逻辑。package.jsonsrc\\lib\\ticket-actions.tssrc\\lib\\escalation-act"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 223,
+          "right": 463.66668701171875,
+          "bottom": 239,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 231
+        },
+        "contentText": "SOLO Coder思考过程让我先探索一下当前项目的结构，了解已有的测试文件和项目配置。T032src\\app\\page.tsxThought让我查看项目的 package.json 和相关的源代码文件，以了解测试框架和业务逻辑。package.jsonsrc\\lib\\ticket-actions.tssrc\\lib\\"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 247,
+          "right": 463.66668701171875,
+          "bottom": 263,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 255
+        },
+        "contentText": "让我先探索一下当前项目的结构，了解已有的测试文件和项目配置。T032src\\app\\page.tsxThought让我查看项目的 package.json 和相关的源代码文件，以了解测试框架和业务逻辑。package.jsonsrc\\lib\\ticket-actions.tssrc\\lib\\escalation-act"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 247,
+          "right": 463.66668701171875,
+          "bottom": 263,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 255
+        },
+        "contentText": "让我先探索一下当前项目的结构，了解已有的测试文件和项目配置。T032src\\app\\page.tsxThought让我查看项目的 package.json 和相关的源代码文件，以了解测试框架和业务逻辑。package.jsonsrc\\lib\\ticket-actions.tssrc\\lib\\escalation-act"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 247,
+          "right": 463.66668701171875,
+          "bottom": 263,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 255
+        },
+        "contentText": "SOLO Coder思考过程让我先探索一下当前项目的结构，了解已有的测试文件和项目配置。T032src\\app\\page.tsxThought让我查看项目的 package.json 和相关的源代码文件，以了解测试框架和业务逻辑。package.jsonsrc\\lib\\ticket-actions.tssrc\\lib\\"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 271,
+          "right": 463.66668701171875,
+          "bottom": 287,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 279
+        },
+        "contentText": "让我先探索一下当前项目的结构，了解已有的测试文件和项目配置。T032src\\app\\page.tsxThought让我查看项目的 package.json 和相关的源代码文件，以了解测试框架和业务逻辑。package.jsonsrc\\lib\\ticket-actions.tssrc\\lib\\escalation-act"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 271,
+          "right": 463.66668701171875,
+          "bottom": 287,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 279
+        },
+        "contentText": "让我先探索一下当前项目的结构，了解已有的测试文件和项目配置。T032src\\app\\page.tsxThought让我查看项目的 package.json 和相关的源代码文件，以了解测试框架和业务逻辑。package.jsonsrc\\lib\\ticket-actions.tssrc\\lib\\escalation-act"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 271,
+          "right": 463.66668701171875,
+          "bottom": 287,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 279
+        },
+        "contentText": "SOLO Coder思考过程让我先探索一下当前项目的结构，了解已有的测试文件和项目配置。T032src\\app\\page.tsxThought让我查看项目的 package.json 和相关的源代码文件，以了解测试框架和业务逻辑。package.jsonsrc\\lib\\ticket-actions.tssrc\\lib\\"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 295,
+          "right": 463.66668701171875,
+          "bottom": 311,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 303
+        },
+        "contentText": "让我先探索一下当前项目的结构，了解已有的测试文件和项目配置。T032src\\app\\page.tsxThought让我查看项目的 package.json 和相关的源代码文件，以了解测试框架和业务逻辑。package.jsonsrc\\lib\\ticket-actions.tssrc\\lib\\escalation-act"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 295,
+          "right": 463.66668701171875,
+          "bottom": 311,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 303
+        },
+        "contentText": "让我先探索一下当前项目的结构，了解已有的测试文件和项目配置。T032src\\app\\page.tsxThought让我查看项目的 package.json 和相关的源代码文件，以了解测试框架和业务逻辑。package.jsonsrc\\lib\\ticket-actions.tssrc\\lib\\escalation-act"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 295,
+          "right": 463.66668701171875,
+          "bottom": 311,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 303
+        },
+        "contentText": "SOLO Coder思考过程让我先探索一下当前项目的结构，了解已有的测试文件和项目配置。T032src\\app\\page.tsxThought让我查看项目的 package.json 和相关的源代码文件，以了解测试框架和业务逻辑。package.jsonsrc\\lib\\ticket-actions.tssrc\\lib\\"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 319,
+          "right": 463.66668701171875,
+          "bottom": 335,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 327
+        },
+        "contentText": "让我先探索一下当前项目的结构，了解已有的测试文件和项目配置。T032src\\app\\page.tsxThought让我查看项目的 package.json 和相关的源代码文件，以了解测试框架和业务逻辑。package.jsonsrc\\lib\\ticket-actions.tssrc\\lib\\escalation-act"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 319,
+          "right": 463.66668701171875,
+          "bottom": 335,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 327
+        },
+        "contentText": "让我先探索一下当前项目的结构，了解已有的测试文件和项目配置。T032src\\app\\page.tsxThought让我查看项目的 package.json 和相关的源代码文件，以了解测试框架和业务逻辑。package.jsonsrc\\lib\\ticket-actions.tssrc\\lib\\escalation-act"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 319,
+          "right": 463.66668701171875,
+          "bottom": 335,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 327
+        },
+        "contentText": "SOLO Coder思考过程让我先探索一下当前项目的结构，了解已有的测试文件和项目配置。T032src\\app\\page.tsxThought让我查看项目的 package.json 和相关的源代码文件，以了解测试框架和业务逻辑。package.jsonsrc\\lib\\ticket-actions.tssrc\\lib\\"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 439,
+          "top": 356.66668701171875,
+          "right": 459,
+          "bottom": 376.66668701171875,
+          "width": 20,
+          "height": 20,
+          "x": 449,
+          "y": 366.66668701171875
+        },
+        "contentText": "让我先探索一下当前项目的结构，了解已有的测试文件和项目配置。T032src\\app\\page.tsxThought让我查看项目的 package.json 和相关的源代码文件，以了解测试框架和业务逻辑。package.jsonsrc\\lib\\ticket-actions.tssrc\\lib\\escalation-act"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 439,
+          "top": 356.66668701171875,
+          "right": 459,
+          "bottom": 376.66668701171875,
+          "width": 20,
+          "height": 20,
+          "x": 449,
+          "y": 366.66668701171875
+        },
+        "contentText": "让我先探索一下当前项目的结构，了解已有的测试文件和项目配置。T032src\\app\\page.tsxThought让我查看项目的 package.json 和相关的源代码文件，以了解测试框架和业务逻辑。package.jsonsrc\\lib\\ticket-actions.tssrc\\lib\\escalation-act"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 439,
+          "top": 356.66668701171875,
+          "right": 459,
+          "bottom": 376.66668701171875,
+          "width": 20,
+          "height": 20,
+          "x": 449,
+          "y": 366.66668701171875
+        },
+        "contentText": "SOLO Coder思考过程让我先探索一下当前项目的结构，了解已有的测试文件和项目配置。T032src\\app\\page.tsxThought让我查看项目的 package.json 和相关的源代码文件，以了解测试框架和业务逻辑。package.jsonsrc\\lib\\ticket-actions.tssrc\\lib\\"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "event_id": "success_001",
+    "event_type": "success_event",
+    "timestamp": "2024-05-01T00:00:00Z",
+    "data": {"should_fail": false}
+  },
+  {
+    "event_id": "fail_001",
+    "event_type": "fail_event",
+    "timestamp": "2024-05-01T00:01:00Z",
+    "data": {"should_fail": true}
+  },
+  {
+    "event_id": "success_002",
+    "event_type": "success_event",
+    "timestamp": "2024-05-01T00:02:00Z",
+    "data": {"should_fail": false}
+  },
+  {
+    "event_id": "fail_002",
+    "event_type": "fail_event",
+    "timestamp": "2024-05-01T00:03:00Z",
+    "data": {"should_fail": true}
+  }
+]

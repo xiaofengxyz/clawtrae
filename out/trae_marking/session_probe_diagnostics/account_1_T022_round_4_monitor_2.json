@@ -1,0 +1,394 @@
+{
+  "ok": false,
+  "sessionId": "",
+  "clipboardPreview": "",
+  "copyAttempt": null,
+  "target": {
+    "title": "queryKeys.ts - T022 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "inspectedTargetCount": 6,
+    "browser": "Chrome/142.0.7444.235"
+  },
+  "sessionIdSource": "",
+  "domScan": {
+    "sessionIds": [],
+    "sourceCount": 0,
+    "sources": []
+  },
+  "busyScan": {
+    "isBusy": true,
+    "topTaskCard": {
+      "text": "重构调度单看板实现 进行中 16:38",
+      "rect": {
+        "left": 12,
+        "top": 131,
+        "right": 387,
+        "bottom": 193,
+        "width": 375,
+        "height": 62,
+        "x": 199.5,
+        "y": 162
+      }
+    },
+    "busyTerms": [
+      "进行中",
+      "思考中"
+    ],
+    "incompletePlans": [
+      "0/7 已完成"
+    ],
+    "preview": "ll: ['dispatch'] as const, orders: (params?: DispatchOrderListParams) => [...queryKeys.dispatch.all, 'orders', params] as const, order: (orderId: string) => [...queryKeys.dispatch.all, 'order', orderId] as const, warehouses: () => [...queryKeys.dispatch.all, 'warehouses'] as const, carriers: () => [...queryKeys.dispatch.all, 'carriers'] as const, auditEvents: (params?: AuditEventListParams) => [...queryKeys.dispatch.all, 'auditEvents', params] as const, }, } as const; export type DispatchQueryKeys = typeof queryKeys; Alt+N Alt+Y 资源管理器 文件 node_modules src api client.ts dispatch.ts queryKeys.ts components DispatchGroupColumn.tsx DispatchKanban.tsx DispatchOrderCard.tsx EmptyState.tsx state useOpsStore.ts test audit-notifications.test.ts drag-rollback.test.ts filter-persistence.test.ts simple.test.ts testUtils.ts timezone-overdue.test.ts types index.ts App.tsx main.tsx index.html 大纲 时间线 Cue-Pro 暂无编辑建议，请先进行编码操作… 已处理 0/0 个变更点 Claude Code Codex 9 1 DISK 99% CUE TypeScript UTF-8 空格: 4 行 1，列 1"
+  },
+  "screenshotPath": "D:\\workplace\\openclaw-trae\\out\\trae_marking\\session_probe_diagnostics\\account_1_T022_round_4_monitor_2.png",
+  "error": null,
+  "diagnostics": {
+    "title": "queryKeys.ts - T022 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "contentCount": 3,
+    "composerTop": 724,
+    "labelCount": 0,
+    "candidateCount": 321,
+    "candidates": [
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 448,
+          "top": 351,
+          "right": 464,
+          "bottom": 367,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 359
+        },
+        "contentText": "我需要先了解当前调度单看板相关的代码结构，特别是上一轮实现的内容。让我搜索相关文件。Search Agent搜索调度单看板相关代码在工作区搜索 '**/*schedule*'在工作区搜索 '**/*board*'在工作区搜索 'query.*key'在工作区搜索 'status.*flow|flow.*status'在"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 448,
+          "top": 351,
+          "right": 464,
+          "bottom": 367,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 359
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前调度单看板相关的代码结构，特别是上一轮实现的内容。让我搜索相关文件。Search Agent搜索调度单看板相关代码在工作区搜索 '**/*schedule*'在工作区搜索 '**/*board*'在工作区搜索 'query.*key'在工作区搜索 'status.*flow|"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 375,
+          "right": 464,
+          "bottom": 391,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 383
+        },
+        "contentText": "我需要先了解当前调度单看板相关的代码结构，特别是上一轮实现的内容。让我搜索相关文件。Search Agent搜索调度单看板相关代码在工作区搜索 '**/*schedule*'在工作区搜索 '**/*board*'在工作区搜索 'query.*key'在工作区搜索 'status.*flow|flow.*status'在"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 375,
+          "right": 464,
+          "bottom": 391,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 383
+        },
+        "contentText": "我需要先了解当前调度单看板相关的代码结构，特别是上一轮实现的内容。让我搜索相关文件。Search Agent搜索调度单看板相关代码在工作区搜索 '**/*schedule*'在工作区搜索 '**/*board*'在工作区搜索 'query.*key'在工作区搜索 'status.*flow|flow.*status'在"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 375,
+          "right": 464,
+          "bottom": 391,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 383
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前调度单看板相关的代码结构，特别是上一轮实现的内容。让我搜索相关文件。Search Agent搜索调度单看板相关代码在工作区搜索 '**/*schedule*'在工作区搜索 '**/*board*'在工作区搜索 'query.*key'在工作区搜索 'status.*flow|"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 399,
+          "right": 464,
+          "bottom": 415,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 407
+        },
+        "contentText": "我需要先了解当前调度单看板相关的代码结构，特别是上一轮实现的内容。让我搜索相关文件。Search Agent搜索调度单看板相关代码在工作区搜索 '**/*schedule*'在工作区搜索 '**/*board*'在工作区搜索 'query.*key'在工作区搜索 'status.*flow|flow.*status'在"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 399,
+          "right": 464,
+          "bottom": 415,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 407
+        },
+        "contentText": "我需要先了解当前调度单看板相关的代码结构，特别是上一轮实现的内容。让我搜索相关文件。Search Agent搜索调度单看板相关代码在工作区搜索 '**/*schedule*'在工作区搜索 '**/*board*'在工作区搜索 'query.*key'在工作区搜索 'status.*flow|flow.*status'在"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 399,
+          "right": 464,
+          "bottom": 415,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 407
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前调度单看板相关的代码结构，特别是上一轮实现的内容。让我搜索相关文件。Search Agent搜索调度单看板相关代码在工作区搜索 '**/*schedule*'在工作区搜索 '**/*board*'在工作区搜索 'query.*key'在工作区搜索 'status.*flow|"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 423,
+          "right": 464,
+          "bottom": 439,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 431
+        },
+        "contentText": "我需要先了解当前调度单看板相关的代码结构，特别是上一轮实现的内容。让我搜索相关文件。Search Agent搜索调度单看板相关代码在工作区搜索 '**/*schedule*'在工作区搜索 '**/*board*'在工作区搜索 'query.*key'在工作区搜索 'status.*flow|flow.*status'在"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 423,
+          "right": 464,
+          "bottom": 439,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 431
+        },
+        "contentText": "我需要先了解当前调度单看板相关的代码结构，特别是上一轮实现的内容。让我搜索相关文件。Search Agent搜索调度单看板相关代码在工作区搜索 '**/*schedule*'在工作区搜索 '**/*board*'在工作区搜索 'query.*key'在工作区搜索 'status.*flow|flow.*status'在"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 423,
+          "right": 464,
+          "bottom": 439,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 431
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前调度单看板相关的代码结构，特别是上一轮实现的内容。让我搜索相关文件。Search Agent搜索调度单看板相关代码在工作区搜索 '**/*schedule*'在工作区搜索 '**/*board*'在工作区搜索 'query.*key'在工作区搜索 'status.*flow|"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 447,
+          "right": 464,
+          "bottom": 463,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 455
+        },
+        "contentText": "我需要先了解当前调度单看板相关的代码结构，特别是上一轮实现的内容。让我搜索相关文件。Search Agent搜索调度单看板相关代码在工作区搜索 '**/*schedule*'在工作区搜索 '**/*board*'在工作区搜索 'query.*key'在工作区搜索 'status.*flow|flow.*status'在"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 447,
+          "right": 464,
+          "bottom": 463,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 455
+        },
+        "contentText": "我需要先了解当前调度单看板相关的代码结构，特别是上一轮实现的内容。让我搜索相关文件。Search Agent搜索调度单看板相关代码在工作区搜索 '**/*schedule*'在工作区搜索 '**/*board*'在工作区搜索 'query.*key'在工作区搜索 'status.*flow|flow.*status'在"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 447,
+          "right": 464,
+          "bottom": 463,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 455
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前调度单看板相关的代码结构，特别是上一轮实现的内容。让我搜索相关文件。Search Agent搜索调度单看板相关代码在工作区搜索 '**/*schedule*'在工作区搜索 '**/*board*'在工作区搜索 'query.*key'在工作区搜索 'status.*flow|"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 471,
+          "right": 464,
+          "bottom": 487,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 479
+        },
+        "contentText": "我需要先了解当前调度单看板相关的代码结构，特别是上一轮实现的内容。让我搜索相关文件。Search Agent搜索调度单看板相关代码在工作区搜索 '**/*schedule*'在工作区搜索 '**/*board*'在工作区搜索 'query.*key'在工作区搜索 'status.*flow|flow.*status'在"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 471,
+          "right": 464,
+          "bottom": 487,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 479
+        },
+        "contentText": "我需要先了解当前调度单看板相关的代码结构，特别是上一轮实现的内容。让我搜索相关文件。Search Agent搜索调度单看板相关代码在工作区搜索 '**/*schedule*'在工作区搜索 '**/*board*'在工作区搜索 'query.*key'在工作区搜索 'status.*flow|flow.*status'在"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 471,
+          "right": 464,
+          "bottom": 487,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 479
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前调度单看板相关的代码结构，特别是上一轮实现的内容。让我搜索相关文件。Search Agent搜索调度单看板相关代码在工作区搜索 '**/*schedule*'在工作区搜索 '**/*board*'在工作区搜索 'query.*key'在工作区搜索 'status.*flow|"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 495,
+          "right": 464,
+          "bottom": 511,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 503
+        },
+        "contentText": "我需要先了解当前调度单看板相关的代码结构，特别是上一轮实现的内容。让我搜索相关文件。Search Agent搜索调度单看板相关代码在工作区搜索 '**/*schedule*'在工作区搜索 '**/*board*'在工作区搜索 'query.*key'在工作区搜索 'status.*flow|flow.*status'在"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 495,
+          "right": 464,
+          "bottom": 511,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 503
+        },
+        "contentText": "我需要先了解当前调度单看板相关的代码结构，特别是上一轮实现的内容。让我搜索相关文件。Search Agent搜索调度单看板相关代码在工作区搜索 '**/*schedule*'在工作区搜索 '**/*board*'在工作区搜索 'query.*key'在工作区搜索 'status.*flow|flow.*status'在"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 495,
+          "right": 464,
+          "bottom": 511,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 503
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前调度单看板相关的代码结构，特别是上一轮实现的内容。让我搜索相关文件。Search Agent搜索调度单看板相关代码在工作区搜索 '**/*schedule*'在工作区搜索 '**/*board*'在工作区搜索 'query.*key'在工作区搜索 'status.*flow|"
+      }
+    ]
+  }
+}

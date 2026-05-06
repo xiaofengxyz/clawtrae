@@ -1,0 +1,397 @@
+{
+  "ok": false,
+  "sessionId": "",
+  "clipboardPreview": "",
+  "copyAttempt": null,
+  "target": {
+    "title": "page.tsx - T032 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "inspectedTargetCount": 4,
+    "browser": "Chrome/142.0.7444.235"
+  },
+  "sessionIdSource": "",
+  "domScan": {
+    "sessionIds": [],
+    "sourceCount": 0,
+    "sources": []
+  },
+  "busyScan": {
+    "isBusy": true,
+    "topTaskCard": {
+      "text": "新增工单升级工作流模块 进行中 03:07",
+      "rect": {
+        "left": 12,
+        "top": 130.33334350585938,
+        "right": 387,
+        "bottom": 191.66667938232422,
+        "width": 375,
+        "height": 61.333335876464844,
+        "x": 199.5,
+        "y": 161.0000114440918
+      }
+    },
+    "busyTerms": [
+      "进行中"
+    ],
+    "incompletePlans": [
+      "0/7 已完成",
+      "1/7 已完成",
+      "2/7 已完成",
+      "3/7 已完成",
+      "4/7 已完成"
+    ],
+    "preview": "calation] = useState<string | null>(null); const [activeTab, setActiveTab] = useState<\"escalations\" | \"tasks\">(\"escalations\"); useEffect(() => { loadData(); }, []); async function loadData() { const [escalationsData, tasksData] = await Promise.all([ getEscalationAudit(), getNotificationTasks(), ]); setEscalations(escalationsData); setNotificationTasks(tasksData); } async function handleSendNotification(taskId: string) { try { await sendNotificationTask(taskId); loadData(); } catch (error) { console.error(\"发送通知失败:\", error); } } function formatDate(date: Date) { Alt+N Alt+Y 资源管理器 文件 node_modules prisma schema.prisma src app escalation-audit page.tsx escalation-rules page.tsx tickets [id] page.tsx page.tsx page.tsx components AddInternalNoteForm.tsx AddReplyForm.tsx SlaCountdown.tsx lib escalation-actions.ts portal.ts ticket-actions.ts tickets.ts next-env.d.ts next.config.js 大纲 时间线 Cue-Pro 暂无编辑建议，请先进行编码操作… 已处理 0/0 个变更点 Claude Code Codex 56 0 DISK 99% CUE TypeScript JSX UTF-8 空格: 4 行 1，列 1"
+  },
+  "screenshotPath": "D:\\workplace\\openclaw-trae\\out\\trae_marking\\session_probe_diagnostics\\T032_r3_watch_3.png",
+  "error": null,
+  "diagnostics": {
+    "title": "page.tsx - T032 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "contentCount": 3,
+    "composerTop": 725.3333740234375,
+    "labelCount": 0,
+    "candidateCount": 624,
+    "candidates": [
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 396.3333435058594,
+          "right": 463.66668701171875,
+          "bottom": 412.3333435058594,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 404.3333435058594
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构，特别是与工单相关的代码，以便正确地集成新的工单升级工作流模块。让我先查看项目的目录结构。T032Thought让我查看 Prisma schema 文件和现有的工单相关代码，以便更好地理解项目结构和如何集成新的工作流模块。prisma\\schema.prismas"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 401.66668701171875,
+          "right": 463.66668701171875,
+          "bottom": 417.66668701171875,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 409.66668701171875
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构，特别是与工单相关的代码，以便正确地集成新的工单升级工作流模块。让我先查看项目的目录结构。T032Thought让我查看 Prisma schema 文件和现有的工单相关代码，以便更好地理解项目结构和如何集成新的工作流模块。prisma\\schema.prismas"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 417.66668701171875,
+          "right": 463.66668701171875,
+          "bottom": 433.66668701171875,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 425.66668701171875
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构，特别是与工单相关的代码，以便正确地集成新的工单升级工作流模块。让我先查看项目的目录结构。T032Thought让我查看 Prisma schema 文件和现有的工单相关代码，以便更好地理解项目结构和如何集成新的工作流模块。prisma\\schema.prismas"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 420.3333435058594,
+          "right": 463.66668701171875,
+          "bottom": 436.3333435058594,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 428.3333435058594
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构，特别是与工单相关的代码，以便正确地集成新的工单升级工作流模块。让我先查看项目的目录结构。T032Thought让我查看 Prisma schema 文件和现有的工单相关代码，以便更好地理解项目结构和如何集成新的工作流模块。prisma\\schema.prismas"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 425.66668701171875,
+          "right": 463.66668701171875,
+          "bottom": 441.66668701171875,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 433.66668701171875
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构，特别是与工单相关的代码，以便正确地集成新的工单升级工作流模块。让我先查看项目的目录结构。T032Thought让我查看 Prisma schema 文件和现有的工单相关代码，以便更好地理解项目结构和如何集成新的工作流模块。prisma\\schema.prismas"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 441.66668701171875,
+          "right": 463.66668701171875,
+          "bottom": 457.66668701171875,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 449.66668701171875
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构，特别是与工单相关的代码，以便正确地集成新的工单升级工作流模块。让我先查看项目的目录结构。T032Thought让我查看 Prisma schema 文件和现有的工单相关代码，以便更好地理解项目结构和如何集成新的工作流模块。prisma\\schema.prismas"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 449.66668701171875,
+          "right": 463.66668701171875,
+          "bottom": 465.66668701171875,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 457.66668701171875
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构，特别是与工单相关的代码，以便正确地集成新的工单升级工作流模块。让我先查看项目的目录结构。T032Thought让我查看 Prisma schema 文件和现有的工单相关代码，以便更好地理解项目结构和如何集成新的工作流模块。prisma\\schema.prismas"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 465.66668701171875,
+          "right": 463.66668701171875,
+          "bottom": 481.66668701171875,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 473.66668701171875
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构，特别是与工单相关的代码，以便正确地集成新的工单升级工作流模块。让我先查看项目的目录结构。T032Thought让我查看 Prisma schema 文件和现有的工单相关代码，以便更好地理解项目结构和如何集成新的工作流模块。prisma\\schema.prismas"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-icon active",
+        "text": "icd-tasks-list-icon active",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 470.3333435058594,
+          "right": 463.66668701171875,
+          "bottom": 486.3333435058594,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 478.3333435058594
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构，特别是与工单相关的代码，以便正确地集成新的工单升级工作流模块。让我先查看项目的目录结构。T032Thought让我查看 Prisma schema 文件和现有的工单相关代码，以便更好地理解项目结构和如何集成新的工作流模块。prisma\\schema.prismas"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 496.3333435058594,
+          "right": 463.66668701171875,
+          "bottom": 512.3333435058594,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 504.3333435058594
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构，特别是与工单相关的代码，以便正确地集成新的工单升级工作流模块。让我先查看项目的目录结构。T032Thought让我查看 Prisma schema 文件和现有的工单相关代码，以便更好地理解项目结构和如何集成新的工作流模块。prisma\\schema.prismas"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 520.3333740234375,
+          "right": 463.66668701171875,
+          "bottom": 536.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 528.3333740234375
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构，特别是与工单相关的代码，以便正确地集成新的工单升级工作流模块。让我先查看项目的目录结构。T032Thought让我查看 Prisma schema 文件和现有的工单相关代码，以便更好地理解项目结构和如何集成新的工作流模块。prisma\\schema.prismas"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 544.3333740234375,
+          "right": 463.66668701171875,
+          "bottom": 560.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 552.3333740234375
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构，特别是与工单相关的代码，以便正确地集成新的工单升级工作流模块。让我先查看项目的目录结构。T032Thought让我查看 Prisma schema 文件和现有的工单相关代码，以便更好地理解项目结构和如何集成新的工作流模块。prisma\\schema.prismas"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 568.3333740234375,
+          "right": 463.66668701171875,
+          "bottom": 584.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 576.3333740234375
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构，特别是与工单相关的代码，以便正确地集成新的工单升级工作流模块。让我先查看项目的目录结构。T032Thought让我查看 Prisma schema 文件和现有的工单相关代码，以便更好地理解项目结构和如何集成新的工作流模块。prisma\\schema.prismas"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 592.3333740234375,
+          "right": 463.66668701171875,
+          "bottom": 608.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 600.3333740234375
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构，特别是与工单相关的代码，以便正确地集成新的工单升级工作流模块。让我先查看项目的目录结构。T032Thought让我查看 Prisma schema 文件和现有的工单相关代码，以便更好地理解项目结构和如何集成新的工作流模块。prisma\\schema.prismas"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 616.3333740234375,
+          "right": 463.66668701171875,
+          "bottom": 632.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 624.3333740234375
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构，特别是与工单相关的代码，以便正确地集成新的工单升级工作流模块。让我先查看项目的目录结构。T032Thought让我查看 Prisma schema 文件和现有的工单相关代码，以便更好地理解项目结构和如何集成新的工作流模块。prisma\\schema.prismas"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-icon active",
+        "text": "icd-tasks-list-icon active",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 620.3333740234375,
+          "right": 463.66668701171875,
+          "bottom": 636.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 628.3333740234375
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构，特别是与工单相关的代码，以便正确地集成新的工单升级工作流模块。让我先查看项目的目录结构。T032Thought让我查看 Prisma schema 文件和现有的工单相关代码，以便更好地理解项目结构和如何集成新的工作流模块。prisma\\schema.prismas"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 640.3333740234375,
+          "right": 463.66668701171875,
+          "bottom": 656.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 648.3333740234375
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构，特别是与工单相关的代码，以便正确地集成新的工单升级工作流模块。让我先查看项目的目录结构。T032Thought让我查看 Prisma schema 文件和现有的工单相关代码，以便更好地理解项目结构和如何集成新的工作流模块。prisma\\schema.prismas"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 646.3333740234375,
+          "right": 463.66668701171875,
+          "bottom": 662.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 654.3333740234375
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构，特别是与工单相关的代码，以便正确地集成新的工单升级工作流模块。让我先查看项目的目录结构。T032Thought让我查看 Prisma schema 文件和现有的工单相关代码，以便更好地理解项目结构和如何集成新的工作流模块。prisma\\schema.prismas"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 670.3333740234375,
+          "right": 463.66668701171875,
+          "bottom": 686.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 678.3333740234375
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构，特别是与工单相关的代码，以便正确地集成新的工单升级工作流模块。让我先查看项目的目录结构。T032Thought让我查看 Prisma schema 文件和现有的工单相关代码，以便更好地理解项目结构和如何集成新的工作流模块。prisma\\schema.prismas"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 694.3333740234375,
+          "right": 463.66668701171875,
+          "bottom": 710.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 702.3333740234375
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构，特别是与工单相关的代码，以便正确地集成新的工单升级工作流模块。让我先查看项目的目录结构。T032Thought让我查看 Prisma schema 文件和现有的工单相关代码，以便更好地理解项目结构和如何集成新的工作流模块。prisma\\schema.prismas"
+      }
+    ]
+  }
+}

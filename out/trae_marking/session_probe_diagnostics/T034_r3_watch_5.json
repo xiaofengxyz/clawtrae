@@ -1,0 +1,393 @@
+{
+  "ok": false,
+  "sessionId": "",
+  "clipboardPreview": "",
+  "copyAttempt": null,
+  "target": {
+    "title": "TEST_GUIDE.md (Preview) - T034 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "inspectedTargetCount": 4,
+    "browser": "Chrome/142.0.7444.235"
+  },
+  "sessionIdSource": "",
+  "domScan": {
+    "sessionIds": [],
+    "sourceCount": 0,
+    "sources": []
+  },
+  "busyScan": {
+    "isBusy": false,
+    "topTaskCard": {
+      "text": "补齐测试：时间、dry-run、报告、退出码 任务完成 03:54",
+      "rect": {
+        "left": 12,
+        "top": 130.33334350585938,
+        "right": 387,
+        "bottom": 191.66667938232422,
+        "width": 375,
+        "height": 61.333335876464844,
+        "x": 199.5,
+        "y": 161.0000114440918
+      }
+    },
+    "busyTerms": [],
+    "incompletePlans": [
+      "0/3 已完成",
+      "1/3 已完成",
+      "2/3 已完成"
+    ],
+    "preview": "test 测试： bash 1 python -m pytest tests/test_cli.py -v 测试覆盖范围 测试名称 功能点 状态 test_filter_events_includes_end_time 时间闭区间（包含结束时间点） ✅ test_dry_run_counts_failures_correctly dry-run 失败计数 ✅ test_replay_progress_output 进度输出 ✅ test_exit_codes 退出码（成功/失败/文件不存在） ✅ test_bad_event_report 坏事件报告（生成报告文件） ✅ test_dry_run_summary dry-run 汇总信息完整 ✅ 手动测试命令 测试时间闭区间 bash 1 python -m src.cli replay test_issues.json --start \"2024-05-03T21:59: 59Z\" --end \"2024-05-03T22:00: 00Z\" --dry-run 测试 dry-run 汇总 bash 1 python -m src.cli replay test_failures. json --dry-run 测试坏事件报告 bash 1 python -m src.cli replay test_failures. json --dry-run --report failed_report.json 资源管理器 文件 .pytest_cache src __pycache__ meridian_ops_cli.egg-info cli.py tests __pycache__ test_cli.py demo_fix.py failed_events.json FIX_SUMMARY.md pyproject.toml README.md run_tests.py sample_events.json simple_test.py test_failures.json TEST_GUIDE.md test_issues.json verify_fix.py 大纲 时间线 Cue-Pro 暂无编辑建议，请先进行编码操作… 已处理 0/0 个变更点 Claude Code Codex 0 0 DISK 99% CUE"
+  },
+  "screenshotPath": "D:\\workplace\\openclaw-trae\\out\\trae_marking\\session_probe_diagnostics\\T034_r3_watch_5.png",
+  "error": null,
+  "diagnostics": {
+    "title": "TEST_GUIDE.md (Preview) - T034 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "contentCount": 3,
+    "composerTop": 142,
+    "labelCount": 0,
+    "candidateCount": 177,
+    "candidates": [
+      {
+        "score": 24,
+        "tag": "span",
+        "className": "codicon codicon-icube-Terminal icd-run-command-card-v2-dir__terminal-icon",
+        "text": "codicon codicon-icube-Terminal icd-run-command-card-v2-dir__terminal-icon",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 37,
+          "right": 461.66668701171875,
+          "bottom": 51,
+          "width": 14,
+          "height": 14,
+          "x": 454.66668701171875,
+          "y": 44
+        },
+        "contentText": "让我先查看当前项目的结构和已有的测试文件，了解项目情况。T034simple_test.pyThought让我继续查看项目的主要文件，了解CLI工具的功能和现有测试情况。src\\cli.pytests\\test_cli.pyREADME.mdpyproject.tomlThought让我查看现有的测试数据文件，了解数据"
+      },
+      {
+        "score": 24,
+        "tag": "span",
+        "className": "codicon codicon-icube-Terminal icd-run-command-card-v2-dir__terminal-icon",
+        "text": "codicon codicon-icube-Terminal icd-run-command-card-v2-dir__terminal-icon",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 37,
+          "right": 461.66668701171875,
+          "bottom": 51,
+          "width": 14,
+          "height": 14,
+          "x": 454.66668701171875,
+          "y": 44
+        },
+        "contentText": "SOLO Coder思考过程让我先查看当前项目的结构和已有的测试文件，了解项目情况。T034simple_test.pyThought让我继续查看项目的主要文件，了解CLI工具的功能和现有测试情况。src\\cli.pytests\\test_cli.pyREADME.mdpyproject.tomlThought让我查看"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 7.6666669845581055,
+          "right": 463.66668701171875,
+          "bottom": 23.666666984558105,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 15.666666984558105
+        },
+        "contentText": "让我先查看当前项目的结构和已有的测试文件，了解项目情况。T034simple_test.pyThought让我继续查看项目的主要文件，了解CLI工具的功能和现有测试情况。src\\cli.pytests\\test_cli.pyREADME.mdpyproject.tomlThought让我查看现有的测试数据文件，了解数据"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 7.6666669845581055,
+          "right": 463.66668701171875,
+          "bottom": 23.666666984558105,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 15.666666984558105
+        },
+        "contentText": "让我先查看当前项目的结构和已有的测试文件，了解项目情况。T034simple_test.pyThought让我继续查看项目的主要文件，了解CLI工具的功能和现有测试情况。src\\cli.pytests\\test_cli.pyREADME.mdpyproject.tomlThought让我查看现有的测试数据文件，了解数据"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 7.6666669845581055,
+          "right": 463.66668701171875,
+          "bottom": 23.666666984558105,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 15.666666984558105
+        },
+        "contentText": "SOLO Coder思考过程让我先查看当前项目的结构和已有的测试文件，了解项目情况。T034simple_test.pyThought让我继续查看项目的主要文件，了解CLI工具的功能和现有测试情况。src\\cli.pytests\\test_cli.pyREADME.mdpyproject.tomlThought让我查看"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "ai-agent-task-section-indicator__icon completed",
+        "text": "ai-agent-task-section-indicator__icon completed",
+        "rect": {
+          "left": 415,
+          "top": 22,
+          "right": 431,
+          "bottom": 38,
+          "width": 16,
+          "height": 16,
+          "x": 423,
+          "y": 30
+        },
+        "contentText": "让我先查看当前项目的结构和已有的测试文件，了解项目情况。T034simple_test.pyThought让我继续查看项目的主要文件，了解CLI工具的功能和现有测试情况。src\\cli.pytests\\test_cli.pyREADME.mdpyproject.tomlThought让我查看现有的测试数据文件，了解数据"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "ai-agent-task-section-indicator__icon completed",
+        "text": "ai-agent-task-section-indicator__icon completed",
+        "rect": {
+          "left": 415,
+          "top": 22,
+          "right": 431,
+          "bottom": 38,
+          "width": 16,
+          "height": 16,
+          "x": 423,
+          "y": 30
+        },
+        "contentText": "让我先查看当前项目的结构和已有的测试文件，了解项目情况。T034simple_test.pyThought让我继续查看项目的主要文件，了解CLI工具的功能和现有测试情况。src\\cli.pytests\\test_cli.pyREADME.mdpyproject.tomlThought让我查看现有的测试数据文件，了解数据"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "ai-agent-task-section-indicator__icon completed",
+        "text": "ai-agent-task-section-indicator__icon completed",
+        "rect": {
+          "left": 415,
+          "top": 22,
+          "right": 431,
+          "bottom": 38,
+          "width": 16,
+          "height": 16,
+          "x": 423,
+          "y": 30
+        },
+        "contentText": "SOLO Coder思考过程让我先查看当前项目的结构和已有的测试文件，了解项目情况。T034simple_test.pyThought让我继续查看项目的主要文件，了解CLI工具的功能和现有测试情况。src\\cli.pytests\\test_cli.pyREADME.mdpyproject.tomlThought让我查看"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 31.666667938232422,
+          "right": 463.66668701171875,
+          "bottom": 47.66666793823242,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 39.66666793823242
+        },
+        "contentText": "让我先查看当前项目的结构和已有的测试文件，了解项目情况。T034simple_test.pyThought让我继续查看项目的主要文件，了解CLI工具的功能和现有测试情况。src\\cli.pytests\\test_cli.pyREADME.mdpyproject.tomlThought让我查看现有的测试数据文件，了解数据"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 31.666667938232422,
+          "right": 463.66668701171875,
+          "bottom": 47.66666793823242,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 39.66666793823242
+        },
+        "contentText": "让我先查看当前项目的结构和已有的测试文件，了解项目情况。T034simple_test.pyThought让我继续查看项目的主要文件，了解CLI工具的功能和现有测试情况。src\\cli.pytests\\test_cli.pyREADME.mdpyproject.tomlThought让我查看现有的测试数据文件，了解数据"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 31.666667938232422,
+          "right": 463.66668701171875,
+          "bottom": 47.66666793823242,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 39.66666793823242
+        },
+        "contentText": "SOLO Coder思考过程让我先查看当前项目的结构和已有的测试文件，了解项目情况。T034simple_test.pyThought让我继续查看项目的主要文件，了解CLI工具的功能和现有测试情况。src\\cli.pytests\\test_cli.pyREADME.mdpyproject.tomlThought让我查看"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 55.66666793823242,
+          "right": 463.66668701171875,
+          "bottom": 71.66666793823242,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 63.66666793823242
+        },
+        "contentText": "让我先查看当前项目的结构和已有的测试文件，了解项目情况。T034simple_test.pyThought让我继续查看项目的主要文件，了解CLI工具的功能和现有测试情况。src\\cli.pytests\\test_cli.pyREADME.mdpyproject.tomlThought让我查看现有的测试数据文件，了解数据"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 55.66666793823242,
+          "right": 463.66668701171875,
+          "bottom": 71.66666793823242,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 63.66666793823242
+        },
+        "contentText": "让我先查看当前项目的结构和已有的测试文件，了解项目情况。T034simple_test.pyThought让我继续查看项目的主要文件，了解CLI工具的功能和现有测试情况。src\\cli.pytests\\test_cli.pyREADME.mdpyproject.tomlThought让我查看现有的测试数据文件，了解数据"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 55.66666793823242,
+          "right": 463.66668701171875,
+          "bottom": 71.66666793823242,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 63.66666793823242
+        },
+        "contentText": "SOLO Coder思考过程让我先查看当前项目的结构和已有的测试文件，了解项目情况。T034simple_test.pyThought让我继续查看项目的主要文件，了解CLI工具的功能和现有测试情况。src\\cli.pytests\\test_cli.pyREADME.mdpyproject.tomlThought让我查看"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-icon active",
+        "text": "icd-tasks-list-icon active",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 131,
+          "right": 463.66668701171875,
+          "bottom": 147,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 139
+        },
+        "contentText": "让我先查看当前项目的结构和已有的测试文件，了解项目情况。T034simple_test.pyThought让我继续查看项目的主要文件，了解CLI工具的功能和现有测试情况。src\\cli.pytests\\test_cli.pyREADME.mdpyproject.tomlThought让我查看现有的测试数据文件，了解数据"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-icon active",
+        "text": "icd-tasks-list-icon active",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 131,
+          "right": 463.66668701171875,
+          "bottom": 147,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 139
+        },
+        "contentText": "让我先查看当前项目的结构和已有的测试文件，了解项目情况。T034simple_test.pyThought让我继续查看项目的主要文件，了解CLI工具的功能和现有测试情况。src\\cli.pytests\\test_cli.pyREADME.mdpyproject.tomlThought让我查看现有的测试数据文件，了解数据"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-icon active",
+        "text": "icd-tasks-list-icon active",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 131,
+          "right": 463.66668701171875,
+          "bottom": 147,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 139
+        },
+        "contentText": "SOLO Coder思考过程让我先查看当前项目的结构和已有的测试文件，了解项目情况。T034simple_test.pyThought让我继续查看项目的主要文件，了解CLI工具的功能和现有测试情况。src\\cli.pytests\\test_cli.pyREADME.mdpyproject.tomlThought让我查看"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-icon active",
+        "text": "icd-tasks-list-icon active",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 133,
+          "right": 463.66668701171875,
+          "bottom": 149,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 141
+        },
+        "contentText": "让我先查看当前项目的结构和已有的测试文件，了解项目情况。T034simple_test.pyThought让我继续查看项目的主要文件，了解CLI工具的功能和现有测试情况。src\\cli.pytests\\test_cli.pyREADME.mdpyproject.tomlThought让我查看现有的测试数据文件，了解数据"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-icon active",
+        "text": "icd-tasks-list-icon active",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 133,
+          "right": 463.66668701171875,
+          "bottom": 149,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 141
+        },
+        "contentText": "让我先查看当前项目的结构和已有的测试文件，了解项目情况。T034simple_test.pyThought让我继续查看项目的主要文件，了解CLI工具的功能和现有测试情况。src\\cli.pytests\\test_cli.pyREADME.mdpyproject.tomlThought让我查看现有的测试数据文件，了解数据"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-icon active",
+        "text": "icd-tasks-list-icon active",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 133,
+          "right": 463.66668701171875,
+          "bottom": 149,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 141
+        },
+        "contentText": "SOLO Coder思考过程让我先查看当前项目的结构和已有的测试文件，了解项目情况。T034simple_test.pyThought让我继续查看项目的主要文件，了解CLI工具的功能和现有测试情况。src\\cli.pytests\\test_cli.pyREADME.mdpyproject.tomlThought让我查看"
+      }
+    ]
+  }
+}

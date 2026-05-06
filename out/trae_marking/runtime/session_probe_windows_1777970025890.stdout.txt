@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "sessionId": ".1637592731231079:cb5b9752fe2492e8609c15361b2c526f_69f9a65d8b9b6307a5c39923.69f9a65e8b9b6307a5c39925.69f9a65ef15a0e20ca703e7f:Trae CN.T(2026/5/5 16:12:14)",
+  "clipboardPreview": ".1637592731231079:cb5b9752fe2492e8609c15361b2c526f_69f9a65d8b9b6307a5c39923.69f9a65e8b9b6307a5c39925.69f9a65ef15a0e20ca703e7f:Trae CN.T(2026/5/5 16:12:14)",
+  "copyAttempt": null,
+  "target": {
+    "title": "run-tests.js - T022 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "inspectedTargetCount": 5,
+    "browser": "Chrome/142.0.7444.235"
+  },
+  "sessionIdSource": "clipboard",
+  "domScan": {
+    "sessionIds": [],
+    "sourceCount": 0,
+    "sources": []
+  },
+  "busyScan": {
+    "isBusy": false,
+    "topTaskCard": {
+      "text": "补齐测试和边界验证 任务完成 16:20",
+      "rect": {
+        "left": 12,
+        "top": 131,
+        "right": 387,
+        "bottom": 193,
+        "width": 375,
+        "height": 62,
+        "x": 199.5,
+        "y": 162
+      }
+    },
+    "busyTerms": [],
+    "incompletePlans": [
+      "0/6 已完成",
+      "3/6 已完成",
+      "4/6 已完成",
+      "5/6 已完成"
+    ],
+    "preview": "ync function runTests() { console.log('Starting tests...'); try { const vitest = await createVitest('test', { configFile: './vitest.config.ts', }); console.log('Vitest created, starting run...'); const result = await vitest.run(); console.log('Tests completed!'); console.log('Result:', result); process.exit(result ? 0 : 1); } catch (error) { console.error('Error running tests:', error); process.exit(1); } } runTests(); Alt+N Alt+Y 资源管理器 文件 components DispatchGroupColumn.tsx DispatchKanban.tsx DispatchOrderCard.tsx EmptyState.tsx state useOpsStore.ts test audit-notifications.test.ts drag-rollback.test.ts filter-persistence.test.ts simple.test.ts testUtils.ts timezone-overdue.test.ts types index.ts App.tsx main.tsx index.html package-lock.json package.json README.md run-tests.js test-output.txt tsconfig.json tsconfig.node.json components src 大纲 时间线 Cue-Pro 暂无编辑建议，请先进行编码操作… 已处理 0/0 个变更点 Claude Code Codex 9 1 DISK 99% CUE JavaScript CRLF UTF-8 空格: 4 行 1，列 1 内置智能体 SOLO Coder SOLO Only 创建智能体"
+  },
+  "screenshotPath": "D:\\workplace\\openclaw-trae\\out\\trae_marking\\session_probe_diagnostics\\account_1_T022_round_3_session_copy_click_436_740.png",
+  "error": null
+}

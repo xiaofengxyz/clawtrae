@@ -1,0 +1,78 @@
+=== 开始测试 ===
+✓ 导入 Config 成功
+✓ 导入 app 模块成功
+✓ 配置加载成功: Config(env='development', data_dir='data')
+数据文件路径: data/events.csv
+文件是否存在: True
+✓ 数据加载成功: 5 行
+              timestamp   late  order_id  amount
+0  2025-05-06T23:30:00Z  False      1001   29.99
+1  2025-05-07T00:30:00Z   True      1002   45.50
+2  2025-05-07T12:00:00Z  False      1003   12.75
+3  2025-05-07T23:45:00Z  False      1004   89.99
+4  2025-05-08T01:15:00Z   True      1005   56.00
+
+--- 时区聚合测试 ---
+
+按 UTC 聚合:
+     date_utc  total_orders  total_amount  late_orders
+0  2025-05-06             1         29.99            0
+1  2025-05-07             3        148.24            1
+2  2025-05-08             1         56.00            1
+
+按 Asia/Shanghai 聚合:
+   date_local  total_orders  total_amount  late_orders
+0  2025-05-07             3         88.24            1
+1  2025-05-08             2        145.99            1
+
+--- 异常处理测试 ---
+
+测试不存在文件:
+✓ 正确抛出异常: File not found: nonexistent.csv
+
+--- 完整流程测试 ---
+✓ 完整流程运行成功
+  - 行数: 5
+  - 聚合结果 (UTC): 3 天
+  - 聚合结果 (本地): 2 天
+
+=== 所有测试通过! ===
+=== 开始测试 ===
+✓ 导入 Config 成功
+✓ 导入 app 模块成功
+✓ 配置加载成功: Config(env='development', data_dir='data')
+数据文件路径: data/events.csv
+文件是否存在: True
+✓ 数据加载成功: 5 行
+              timestamp   late  order_id  amount
+0  2025-05-06T23:30:00Z  False      1001   29.99
+1  2025-05-07T00:30:00Z   True      1002   45.50
+2  2025-05-07T12:00:00Z  False      1003   12.75
+3  2025-05-07T23:45:00Z  False      1004   89.99
+4  2025-05-08T01:15:00Z   True      1005   56.00
+
+--- 时区聚合测试 ---
+
+按 UTC 聚合:
+     date_utc  total_orders  total_amount  late_orders
+0  2025-05-06             1         29.99            0
+1  2025-05-07             3        148.24            1
+2  2025-05-08             1         56.00            1
+
+按 Asia/Shanghai 聚合:
+   date_local  total_orders  total_amount  late_orders
+0  2025-05-07             3         88.24            1
+1  2025-05-08             2        145.99            1
+
+--- 异常处理测试 ---
+
+测试不存在文件:
+✓ 正确抛出异常: File not found: nonexistent.csv
+
+--- 完整流程测试 ---
+✓ 完整流程运行成功
+  - 行数: 5
+  - 聚合结果 (UTC): 3 天
+  - 聚合结果 (本地): 2 天
+
+=== 所有测试通过! ===

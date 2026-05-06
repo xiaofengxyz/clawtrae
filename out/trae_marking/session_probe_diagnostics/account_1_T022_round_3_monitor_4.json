@@ -1,0 +1,394 @@
+{
+  "ok": false,
+  "sessionId": "",
+  "clipboardPreview": "",
+  "copyAttempt": null,
+  "target": {
+    "title": "timezone-overdue.test.ts - T022 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "inspectedTargetCount": 5,
+    "browser": "Chrome/142.0.7444.235"
+  },
+  "sessionIdSource": "",
+  "domScan": {
+    "sessionIds": [],
+    "sourceCount": 0,
+    "sources": []
+  },
+  "busyScan": {
+    "isBusy": true,
+    "topTaskCard": {
+      "text": "补齐测试和边界验证 进行中 16:20",
+      "rect": {
+        "left": 12,
+        "top": 131,
+        "right": 387,
+        "bottom": 193,
+        "width": 375,
+        "height": 62,
+        "x": 199.5,
+        "y": 162
+      }
+    },
+    "busyTerms": [
+      "进行中",
+      "思考中"
+    ],
+    "incompletePlans": [
+      "0/6 已完成"
+    ],
+    "preview": "estimatedArrival = new Date(order.estimatedArrivalTime); const diffMs = now.getTime() - estimatedArrival.getTime(); return Math.floor(diffMs / (1000 * 60 * 60 * 24)); }; const getOverdueCount = (orders: DispatchOrder[]): number => { const now = new Date(); return orders.filter((order) => { if (order.status === 'delivered' || order.status === 'cancelled') { return false; } const estimatedArrival = new Date(order.estimatedArrivalTime); return estimatedArrival < now; }).length; }; describe('跨时区超时判断测试', () => { beforeEach(() => { restoreDate(); }); Alt+N Alt+Y 资源管理器 文件 node_modules src api client.ts dispatch.ts components DispatchGroupColumn.tsx DispatchKanban.tsx DispatchOrderCard.tsx EmptyState.tsx state useOpsStore.ts test drag-rollback.test.ts testUtils.ts timezone-overdue.test.ts types index.ts App.tsx main.tsx index.html package-lock.json package.json README.md tsconfig.json 大纲 时间线 Cue-Pro 暂无编辑建议，请先进行编码操作… 已处理 0/0 个变更点 Claude Code Codex 7 1 DISK 99% CUE TypeScript UTF-8 空格: 4 行 1，列 1"
+  },
+  "screenshotPath": "D:\\workplace\\openclaw-trae\\out\\trae_marking\\session_probe_diagnostics\\account_1_T022_round_3_monitor_4.png",
+  "error": null,
+  "diagnostics": {
+    "title": "timezone-overdue.test.ts - T022 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "contentCount": 3,
+    "composerTop": 724,
+    "labelCount": 0,
+    "candidateCount": 267,
+    "candidates": [
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 46,
+          "right": 435,
+          "bottom": 66,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 56
+        },
+        "contentText": "我需要先了解项目结构和测试框架，然后根据要求实现测试。让我先探索代码库。T022在工作区搜索 '**/*.{test,spec}.{ts,tsx,js,jsx}'在工作区搜索 '**/package.json'Thought让我查看项目配置和相关源代码文件。package.jsonsrc\\state\\useOpsSto"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 46,
+          "right": 435,
+          "bottom": 66,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 56
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解项目结构和测试框架，然后根据要求实现测试。让我先探索代码库。T022在工作区搜索 '**/*.{test,spec}.{ts,tsx,js,jsx}'在工作区搜索 '**/package.json'Thought让我查看项目配置和相关源代码文件。package.jsonsrc\\s"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 49,
+          "right": 464,
+          "bottom": 65,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 57
+        },
+        "contentText": "我需要先了解项目结构和测试框架，然后根据要求实现测试。让我先探索代码库。T022在工作区搜索 '**/*.{test,spec}.{ts,tsx,js,jsx}'在工作区搜索 '**/package.json'Thought让我查看项目配置和相关源代码文件。package.jsonsrc\\state\\useOpsSto"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 49,
+          "right": 464,
+          "bottom": 65,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 57
+        },
+        "contentText": "我需要先了解项目结构和测试框架，然后根据要求实现测试。让我先探索代码库。T022在工作区搜索 '**/*.{test,spec}.{ts,tsx,js,jsx}'在工作区搜索 '**/package.json'Thought让我查看项目配置和相关源代码文件。package.jsonsrc\\state\\useOpsSto"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 49,
+          "right": 464,
+          "bottom": 65,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 57
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解项目结构和测试框架，然后根据要求实现测试。让我先探索代码库。T022在工作区搜索 '**/*.{test,spec}.{ts,tsx,js,jsx}'在工作区搜索 '**/package.json'Thought让我查看项目配置和相关源代码文件。package.jsonsrc\\s"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 73,
+          "right": 464,
+          "bottom": 89,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 81
+        },
+        "contentText": "我需要先了解项目结构和测试框架，然后根据要求实现测试。让我先探索代码库。T022在工作区搜索 '**/*.{test,spec}.{ts,tsx,js,jsx}'在工作区搜索 '**/package.json'Thought让我查看项目配置和相关源代码文件。package.jsonsrc\\state\\useOpsSto"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 73,
+          "right": 464,
+          "bottom": 89,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 81
+        },
+        "contentText": "我需要先了解项目结构和测试框架，然后根据要求实现测试。让我先探索代码库。T022在工作区搜索 '**/*.{test,spec}.{ts,tsx,js,jsx}'在工作区搜索 '**/package.json'Thought让我查看项目配置和相关源代码文件。package.jsonsrc\\state\\useOpsSto"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 73,
+          "right": 464,
+          "bottom": 89,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 81
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解项目结构和测试框架，然后根据要求实现测试。让我先探索代码库。T022在工作区搜索 '**/*.{test,spec}.{ts,tsx,js,jsx}'在工作区搜索 '**/package.json'Thought让我查看项目配置和相关源代码文件。package.jsonsrc\\s"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 97,
+          "right": 464,
+          "bottom": 113,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 105
+        },
+        "contentText": "我需要先了解项目结构和测试框架，然后根据要求实现测试。让我先探索代码库。T022在工作区搜索 '**/*.{test,spec}.{ts,tsx,js,jsx}'在工作区搜索 '**/package.json'Thought让我查看项目配置和相关源代码文件。package.jsonsrc\\state\\useOpsSto"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 97,
+          "right": 464,
+          "bottom": 113,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 105
+        },
+        "contentText": "我需要先了解项目结构和测试框架，然后根据要求实现测试。让我先探索代码库。T022在工作区搜索 '**/*.{test,spec}.{ts,tsx,js,jsx}'在工作区搜索 '**/package.json'Thought让我查看项目配置和相关源代码文件。package.jsonsrc\\state\\useOpsSto"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 97,
+          "right": 464,
+          "bottom": 113,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 105
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解项目结构和测试框架，然后根据要求实现测试。让我先探索代码库。T022在工作区搜索 '**/*.{test,spec}.{ts,tsx,js,jsx}'在工作区搜索 '**/package.json'Thought让我查看项目配置和相关源代码文件。package.jsonsrc\\s"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 121,
+          "right": 464,
+          "bottom": 137,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 129
+        },
+        "contentText": "我需要先了解项目结构和测试框架，然后根据要求实现测试。让我先探索代码库。T022在工作区搜索 '**/*.{test,spec}.{ts,tsx,js,jsx}'在工作区搜索 '**/package.json'Thought让我查看项目配置和相关源代码文件。package.jsonsrc\\state\\useOpsSto"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 121,
+          "right": 464,
+          "bottom": 137,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 129
+        },
+        "contentText": "我需要先了解项目结构和测试框架，然后根据要求实现测试。让我先探索代码库。T022在工作区搜索 '**/*.{test,spec}.{ts,tsx,js,jsx}'在工作区搜索 '**/package.json'Thought让我查看项目配置和相关源代码文件。package.jsonsrc\\state\\useOpsSto"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 121,
+          "right": 464,
+          "bottom": 137,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 129
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解项目结构和测试框架，然后根据要求实现测试。让我先探索代码库。T022在工作区搜索 '**/*.{test,spec}.{ts,tsx,js,jsx}'在工作区搜索 '**/package.json'Thought让我查看项目配置和相关源代码文件。package.jsonsrc\\s"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "ai-agent-task-section-indicator__icon running",
+        "text": "ai-agent-task-section-indicator__icon running",
+        "rect": {
+          "left": 415,
+          "top": 142,
+          "right": 431,
+          "bottom": 158,
+          "width": 16,
+          "height": 16,
+          "x": 423,
+          "y": 150
+        },
+        "contentText": "我需要先了解项目结构和测试框架，然后根据要求实现测试。让我先探索代码库。T022在工作区搜索 '**/*.{test,spec}.{ts,tsx,js,jsx}'在工作区搜索 '**/package.json'Thought让我查看项目配置和相关源代码文件。package.jsonsrc\\state\\useOpsSto"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "ai-agent-task-section-indicator__icon running",
+        "text": "ai-agent-task-section-indicator__icon running",
+        "rect": {
+          "left": 415,
+          "top": 142,
+          "right": 431,
+          "bottom": 158,
+          "width": 16,
+          "height": 16,
+          "x": 423,
+          "y": 150
+        },
+        "contentText": "我需要先了解项目结构和测试框架，然后根据要求实现测试。让我先探索代码库。T022在工作区搜索 '**/*.{test,spec}.{ts,tsx,js,jsx}'在工作区搜索 '**/package.json'Thought让我查看项目配置和相关源代码文件。package.jsonsrc\\state\\useOpsSto"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "ai-agent-task-section-indicator__icon running",
+        "text": "ai-agent-task-section-indicator__icon running",
+        "rect": {
+          "left": 415,
+          "top": 142,
+          "right": 431,
+          "bottom": 158,
+          "width": 16,
+          "height": 16,
+          "x": 423,
+          "y": 150
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解项目结构和测试框架，然后根据要求实现测试。让我先探索代码库。T022在工作区搜索 '**/*.{test,spec}.{ts,tsx,js,jsx}'在工作区搜索 '**/package.json'Thought让我查看项目配置和相关源代码文件。package.jsonsrc\\s"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 145,
+          "right": 464,
+          "bottom": 161,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 153
+        },
+        "contentText": "我需要先了解项目结构和测试框架，然后根据要求实现测试。让我先探索代码库。T022在工作区搜索 '**/*.{test,spec}.{ts,tsx,js,jsx}'在工作区搜索 '**/package.json'Thought让我查看项目配置和相关源代码文件。package.jsonsrc\\state\\useOpsSto"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 145,
+          "right": 464,
+          "bottom": 161,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 153
+        },
+        "contentText": "我需要先了解项目结构和测试框架，然后根据要求实现测试。让我先探索代码库。T022在工作区搜索 '**/*.{test,spec}.{ts,tsx,js,jsx}'在工作区搜索 '**/package.json'Thought让我查看项目配置和相关源代码文件。package.jsonsrc\\state\\useOpsSto"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 145,
+          "right": 464,
+          "bottom": 161,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 153
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解项目结构和测试框架，然后根据要求实现测试。让我先探索代码库。T022在工作区搜索 '**/*.{test,spec}.{ts,tsx,js,jsx}'在工作区搜索 '**/package.json'Thought让我查看项目配置和相关源代码文件。package.jsonsrc\\s"
+      }
+    ]
+  }
+}

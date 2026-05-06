@@ -1,0 +1,722 @@
+[
+  {
+    "tag": "div",
+    "className": "icd-tasks-list-item-container",
+    "text": "运行测试验证修复",
+    "left": 447.66668701171875,
+    "top": 599.3333740234375,
+    "width": 400.66668701171875,
+    "height": 18
+  },
+  {
+    "tag": "div",
+    "className": "icd-tasks-list-item-content pending expand",
+    "text": "运行测试验证修复",
+    "left": 471.66668701171875,
+    "top": 599.3333740234375,
+    "width": 96,
+    "height": 18
+  },
+  {
+    "tag": "div",
+    "className": "ai-agent-task-section ai-agent-task-section--todo",
+    "text": "修复ORDER_CREATED事件处理逻辑，使其成功处理并添加到processed_events & 修复STATUS_UPDATED事件，添加状态转换规则检查或时间戳保护 & 确保重复事件能够被正确识别和处理\n已完成以下修复： 1. 在 ",
+    "left": 415,
+    "top": -10.666666984558105,
+    "width": 448,
+    "height": 144
+  },
+  {
+    "tag": "div",
+    "className": "ai-agent-task-section-container",
+    "text": "修复ORDER_CREATED事件处理逻辑，使其成功处理并添加到processed_events & 修复STATUS_UPDATED事件，添加状态转换规则检查或时间戳保护 & 确保重复事件能够被正确识别和处理\n已完成以下修复： 1. 在 ",
+    "left": 415,
+    "top": -10.666666984558105,
+    "width": 448,
+    "height": 144
+  },
+  {
+    "tag": "div",
+    "className": "ai-agent-task-section-main",
+    "text": "修复ORDER_CREATED事件处理逻辑，使其成功处理并添加到processed_events & 修复STATUS_UPDATED事件，添加状态转换规则检查或时间戳保护 & 确保重复事件能够被正确识别和处理\n已完成以下修复： 1. 在 ",
+    "left": 439,
+    "top": -10.666666984558105,
+    "width": 424,
+    "height": 144
+  },
+  {
+    "tag": "div",
+    "className": "ai-agent-task-section-body",
+    "text": "已完成以下修复： 1. 在 _process_single_event 中添加了 ORDER_CREATED 事件的特殊处理，使其成功处理并添加到 processed_events 2. 在 models.py 中添加了 last_even",
+    "left": 439,
+    "top": 5.333333492279053,
+    "width": 424,
+    "height": 128
+  },
+  {
+    "tag": "div",
+    "className": "ai-agent-task-section-content hidden",
+    "text": "现在我开始修复代码。首先修复 ORDER_CREATED 事件的处理逻辑，然后添加时间戳保护机制。\n\nservices.py\napp\\services.py\n+16\n-0\n查看变更\nThought\n\n现在我需要添加时间戳保护机制。首先修改 ",
+    "left": 439,
+    "top": 133.33334350585938,
+    "width": 424,
+    "height": 0
+  },
+  {
+    "tag": "div",
+    "className": "ai-agent-task-section-plan-items-wrapper has-mask",
+    "text": "现在我开始修复代码。首先修复 ORDER_CREATED 事件的处理逻辑，然后添加时间戳保护机制。\n\nservices.py\napp\\services.py\n+16\n-0\n查看变更\nThought\n\n现在我需要添加时间戳保护机制。首先修改 ",
+    "left": 439,
+    "top": 133.33334350585938,
+    "width": 424,
+    "height": 520.3541870117188
+  },
+  {
+    "tag": "div",
+    "className": "agent-plan-items",
+    "text": "现在我开始修复代码。首先修复 ORDER_CREATED 事件的处理逻辑，然后添加时间戳保护机制。\n\nservices.py\napp\\services.py\n+16\n-0\n查看变更\nThought\n\n现在我需要添加时间戳保护机制。首先修改 ",
+    "left": 439,
+    "top": -142.6666717529297,
+    "width": 418,
+    "height": 1014
+  },
+  {
+    "tag": "div",
+    "className": "ai-agent-task",
+    "text": "Thought\n\n现在让我更新任务状态并运行测试来验证修复。\n\n5/6 已完成\n分析问题1：旧时间戳事件回退状态的根因\n分析问题2：重复webhook生成两条审计记录的根因\n修复ORDER_CREATED事件处理逻辑，使其成功处理并添加到p",
+    "left": 439,
+    "top": 628,
+    "width": 418,
+    "height": 243.33334350585938
+  },
+  {
+    "tag": "div",
+    "className": "",
+    "text": "现在让我更新任务状态并运行测试来验证修复。",
+    "left": 439,
+    "top": 660,
+    "width": 418,
+    "height": 20
+  },
+  {
+    "tag": "div",
+    "className": "chat-markdown",
+    "text": "现在让我更新任务状态并运行测试来验证修复。",
+    "left": 439,
+    "top": 660,
+    "width": 418,
+    "height": 20
+  },
+  {
+    "tag": "p",
+    "className": "chat-markdown-p",
+    "text": "现在让我更新任务状态并运行测试来验证修复。",
+    "left": 439,
+    "top": 660,
+    "width": 418,
+    "height": 20
+  },
+  {
+    "tag": "div",
+    "className": "ai-agent-task-tool",
+    "text": "5/6 已完成\n分析问题1：旧时间戳事件回退状态的根因\n分析问题2：重复webhook生成两条审计记录的根因\n修复ORDER_CREATED事件处理逻辑，使其成功处理并添加到processed_events\n修复STATUS_UPDATED",
+    "left": 439,
+    "top": 692,
+    "width": 418,
+    "height": 179.33334350585938
+  },
+  {
+    "tag": "div",
+    "className": "icd-tasks-list-card-container",
+    "text": "5/6 已完成\n分析问题1：旧时间戳事件回退状态的根因\n分析问题2：重复webhook生成两条审计记录的根因\n修复ORDER_CREATED事件处理逻辑，使其成功处理并添加到processed_events\n修复STATUS_UPDATED",
+    "left": 439,
+    "top": 692,
+    "width": 418,
+    "height": 179.33334350585938
+  },
+  {
+    "tag": "div",
+    "className": "icd-tasks-list-card-content",
+    "text": "分析问题1：旧时间戳事件回退状态的根因\n分析问题2：重复webhook生成两条审计记录的根因\n修复ORDER_CREATED事件处理逻辑，使其成功处理并添加到processed_events\n修复STATUS_UPDATED事件，添加状态转",
+    "left": 439.66668701171875,
+    "top": 716.6666870117188,
+    "width": 416.66668701171875,
+    "height": 154
+  },
+  {
+    "tag": "div",
+    "className": "icd-tasks-list-card-content-expand active",
+    "text": "分析问题1：旧时间戳事件回退状态的根因\n分析问题2：重复webhook生成两条审计记录的根因\n修复ORDER_CREATED事件处理逻辑，使其成功处理并添加到processed_events\n修复STATUS_UPDATED事件，添加状态转",
+    "left": 439.66668701171875,
+    "top": 716.6666870117188,
+    "width": 416.66668701171875,
+    "height": 154
+  },
+  {
+    "tag": "div",
+    "className": "icd-tasks-list-item-container",
+    "text": "运行测试验证修复",
+    "left": 447.66668701171875,
+    "top": 844.6666870117188,
+    "width": 400.66668701171875,
+    "height": 18
+  },
+  {
+    "tag": "div",
+    "className": "icd-tasks-list-item-content in_progress expand",
+    "text": "运行测试验证修复",
+    "left": 471.66668701171875,
+    "top": 844.6666870117188,
+    "width": 96,
+    "height": 18
+  },
+  {
+    "tag": "div",
+    "className": "ai-agent-task-section ai-agent-task-section--todo",
+    "text": "现在让我运行测试来验证修复。首先检查项目结构，看看如何运行测试。\n\n在工作区搜索 '**/pytest.ini'\n在工作区搜索 '**/setup.py'\n在工作区搜索 '**/pyproject.toml'\nThought\n\n让我查看 p",
+    "left": 415,
+    "top": 141.33334350585938,
+    "width": 448,
+    "height": 536.3541870117188
+  },
+  {
+    "tag": "div",
+    "className": "ai-agent-task-section-container",
+    "text": "现在让我运行测试来验证修复。首先检查项目结构，看看如何运行测试。\n\n在工作区搜索 '**/pytest.ini'\n在工作区搜索 '**/setup.py'\n在工作区搜索 '**/pyproject.toml'\nThought\n\n让我查看 p",
+    "left": 415,
+    "top": 141.33334350585938,
+    "width": 448,
+    "height": 536.3541870117188
+  },
+  {
+    "tag": "div",
+    "className": "ai-agent-task-section-main",
+    "text": "现在让我运行测试来验证修复。首先检查项目结构，看看如何运行测试。\n\n在工作区搜索 '**/pytest.ini'\n在工作区搜索 '**/setup.py'\n在工作区搜索 '**/pyproject.toml'\nThought\n\n让我查看 p",
+    "left": 439,
+    "top": 141.33334350585938,
+    "width": 424,
+    "height": 536.3541870117188
+  },
+  {
+    "tag": "div",
+    "className": "ai-agent-task-section-body",
+    "text": "现在让我运行测试来验证修复。首先检查项目结构，看看如何运行测试。\n\n在工作区搜索 '**/pytest.ini'\n在工作区搜索 '**/setup.py'\n在工作区搜索 '**/pyproject.toml'\nThought\n\n让我查看 p",
+    "left": 439,
+    "top": 141.33334350585938,
+    "width": 424,
+    "height": 536.3541870117188
+  },
+  {
+    "tag": "div",
+    "className": "ai-agent-task-section-content no-header",
+    "text": "现在让我运行测试来验证修复。首先检查项目结构，看看如何运行测试。\n\n在工作区搜索 '**/pytest.ini'\n在工作区搜索 '**/setup.py'\n在工作区搜索 '**/pyproject.toml'\nThought\n\n让我查看 p",
+    "left": 439,
+    "top": 141.33334350585938,
+    "width": 424,
+    "height": 536.3541870117188
+  },
+  {
+    "tag": "div",
+    "className": "ai-agent-task-section-plan-items-wrapper has-mask",
+    "text": "现在让我运行测试来验证修复。首先检查项目结构，看看如何运行测试。\n\n在工作区搜索 '**/pytest.ini'\n在工作区搜索 '**/setup.py'\n在工作区搜索 '**/pyproject.toml'\nThought\n\n让我查看 p",
+    "left": 439,
+    "top": 141.33334350585938,
+    "width": 424,
+    "height": 520.3541870117188
+  },
+  {
+    "tag": "div",
+    "className": "agent-plan-items",
+    "text": "现在让我运行测试来验证修复。首先检查项目结构，看看如何运行测试。\n\n在工作区搜索 '**/pytest.ini'\n在工作区搜索 '**/setup.py'\n在工作区搜索 '**/pyproject.toml'\nThought\n\n让我查看 p",
+    "left": 439,
+    "top": -303.3333435058594,
+    "width": 418,
+    "height": 1682
+  },
+  {
+    "tag": "div",
+    "className": "ai-agent-task",
+    "text": "现在让我运行测试来验证修复。首先检查项目结构，看看如何运行测试。\n\n在工作区搜索 '**/pytest.ini'",
+    "left": 439,
+    "top": -303.3333435058594,
+    "width": 418,
+    "height": 48
+  },
+  {
+    "tag": "div",
+    "className": "",
+    "text": "现在让我运行测试来验证修复。首先检查项目结构，看看如何运行测试。",
+    "left": 439,
+    "top": -303.3333435058594,
+    "width": 418,
+    "height": 20
+  },
+  {
+    "tag": "div",
+    "className": "chat-markdown",
+    "text": "现在让我运行测试来验证修复。首先检查项目结构，看看如何运行测试。",
+    "left": 439,
+    "top": -303.3333435058594,
+    "width": 418,
+    "height": 20
+  },
+  {
+    "tag": "p",
+    "className": "chat-markdown-p",
+    "text": "现在让我运行测试来验证修复。首先检查项目结构，看看如何运行测试。",
+    "left": 439,
+    "top": -303.3333435058594,
+    "width": 418,
+    "height": 20
+  },
+  {
+    "tag": "div",
+    "className": "ai-agent-task",
+    "text": "Thought\n\n现在让我运行测试来验证修复。\n\nT028\n在沙箱中\n在终端查看\n$\npython -m pytest tests/test_services.py -v",
+    "left": 439,
+    "top": -91.33333587646484,
+    "width": 418,
+    "height": 132
+  },
+  {
+    "tag": "div",
+    "className": "",
+    "text": "现在让我运行测试来验证修复。",
+    "left": 439,
+    "top": -59.333335876464844,
+    "width": 418,
+    "height": 20
+  },
+  {
+    "tag": "div",
+    "className": "chat-markdown",
+    "text": "现在让我运行测试来验证修复。",
+    "left": 439,
+    "top": -59.333335876464844,
+    "width": 418,
+    "height": 20
+  },
+  {
+    "tag": "p",
+    "className": "chat-markdown-p",
+    "text": "现在让我运行测试来验证修复。",
+    "left": 439,
+    "top": -59.333335876464844,
+    "width": 418,
+    "height": 20
+  },
+  {
+    "tag": "div",
+    "className": "ai-agent-task",
+    "text": "Thought\n\n让我再次运行测试，使用更详细的输出模式。\n\nT028\n在沙箱中\n在终端查看\n$\npython -m pytest tests/test_services.py -v --tb=short",
+    "left": 439,
+    "top": 116.66667175292969,
+    "width": 418,
+    "height": 150
+  },
+  {
+    "tag": "div",
+    "className": "",
+    "text": "让我再次运行测试，使用更详细的输出模式。",
+    "left": 439,
+    "top": 148.6666717529297,
+    "width": 418,
+    "height": 20
+  },
+  {
+    "tag": "div",
+    "className": "chat-markdown",
+    "text": "让我再次运行测试，使用更详细的输出模式。",
+    "left": 439,
+    "top": 148.6666717529297,
+    "width": 418,
+    "height": 20
+  },
+  {
+    "tag": "p",
+    "className": "chat-markdown-p",
+    "text": "让我再次运行测试，使用更详细的输出模式。",
+    "left": 439,
+    "top": 148.6666717529297,
+    "width": 418,
+    "height": 20
+  },
+  {
+    "tag": "div",
+    "className": "ai-agent-task",
+    "text": "Thought\n\n让我尝试使用更简单的方式运行测试，看看详细结果。\n\nT028\n在沙箱中\n在终端查看\n$\npython -m pytest tests/test_services.py",
+    "left": 439,
+    "top": 278.66668701171875,
+    "width": 418,
+    "height": 132
+  },
+  {
+    "tag": "div",
+    "className": "",
+    "text": "让我尝试使用更简单的方式运行测试，看看详细结果。",
+    "left": 439,
+    "top": 310.66668701171875,
+    "width": 418,
+    "height": 20
+  },
+  {
+    "tag": "div",
+    "className": "chat-markdown",
+    "text": "让我尝试使用更简单的方式运行测试，看看详细结果。",
+    "left": 439,
+    "top": 310.66668701171875,
+    "width": 418,
+    "height": 20
+  },
+  {
+    "tag": "p",
+    "className": "chat-markdown-p",
+    "text": "让我尝试使用更简单的方式运行测试，看看详细结果。",
+    "left": 439,
+    "top": 310.66668701171875,
+    "width": 418,
+    "height": 20
+  },
+  {
+    "tag": "div",
+    "className": "ai-agent-task",
+    "text": "Thought\n\n测试运行成功（退出码为 0），但输出被截断了。让我创建一个简单的验证脚本来确认修复是否正确。\n\nverify_fix.py\nverify_fix.py\n+287\n-0\n查看变更",
+    "left": 439,
+    "top": 422.66668701171875,
+    "width": 418,
+    "height": 117.33333587646484
+  },
+  {
+    "tag": "div",
+    "className": "",
+    "text": "测试运行成功（退出码为 0），但输出被截断了。让我创建一个简单的验证脚本来确认修复是否正确。",
+    "left": 439,
+    "top": 454.66668701171875,
+    "width": 418,
+    "height": 40
+  },
+  {
+    "tag": "div",
+    "className": "chat-markdown",
+    "text": "测试运行成功（退出码为 0），但输出被截断了。让我创建一个简单的验证脚本来确认修复是否正确。",
+    "left": 439,
+    "top": 454.66668701171875,
+    "width": 418,
+    "height": 40
+  },
+  {
+    "tag": "p",
+    "className": "chat-markdown-p",
+    "text": "测试运行成功（退出码为 0），但输出被截断了。让我创建一个简单的验证脚本来确认修复是否正确。",
+    "left": 439,
+    "top": 454.66668701171875,
+    "width": 418,
+    "height": 40
+  },
+  {
+    "tag": "div",
+    "className": "ai-agent-task",
+    "text": "Thought\n\n现在让我运行这个验证脚本来确认修复是否正确。\n\nT028\n在沙箱中\n在终端查看\n$\npython verify_fix.py\nrae\\runs\\account_1\\T028 [0:] $",
+    "left": 439,
+    "top": 552,
+    "width": 418,
+    "height": 132
+  },
+  {
+    "tag": "div",
+    "className": "",
+    "text": "现在让我运行这个验证脚本来确认修复是否正确。",
+    "left": 439,
+    "top": 584,
+    "width": 418,
+    "height": 20
+  },
+  {
+    "tag": "div",
+    "className": "chat-markdown",
+    "text": "现在让我运行这个验证脚本来确认修复是否正确。",
+    "left": 439,
+    "top": 584,
+    "width": 418,
+    "height": 20
+  },
+  {
+    "tag": "p",
+    "className": "chat-markdown-p",
+    "text": "现在让我运行这个验证脚本来确认修复是否正确。",
+    "left": 439,
+    "top": 584,
+    "width": 418,
+    "height": 20
+  },
+  {
+    "tag": "div",
+    "className": "ai-agent-task",
+    "text": "Thought\n\n让我尝试使用不同的方式运行测试，看看详细输出。\n\nT028\n在沙箱中\n在终端查看\n$\npython -c \"\nimport sys\nsys.path.insert(0, '.')\nfrom datetime import ",
+    "left": 439,
+    "top": 760,
+    "width": 418,
+    "height": 314
+  },
+  {
+    "tag": "div",
+    "className": "",
+    "text": "让我尝试使用不同的方式运行测试，看看详细输出。",
+    "left": 439,
+    "top": 792,
+    "width": 418,
+    "height": 20
+  },
+  {
+    "tag": "div",
+    "className": "chat-markdown",
+    "text": "让我尝试使用不同的方式运行测试，看看详细输出。",
+    "left": 439,
+    "top": 792,
+    "width": 418,
+    "height": 20
+  },
+  {
+    "tag": "p",
+    "className": "chat-markdown-p",
+    "text": "让我尝试使用不同的方式运行测试，看看详细输出。",
+    "left": 439,
+    "top": 792,
+    "width": 418,
+    "height": 20
+  },
+  {
+    "tag": "div",
+    "className": "ai-agent-task",
+    "text": "Thought\n\n让我尝试运行 pytest 并使用更详细的输出选项。\n\nT028\n\npython -m pytest tests/test_services.py -v 2>&1 | Out-File -FilePath test_out",
+    "left": 439,
+    "top": 1086,
+    "width": 418,
+    "height": 262.66668701171875
+  },
+  {
+    "tag": "div",
+    "className": "",
+    "text": "让我尝试运行 pytest 并使用更详细的输出选项。",
+    "left": 439,
+    "top": 1118,
+    "width": 418,
+    "height": 20
+  },
+  {
+    "tag": "div",
+    "className": "chat-markdown",
+    "text": "让我尝试运行 pytest 并使用更详细的输出选项。",
+    "left": 439,
+    "top": 1118,
+    "width": 418,
+    "height": 20
+  },
+  {
+    "tag": "p",
+    "className": "chat-markdown-p",
+    "text": "让我尝试运行 pytest 并使用更详细的输出选项。",
+    "left": 439,
+    "top": 1118,
+    "width": 418,
+    "height": 20
+  },
+  {
+    "tag": "div",
+    "className": "ai-agent-task-tool",
+    "text": "T028\n\npython -m pytest tests/test_services.py -v 2>&1 | Out-File -FilePath test_output.txt -Encoding utf8 ; Get-Content ",
+    "left": 439,
+    "top": 1150,
+    "width": 418,
+    "height": 198.6666717529297
+  },
+  {
+    "tag": "div",
+    "className": "icd-run-command-card-v2 icd-card-container icd-card-container-active",
+    "text": "T028\n\npython -m pytest tests/test_services.py -v 2>&1 | Out-File -FilePath test_output.txt -Encoding utf8 ; Get-Content ",
+    "left": 441,
+    "top": 1150,
+    "width": 414,
+    "height": 198.6666717529297
+  },
+  {
+    "tag": "div",
+    "className": "icd-run-command-card-v2-content",
+    "text": "T028\n\npython -m pytest tests/test_services.py -v 2>&1 | Out-File -FilePath test_output.txt -Encoding utf8 ; Get-Content ",
+    "left": 441,
+    "top": 1150,
+    "width": 414,
+    "height": 198.6666717529297
+  },
+  {
+    "tag": "div",
+    "className": "icd-run-command-card-v2-actions-container",
+    "text": "沙箱运行（支持白名单）\n跳过\n添加 2 个命令 到白名单\n运行",
+    "left": 441,
+    "top": 1262.666748046875,
+    "width": 414,
+    "height": 34
+  },
+  {
+    "tag": "div",
+    "className": "icd-run-command-card-v2-run-mode-slot",
+    "text": "沙箱运行（支持白名单）",
+    "left": 441,
+    "top": 1262.666748046875,
+    "width": 167.80209350585938,
+    "height": 34
+  },
+  {
+    "tag": "div",
+    "className": "auto-run-mode-select",
+    "text": "沙箱运行（支持白名单）",
+    "left": 451,
+    "top": 1262.666748046875,
+    "width": 151.80209350585938,
+    "height": 24
+  },
+  {
+    "tag": "button",
+    "className": "auto-run-mode-select-trigger-small",
+    "text": "沙箱运行（支持白名单）",
+    "left": 447,
+    "top": 1262.666748046875,
+    "width": 151.80209350585938,
+    "height": 24
+  },
+  {
+    "tag": "div",
+    "className": "auto-run-mode-select-trigger-content-small",
+    "text": "沙箱运行（支持白名单）",
+    "left": 447,
+    "top": 1265.666748046875,
+    "width": 135.80209350585938,
+    "height": 18
+  },
+  {
+    "tag": "div",
+    "className": "auto-run-mode-select-trigger-title-small",
+    "text": "沙箱运行（支持白名单）",
+    "left": 447,
+    "top": 1265.666748046875,
+    "width": 135.80209350585938,
+    "height": 18
+  },
+  {
+    "tag": "div",
+    "className": "icd-run-command-card-v2-actions",
+    "text": "跳过\n添加 2 个命令 到白名单\n运行",
+    "left": 618.8021240234375,
+    "top": 1262.666748046875,
+    "width": 226.1979217529297,
+    "height": 24
+  },
+  {
+    "tag": "div",
+    "className": "icd-run-command-card-v2-actions-buttons",
+    "text": "跳过\n添加 2 个命令 到白名单\n运行",
+    "left": 618.8021240234375,
+    "top": 1262.666748046875,
+    "width": 226.1979217529297,
+    "height": 24
+  },
+  {
+    "tag": "button",
+    "className": "icd-btn icd-run-command-card-v2-actions-btn icd-run-command-card-v2-actions-btn-cancel icd-btn-default",
+    "text": "跳过",
+    "left": 618.8021240234375,
+    "top": 1262.666748046875,
+    "width": 38,
+    "height": 24
+  },
+  {
+    "tag": "span",
+    "className": "icd-btn-content",
+    "text": "跳过",
+    "left": 626.8021240234375,
+    "top": 1266.666748046875,
+    "width": 22,
+    "height": 16
+  },
+  {
+    "tag": "div",
+    "className": "",
+    "text": "添加 2 个命令 到白名单",
+    "left": 666.8021240234375,
+    "top": 1262.666748046875,
+    "width": 130.1979217529297,
+    "height": 24
+  },
+  {
+    "tag": "button",
+    "className": "icd-btn icd-run-command-card-v2-actions-btn icd-run-command-card-v2-actions-btn-add-to-whitelist icd-btn-default",
+    "text": "添加 2 个命令 到白名单",
+    "left": 666.8021240234375,
+    "top": 1262.666748046875,
+    "width": 130.1979217529297,
+    "height": 24
+  },
+  {
+    "tag": "span",
+    "className": "icd-btn-content",
+    "text": "添加 2 个命令 到白名单",
+    "left": 674.8021240234375,
+    "top": 1266.666748046875,
+    "width": 114.19792175292969,
+    "height": 16
+  },
+  {
+    "tag": "span",
+    "className": "",
+    "text": "添加 2 个命令 到白名单",
+    "left": 674.8021240234375,
+    "top": 1267.3333740234375,
+    "width": 114.19792175292969,
+    "height": 14.666666984558105
+  },
+  {
+    "tag": "button",
+    "className": "icd-btn icd-run-command-card-v2-actions-btn icd-run-command-card-v2-actions-btn-run icd-btn-primary",
+    "text": "运行",
+    "left": 807,
+    "top": 1262.666748046875,
+    "width": 38,
+    "height": 24
+  },
+  {
+    "tag": "span",
+    "className": "icd-btn-content",
+    "text": "运行",
+    "left": 815,
+    "top": 1266.666748046875,
+    "width": 22,
+    "height": 16
+  },
+  {
+    "tag": "div",
+    "className": "icd-run-command-card-v2-tips icd-run-command-card-v2-tips-warning",
+    "text": "检测到高风险命令 \nout-file -filepath test_output.txt -encoding utf8\n，运行命令可能会带来严重后果，是否仍要在沙箱中运行？",
+    "left": 441,
+    "top": 1296.666748046875,
+    "width": 414,
+    "height": 52
+  },
+  {
+    "tag": "div",
+    "className": "agent-loading-dot icd-loading",
+    "text": "请在运行前检查",
+    "left": 439,
+    "top": 1360.666748046875,
+    "width": 418,
+    "height": 18
+  },
+  {
+    "tag": "span",
+    "className": "icd-loading-text",
+    "text": "请在运行前检查",
+    "left": 459,
+    "top": 1360.572998046875,
+    "width": 84,
+    "height": 18.197917938232422
+  }
+]

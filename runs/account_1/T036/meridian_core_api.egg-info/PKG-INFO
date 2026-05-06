@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: meridian-core-api
+Version: 0.1.0
+Requires-Dist: fastapi
+Requires-Dist: sqlalchemy
+Requires-Dist: pydantic
+Requires-Dist: pytest
+Requires-Dist: celery
+Requires-Dist: redis
+Requires-Dist: python-multipart
+Requires-Dist: structlog

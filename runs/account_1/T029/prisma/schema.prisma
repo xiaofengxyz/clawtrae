@@ -1,3 +1,78 @@
-datasource db { provider = "postgresql"; url = env("DATABASE_URL") }
-                    generator client { provider = "prisma-client-js" }
-                    model Progress { id String @id @default(cuid()) userId String lessonId String completedAt DateTime? }
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Carrier {
+  id        String     @id @default(cuid())
+  email     String     @unique
+  name      String
+  createdAt DateTime   @default(now())
+  updatedAt DateTime   @updatedAt
+  members   TeamMember[]
+  disputes  Dispute[]
+  currentTeamId String?
+  currentTeam Team?  @relation("CarrierCurrentTeam", fields: [currentTeamId], references: [id])
+}
+
+model Team {
+  id        String     @id @default(cuid())
+  name      String
+  createdAt DateTime   @default(now())
+  updatedAt DateTime   @updatedAt
+  members   TeamMember[]
+  bills     Bill[]
+  carriers  Carrier[] @relation("CarrierCurrentTeam")
+}
+
+model TeamMember {
+  id        String     @id @default(cuid())
+  carrierId String
+  teamId    String
+  role      String     @default("member")
+  joinedAt  DateTime   @default(now())
+  carrier   Carrier    @relation(fields: [carrierId], references: [id])
+  team      Team       @relation(fields: [teamId], references: [id])
+  @@unique([carrierId, teamId])
+}
+
+model Bill {
+  id          String     @id @default(cuid())
+  teamId      String
+  billNumber  String
+  amount      Decimal
+  status      String     @default("pending")
+  dueDate     DateTime
+  createdAt   DateTime   @default(now())
+  updatedAt   DateTime   @updatedAt
+  team        Team       @relation(fields: [teamId], references: [id])
+  disputes    Dispute[]
+}
+
+model Dispute {
+  id           String     @id @default(cuid())
+  billId       String
+  carrierId    String
+  teamId       String
+  reason       String
+  status       String     @default("draft")
+  createdAt    DateTime   @default(now())
+  updatedAt    DateTime   @updatedAt
+  bill         Bill       @relation(fields: [billId], references: [id])
+  carrier      Carrier    @relation(fields: [carrierId], references: [id])
+  attachments  Attachment[]
+}
+
+model Attachment {
+  id           String     @id @default(cuid())
+  disputeId    String
+  fileName     String
+  fileUrl      String
+  fileSize     Int
+  uploadedAt   DateTime   @default(now())
+  dispute      Dispute    @relation(fields: [disputeId], references: [id])
+}

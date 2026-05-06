@@ -1,0 +1,121 @@
+=== 测试 1: 手机号脱敏 ===
+输入: 我的手机号是13812345678
+输出: 我的手机号是138****5678
+✅ 期望: 我的手机号是138****5678
+输入: 13812345678
+输出: 138****5678
+✅ 期望: 138****5678
+输入: 电话:13987654321,请联系
+输出: 电话:139****4321,请联系
+✅ 期望: 电话:139****4321,请联系
+输入: 多个号码:13800001111和13999992222
+输出: 多个号码:138****1111和139****2222
+✅ 期望: 多个号码:138****1111和139****2222
+手机号脱敏测试: ✅ 全部通过
+
+=== 测试 2: 邮箱脱敏 ===
+输入: 邮箱是test@example.com
+输出: 邮箱是tes****@example.com
+✅ 期望: 邮箱是tes****@example.com
+输入: 邮箱:user.name@domain.co.uk
+输出: 邮箱:use****@domain.co.uk
+✅ 期望: 邮箱:use****@domain.co.uk
+输入: 联系:zhangsan123@test.org
+输出: 联系:zha****@test.org
+✅ 期望: 联系:zha****@test.org
+邮箱脱敏测试: ✅ 全部通过
+
+=== 测试 3: tracking_id 不被误伤 ===
+输入: tracking_123456789012
+输出: tracking_123456789012
+✅ 期望: tracking_123456789012
+输入: tracking_13812345678
+输出: tracking_13812345678
+✅ 期望: tracking_13812345678
+输入: user_13812345678
+输出: user_13812345678
+✅ 期望: user_13812345678
+输入: track_123456789012
+输出: track_123456789012
+✅ 期望: track_123456789012
+tracking_id 测试: ✅ 全部通过
+
+=== 测试 4: 嵌套 JSON 脱敏 ===
+输入 JSON:
+{
+  "user": {
+    "name": "张三",
+    "phone": "13812345678",
+    "email": "zhangsan@test.com",
+    "tracking_id": "track_123456789012",
+    "contacts": [
+      {
+        "name": "李四",
+        "phone": "13987654321",
+        "email": "lisi@example.org"
+      },
+      {
+        "name": "王五",
+        "phone": "15011112222",
+        "email": "wangwu@mail.net"
+      }
+    ]
+  }
+}
+
+输出 JSON:
+{
+  "user": {
+    "name": "张三",
+    "phone": "138****5678",
+    "email": "zha****@test.com",
+    "tracking_id": "track_123456789012",
+    "contacts": [
+      {
+        "name": "李四",
+        "phone": "139****4321",
+        "email": "lis****@example.org"
+      },
+      {
+        "name": "王五",
+        "phone": "150****2222",
+        "email": "wan****@mail.net"
+      }
+    ]
+  }
+}
+
+验证嵌套 JSON 脱敏结果:
+  - user.phone: ✅
+  - user.email: ✅
+  - user.tracking_id: ✅
+  - user.contacts[0].phone: ✅
+  - user.contacts[0].email: ✅
+  - user.contacts[1].phone: ✅
+  - user.contacts[1].email: ✅
+嵌套 JSON 测试: ✅ 全部通过
+
+=== 测试 5: 文件不存在时的退出码 ===
+尝试处理不存在的文件: non_existent_file_12345.json
+命令退出码: 1
+错误信息: 错误: 文件 non_existent_file_12345.json 不存在
+退出码测试: ✅ 通过 (退出码为 1)
+
+=== 测试 6: 失败不覆盖原文件 ===
+原文件内容: {"phone": "13812345678", "email": "test@example.com"}
+尝试写入到不存在的目录: /mnt/c/Users/bibao/AppData/Local/Temp/nonexistent_dir_12345/output.json
+命令退出码: 1
+处理后文件内容: {"phone": "13812345678", "email": "test@example.com"}
+失败不覆盖测试: ✅ 通过
+
+============================================================
+测试汇总
+============================================================
+1. 手机号脱敏:          ✅ 通过
+2. 邮箱脱敏:            ✅ 通过
+3. tracking_id 不被误伤: ✅ 通过
+4. 嵌套 JSON 脱敏:      ✅ 通过
+5. 文件不存在退出码:    ✅ 通过
+6. 失败不覆盖原文件:    ✅ 通过
+============================================================
+所有测试通过！

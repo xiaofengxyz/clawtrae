@@ -1,0 +1,394 @@
+{
+  "ok": false,
+  "sessionId": "",
+  "clipboardPreview": "",
+  "copyAttempt": null,
+  "target": {
+    "title": "AuditDiffViewer.test.tsx - T035 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "inspectedTargetCount": 4,
+    "browser": "Chrome/142.0.7444.235"
+  },
+  "sessionIdSource": "",
+  "domScan": {
+    "sessionIds": [],
+    "sourceCount": 0,
+    "sources": []
+  },
+  "busyScan": {
+    "isBusy": true,
+    "topTaskCard": {
+      "text": "审计日志 Diff 测试 进行中 04:12",
+      "rect": {
+        "left": 12,
+        "top": 130.33334350585938,
+        "right": 387,
+        "bottom": 191.66667938232422,
+        "width": 375,
+        "height": 61.333335876464844,
+        "x": 199.5,
+        "y": 161.0000114440918
+      }
+    },
+    "busyTerms": [
+      "进行中"
+    ],
+    "incompletePlans": [
+      "0/5 已完成",
+      "1/5 已完成"
+    ],
+    "preview": "iffViewer.test.tsx App.tsx src components AuditDiffViewer.test.tsx 正在生成代码... 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 beforeEach(() => { vi.clearAllMocks(); }); describe(\"字段级 diff 显示\", () => { it(\"应该正确显示变更字段和新旧值\", async () => { vi.mocked(auditApi.getAuditLogById).mockResolvedValueOnce(mockAuditLog); render(<AuditDiffViewer logId=\"log-123\" onClose={() => {}} />, { wrapper: createWrapper(), }); await waitFor(() => { expect(screen.getByText(\"name\")).toBeInTheDocument(); expect(screen.getByText(\"details\")).toBeInTheDocument(); expect(screen.getByText(\"status\")).toBeInTheDocument(); }); expect(screen.getByText(\"旧名称\")).toBeInThe 资源管理器 文件 node_modules src api audit.ts client.ts components AuditDiffViewer.test.tsx AuditDiffViewer.tsx AuditLogList.tsx EmptyState.tsx state test setup.ts types audit.ts App.tsx package-lock.json package.json README.md vite.config.ts 大纲 时间线 Cue-Pro 暂无编辑建议，请先进行编码操作… 已处理 0/0 个变更点 Claude Code Codex 11 0 DISK 99% CUE TypeScript JSX UTF-8 空格: 4 行 60，列 48"
+  },
+  "screenshotPath": "D:\\workplace\\openclaw-trae\\out\\trae_marking\\session_probe_diagnostics\\T035_r3_watch_2.png",
+  "error": null,
+  "diagnostics": {
+    "title": "AuditDiffViewer.test.tsx - T035 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "contentCount": 3,
+    "composerTop": 725.3333740234375,
+    "labelCount": 0,
+    "candidateCount": 339,
+    "candidates": [
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 167,
+          "right": 463.66668701171875,
+          "bottom": 183,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 175
+        },
+        "contentText": "SOLO Coder思考过程让我先查看当前的 AuditDiffViewer.tsx 文件内容，以及项目结构，了解已有的代码和测试框架。src\\components\\AuditDiffViewer.tsxT035在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我继续查看项"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 191,
+          "right": 463.66668701171875,
+          "bottom": 207,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 199
+        },
+        "contentText": "让我先查看当前的 AuditDiffViewer.tsx 文件内容，以及项目结构，了解已有的代码和测试框架。src\\components\\AuditDiffViewer.tsxT035在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我继续查看项目的其他相关文件，了解项目结"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 191,
+          "right": 463.66668701171875,
+          "bottom": 207,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 199
+        },
+        "contentText": "让我先查看当前的 AuditDiffViewer.tsx 文件内容，以及项目结构，了解已有的代码和测试框架。src\\components\\AuditDiffViewer.tsxT035在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我继续查看项目的其他相关文件，了解项目结"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 191,
+          "right": 463.66668701171875,
+          "bottom": 207,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 199
+        },
+        "contentText": "SOLO Coder思考过程让我先查看当前的 AuditDiffViewer.tsx 文件内容，以及项目结构，了解已有的代码和测试框架。src\\components\\AuditDiffViewer.tsxT035在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我继续查看项"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 215,
+          "right": 463.66668701171875,
+          "bottom": 231,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 223
+        },
+        "contentText": "SOLO Coder思考过程让我先查看当前的 AuditDiffViewer.tsx 文件内容，以及项目结构，了解已有的代码和测试框架。src\\components\\AuditDiffViewer.tsxT035在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我继续查看项"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 239,
+          "right": 463.66668701171875,
+          "bottom": 255,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 247
+        },
+        "contentText": "SOLO Coder思考过程让我先查看当前的 AuditDiffViewer.tsx 文件内容，以及项目结构，了解已有的代码和测试框架。src\\components\\AuditDiffViewer.tsxT035在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我继续查看项"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-icon active",
+        "text": "icd-tasks-list-icon active",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 261,
+          "right": 463.66668701171875,
+          "bottom": 277,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 269
+        },
+        "contentText": "SOLO Coder思考过程让我先查看当前的 AuditDiffViewer.tsx 文件内容，以及项目结构，了解已有的代码和测试框架。src\\components\\AuditDiffViewer.tsxT035在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我继续查看项"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 263,
+          "right": 463.66668701171875,
+          "bottom": 279,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 271
+        },
+        "contentText": "SOLO Coder思考过程让我先查看当前的 AuditDiffViewer.tsx 文件内容，以及项目结构，了解已有的代码和测试框架。src\\components\\AuditDiffViewer.tsxT035在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我继续查看项"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 287,
+          "right": 463.66668701171875,
+          "bottom": 303,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 295
+        },
+        "contentText": "SOLO Coder思考过程让我先查看当前的 AuditDiffViewer.tsx 文件内容，以及项目结构，了解已有的代码和测试框架。src\\components\\AuditDiffViewer.tsxT035在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我继续查看项"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 311,
+          "right": 463.66668701171875,
+          "bottom": 327,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 319
+        },
+        "contentText": "SOLO Coder思考过程让我先查看当前的 AuditDiffViewer.tsx 文件内容，以及项目结构，了解已有的代码和测试框架。src\\components\\AuditDiffViewer.tsxT035在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我继续查看项"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 335,
+          "right": 463.66668701171875,
+          "bottom": 351,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 343
+        },
+        "contentText": "SOLO Coder思考过程让我先查看当前的 AuditDiffViewer.tsx 文件内容，以及项目结构，了解已有的代码和测试框架。src\\components\\AuditDiffViewer.tsxT035在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我继续查看项"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-icon active",
+        "text": "icd-tasks-list-icon active",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 340.3333435058594,
+          "right": 463.66668701171875,
+          "bottom": 356.3333435058594,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 348.3333435058594
+        },
+        "contentText": "SOLO Coder思考过程让我先查看当前的 AuditDiffViewer.tsx 文件内容，以及项目结构，了解已有的代码和测试框架。src\\components\\AuditDiffViewer.tsxT035在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我继续查看项"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 359,
+          "right": 463.66668701171875,
+          "bottom": 375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 367
+        },
+        "contentText": "SOLO Coder思考过程让我先查看当前的 AuditDiffViewer.tsx 文件内容，以及项目结构，了解已有的代码和测试框架。src\\components\\AuditDiffViewer.tsxT035在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我继续查看项"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 366.3333435058594,
+          "right": 463.66668701171875,
+          "bottom": 382.3333435058594,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 374.3333435058594
+        },
+        "contentText": "SOLO Coder思考过程让我先查看当前的 AuditDiffViewer.tsx 文件内容，以及项目结构，了解已有的代码和测试框架。src\\components\\AuditDiffViewer.tsxT035在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我继续查看项"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 383,
+          "right": 463.66668701171875,
+          "bottom": 399,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 391
+        },
+        "contentText": "SOLO Coder思考过程让我先查看当前的 AuditDiffViewer.tsx 文件内容，以及项目结构，了解已有的代码和测试框架。src\\components\\AuditDiffViewer.tsxT035在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我继续查看项"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 390.3333435058594,
+          "right": 463.66668701171875,
+          "bottom": 406.3333435058594,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 398.3333435058594
+        },
+        "contentText": "SOLO Coder思考过程让我先查看当前的 AuditDiffViewer.tsx 文件内容，以及项目结构，了解已有的代码和测试框架。src\\components\\AuditDiffViewer.tsxT035在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我继续查看项"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 414.3333435058594,
+          "right": 463.66668701171875,
+          "bottom": 430.3333435058594,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 422.3333435058594
+        },
+        "contentText": "SOLO Coder思考过程让我先查看当前的 AuditDiffViewer.tsx 文件内容，以及项目结构，了解已有的代码和测试框架。src\\components\\AuditDiffViewer.tsxT035在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我继续查看项"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 438.3333435058594,
+          "right": 463.66668701171875,
+          "bottom": 454.3333435058594,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 446.3333435058594
+        },
+        "contentText": "SOLO Coder思考过程让我先查看当前的 AuditDiffViewer.tsx 文件内容，以及项目结构，了解已有的代码和测试框架。src\\components\\AuditDiffViewer.tsxT035在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我继续查看项"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 462.3333435058594,
+          "right": 463.66668701171875,
+          "bottom": 478.3333435058594,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 470.3333435058594
+        },
+        "contentText": "SOLO Coder思考过程让我先查看当前的 AuditDiffViewer.tsx 文件内容，以及项目结构，了解已有的代码和测试框架。src\\components\\AuditDiffViewer.tsxT035在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我继续查看项"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 439,
+          "top": 622.6666870117188,
+          "right": 459,
+          "bottom": 642.6666870117188,
+          "width": 20,
+          "height": 20,
+          "x": 449,
+          "y": 632.6666870117188
+        },
+        "contentText": "SOLO Coder思考过程让我先查看当前的 AuditDiffViewer.tsx 文件内容，以及项目结构，了解已有的代码和测试框架。src\\components\\AuditDiffViewer.tsxT035在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我继续查看项"
+      }
+    ]
+  }
+}

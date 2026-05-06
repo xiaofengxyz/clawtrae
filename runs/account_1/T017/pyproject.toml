@@ -1,3 +1,30 @@
 [project]
 name = "trae-seed-api"
 version = "0.1.0"
+description = "风控规则服务 - 实时数据模块（含离线环境能力边界处理）"
+requires-python = ">=3.9"
+dependencies = [
+    "fastapi>=0.100.0",
+    "uvicorn[standard]>=0.23.0",
+    "sqlalchemy>=2.0.0",
+    "pydantic>=2.0.0",
+    "pydantic-settings>=2.0.0",
+    "celery>=5.3.0",
+    "redis>=4.5.0",
+    "python-multipart>=0.0.6",
+    "httpx>=0.24.0",
+    "tenacity>=8.2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-asyncio>=0.21.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["app"]

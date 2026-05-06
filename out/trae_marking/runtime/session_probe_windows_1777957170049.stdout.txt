@@ -1,0 +1,397 @@
+{
+  "ok": false,
+  "sessionId": "",
+  "clipboardPreview": "",
+  "copyAttempt": null,
+  "target": {
+    "title": "BatchActions.tsx - T019 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "inspectedTargetCount": 4,
+    "browser": "Chrome/142.0.7444.235"
+  },
+  "sessionIdSource": "",
+  "domScan": {
+    "sessionIds": [],
+    "sourceCount": 0,
+    "sources": []
+  },
+  "busyScan": {
+    "isBusy": true,
+    "topTaskCard": {
+      "text": "补齐工程化验收：乐观更新回滚与失败提示 进行中 12:53",
+      "rect": {
+        "left": 12,
+        "top": 131,
+        "right": 387,
+        "bottom": 193,
+        "width": 375,
+        "height": 62,
+        "x": 199.5,
+        "y": 162
+      }
+    },
+    "busyTerms": [
+      "进行中"
+    ],
+    "incompletePlans": [
+      "0/8 已完成",
+      "1/8 已完成",
+      "3/8 已完成",
+      "4/8 已完成",
+      "6/8 已完成"
+    ],
+    "preview": "ed} 条记录出错`, setBatchResult(errorResult); message: error instanceof Error ? error.message : '批量操作失败', setBatchResult(null); applyBatchUpdate(selectedItems, rule.action.targetStatus, result); setBatchResult(result); type: 'error', message: `规则执行失败: ${result.failed} 条记录出错`, setBatchResult(errorResult); message: error instanceof Error ? error.message : '规则执行失败', onClick={() => setShowStatusSelector(!showStatusSelector)} {(['resolved', 'ignored', 'processing', 'pending'] as ProcessingStatus[]).map((status) => ( onClick={() => setShowRuleSelector(!showRuleSelector)} 资源管理器 文件 src api client.ts components AttachmentPreview.tsx BatchActions.tsx DifferenceGroups.tsx EmptyState.tsx Toast.tsx state useDashboardStore.ts test-utils index.ts testData.ts types index.ts App.tsx main.tsx index.html package-lock.json package.json README.md tsconfig.json tsconfig.node.json vite.config.ts api src 大纲 时间线 Cue-Pro 暂无编辑建议，请先进行编码操作… 已处理 0/0 个变更点 Claude Code Codex 19 0 CUE TypeScript JSX CRLF UTF-8 空格: 4 行 1，列 1"
+  },
+  "screenshotPath": "D:\\workplace\\openclaw-trae\\out\\trae_marking\\session_probe_diagnostics\\account_1_T019_round_3_monitor_3.png",
+  "error": null,
+  "diagnostics": {
+    "title": "BatchActions.tsx - T019 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "contentCount": 3,
+    "composerTop": 664,
+    "labelCount": 0,
+    "candidateCount": 549,
+    "candidates": [
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 505,
+          "right": 464,
+          "bottom": 521,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 513
+        },
+        "contentText": "SOLO Coder思考过程让我先探索项目结构，了解现有配置和测试情况。T019src\\components\\BatchActions.tsxThought让我继续读取项目的关键配置文件，了解当前的项目结构和依赖。package.jsonsrc\\state\\useDashboardStore.tssrc\\types\\i"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 448,
+          "top": 507,
+          "right": 464,
+          "bottom": 523,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 515
+        },
+        "contentText": "SOLO Coder思考过程让我先探索项目结构，了解现有配置和测试情况。T019src\\components\\BatchActions.tsxThought让我继续读取项目的关键配置文件，了解当前的项目结构和依赖。package.jsonsrc\\state\\useDashboardStore.tssrc\\types\\i"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 448,
+          "top": 510,
+          "right": 464,
+          "bottom": 526,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 518
+        },
+        "contentText": "SOLO Coder思考过程让我先探索项目结构，了解现有配置和测试情况。T019src\\components\\BatchActions.tsxThought让我继续读取项目的关键配置文件，了解当前的项目结构和依赖。package.jsonsrc\\state\\useDashboardStore.tssrc\\types\\i"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 529,
+          "right": 464,
+          "bottom": 545,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 537
+        },
+        "contentText": "SOLO Coder思考过程让我先探索项目结构，了解现有配置和测试情况。T019src\\components\\BatchActions.tsxThought让我继续读取项目的关键配置文件，了解当前的项目结构和依赖。package.jsonsrc\\state\\useDashboardStore.tssrc\\types\\i"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 531,
+          "right": 464,
+          "bottom": 547,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 539
+        },
+        "contentText": "SOLO Coder思考过程让我先探索项目结构，了解现有配置和测试情况。T019src\\components\\BatchActions.tsxThought让我继续读取项目的关键配置文件，了解当前的项目结构和依赖。package.jsonsrc\\state\\useDashboardStore.tssrc\\types\\i"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 534,
+          "right": 464,
+          "bottom": 550,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 542
+        },
+        "contentText": "SOLO Coder思考过程让我先探索项目结构，了解现有配置和测试情况。T019src\\components\\BatchActions.tsxThought让我继续读取项目的关键配置文件，了解当前的项目结构和依赖。package.jsonsrc\\state\\useDashboardStore.tssrc\\types\\i"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-icon active",
+        "text": "icd-tasks-list-icon active",
+        "rect": {
+          "left": 448,
+          "top": 540,
+          "right": 464,
+          "bottom": 556,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 548
+        },
+        "contentText": "SOLO Coder思考过程让我先探索项目结构，了解现有配置和测试情况。T019src\\components\\BatchActions.tsxThought让我继续读取项目的关键配置文件，了解当前的项目结构和依赖。package.jsonsrc\\state\\useDashboardStore.tssrc\\types\\i"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 544,
+          "right": 464,
+          "bottom": 560,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 552
+        },
+        "contentText": "SOLO Coder思考过程让我先探索项目结构，了解现有配置和测试情况。T019src\\components\\BatchActions.tsxThought让我继续读取项目的关键配置文件，了解当前的项目结构和依赖。package.jsonsrc\\state\\useDashboardStore.tssrc\\types\\i"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 555,
+          "right": 464,
+          "bottom": 571,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 563
+        },
+        "contentText": "SOLO Coder思考过程让我先探索项目结构，了解现有配置和测试情况。T019src\\components\\BatchActions.tsxThought让我继续读取项目的关键配置文件，了解当前的项目结构和依赖。package.jsonsrc\\state\\useDashboardStore.tssrc\\types\\i"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 558,
+          "right": 464,
+          "bottom": 574,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 566
+        },
+        "contentText": "SOLO Coder思考过程让我先探索项目结构，了解现有配置和测试情况。T019src\\components\\BatchActions.tsxThought让我继续读取项目的关键配置文件，了解当前的项目结构和依赖。package.jsonsrc\\state\\useDashboardStore.tssrc\\types\\i"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 568,
+          "right": 464,
+          "bottom": 584,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 576
+        },
+        "contentText": "SOLO Coder思考过程让我先探索项目结构，了解现有配置和测试情况。T019src\\components\\BatchActions.tsxThought让我继续读取项目的关键配置文件，了解当前的项目结构和依赖。package.jsonsrc\\state\\useDashboardStore.tssrc\\types\\i"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 579,
+          "right": 464,
+          "bottom": 595,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 587
+        },
+        "contentText": "SOLO Coder思考过程让我先探索项目结构，了解现有配置和测试情况。T019src\\components\\BatchActions.tsxThought让我继续读取项目的关键配置文件，了解当前的项目结构和依赖。package.jsonsrc\\state\\useDashboardStore.tssrc\\types\\i"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 582,
+          "right": 464,
+          "bottom": 598,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 590
+        },
+        "contentText": "SOLO Coder思考过程让我先探索项目结构，了解现有配置和测试情况。T019src\\components\\BatchActions.tsxThought让我继续读取项目的关键配置文件，了解当前的项目结构和依赖。package.jsonsrc\\state\\useDashboardStore.tssrc\\types\\i"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 592,
+          "right": 464,
+          "bottom": 608,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 600
+        },
+        "contentText": "SOLO Coder思考过程让我先探索项目结构，了解现有配置和测试情况。T019src\\components\\BatchActions.tsxThought让我继续读取项目的关键配置文件，了解当前的项目结构和依赖。package.jsonsrc\\state\\useDashboardStore.tssrc\\types\\i"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 603,
+          "right": 464,
+          "bottom": 619,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 611
+        },
+        "contentText": "SOLO Coder思考过程让我先探索项目结构，了解现有配置和测试情况。T019src\\components\\BatchActions.tsxThought让我继续读取项目的关键配置文件，了解当前的项目结构和依赖。package.jsonsrc\\state\\useDashboardStore.tssrc\\types\\i"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 606,
+          "right": 464,
+          "bottom": 622,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 614
+        },
+        "contentText": "SOLO Coder思考过程让我先探索项目结构，了解现有配置和测试情况。T019src\\components\\BatchActions.tsxThought让我继续读取项目的关键配置文件，了解当前的项目结构和依赖。package.jsonsrc\\state\\useDashboardStore.tssrc\\types\\i"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 616,
+          "right": 464,
+          "bottom": 632,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 624
+        },
+        "contentText": "SOLO Coder思考过程让我先探索项目结构，了解现有配置和测试情况。T019src\\components\\BatchActions.tsxThought让我继续读取项目的关键配置文件，了解当前的项目结构和依赖。package.jsonsrc\\state\\useDashboardStore.tssrc\\types\\i"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 627,
+          "right": 464,
+          "bottom": 643,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 635
+        },
+        "contentText": "SOLO Coder思考过程让我先探索项目结构，了解现有配置和测试情况。T019src\\components\\BatchActions.tsxThought让我继续读取项目的关键配置文件，了解当前的项目结构和依赖。package.jsonsrc\\state\\useDashboardStore.tssrc\\types\\i"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 640,
+          "right": 464,
+          "bottom": 656,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 648
+        },
+        "contentText": "SOLO Coder思考过程让我先探索项目结构，了解现有配置和测试情况。T019src\\components\\BatchActions.tsxThought让我继续读取项目的关键配置文件，了解当前的项目结构和依赖。package.jsonsrc\\state\\useDashboardStore.tssrc\\types\\i"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 651,
+          "right": 464,
+          "bottom": 667,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 659
+        },
+        "contentText": "SOLO Coder思考过程让我先探索项目结构，了解现有配置和测试情况。T019src\\components\\BatchActions.tsxThought让我继续读取项目的关键配置文件，了解当前的项目结构和依赖。package.jsonsrc\\state\\useDashboardStore.tssrc\\types\\i"
+      }
+    ]
+  }
+}

@@ -1,0 +1,398 @@
+{
+  "ok": false,
+  "sessionId": "",
+  "clipboardPreview": "",
+  "copyAttempt": null,
+  "target": {
+    "title": "TEST_SUMMARY.md (Preview) - T042 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "inspectedTargetCount": 5,
+    "browser": "Chrome/142.0.7444.235"
+  },
+  "sessionIdSource": "",
+  "domScan": {
+    "sessionIds": [],
+    "sourceCount": 0,
+    "sources": []
+  },
+  "busyScan": {
+    "isBusy": true,
+    "topTaskCard": {
+      "text": "补齐任务测试 进行中 07:37",
+      "rect": {
+        "left": 12,
+        "top": 130.33334350585938,
+        "right": 387,
+        "bottom": 191.66667938232422,
+        "width": 375,
+        "height": 61.333335876464844,
+        "x": 199.5,
+        "y": 161.0000114440918
+      }
+    },
+    "busyTerms": [
+      "进行中",
+      "思考中"
+    ],
+    "incompletePlans": [
+      "0/5 已完成",
+      "1/5 已完成",
+      "2/5 已完成",
+      "3/5 已完成",
+      "4/5 已完成"
+    ],
+    "preview": ") 任务不存在 (404) 任务未完成 (400) 5. `src/components/export-center.test.tsx 测试内容 ✅ 组件渲染 显示导出中心标题 显示加载状态 显示空任务列表 ✅ 交互功能 选择导出类型 点击创建导出 创建成功/失败提示 ✅ 任务展示 完成任务显示下载按钮 失败任务显示错误信息 配置文件 `vitest.config.ts 配置测试环境为 node (优先测试核心逻辑) 配置别名 @ 指向 ./src 全局变量启用 `package.json 更新 添加 test 和 test:watch 脚本 添加测试依赖 vitest @vitest/ui @testing-library/react @testing-library/jest-dom jsdom @vitejs/plugin-react vite 使用方法 bash 1 2 3 4 5 6 7 8 # 安装依赖 npm install # 运行测试 npm test # 监听模式运行测试 npm run test:watch 测试覆盖范围 1. 导出任务状态流 ✓ 2. 超时失败处理 ✓ 3. 下载权限验证 ✓ 4. 队列 mock 测试 ✓ 5. 页面反馈交互 ✓ 资源管理器 文件 components export-center.test.tsx export-center.tsx lib __mocks__ db.ts storage.ts db.ts export-service.test.ts export-service.ts portal.ts queue-mock.test.ts queue-mock.ts simple.test.ts storage.ts .env.example package-lock.json package.json postcss.config.js README.md run-tests.js tailwind.config.ts TEST_SUMMARY.md TROUBLESHOOTING.md tsconfig.json components src 大纲 时间线 Cue-Pro 暂无编辑建议，请先进行编码操作… 已处理 0/0 个变更点 Claude Code Codex 24 0 DISK 99% CUE"
+  },
+  "screenshotPath": "D:\\workplace\\openclaw-trae\\out\\trae_marking\\session_probe_diagnostics\\T042_r4_poll_resume_4.png",
+  "error": null,
+  "diagnostics": {
+    "title": "TEST_SUMMARY.md (Preview) - T042 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "contentCount": 3,
+    "composerTop": 142,
+    "labelCount": 0,
+    "candidateCount": 183,
+    "candidates": [
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "ai-agent-task-section-indicator__icon completed",
+        "text": "ai-agent-task-section-indicator__icon completed",
+        "rect": {
+          "left": 415,
+          "top": 21.33333396911621,
+          "right": 431,
+          "bottom": 37.33333396911621,
+          "width": 16,
+          "height": 16,
+          "x": 423,
+          "y": 29.33333396911621
+        },
+        "contentText": "我来帮你继续补齐测试。首先让我了解一下当前项目的结构和现有的测试框架。T042Thought让我先查看一下项目的核心代码结构和现有测试文件：package.jsonREADME.md在工作区搜索 '**/*test*.{ts,tsx,js,jsx}'src\\lib\\export-service.tssrc\\lib\\qu"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "ai-agent-task-section-indicator__icon completed",
+        "text": "ai-agent-task-section-indicator__icon completed",
+        "rect": {
+          "left": 415,
+          "top": 21.33333396911621,
+          "right": 431,
+          "bottom": 37.33333396911621,
+          "width": 16,
+          "height": 16,
+          "x": 423,
+          "y": 29.33333396911621
+        },
+        "contentText": "SOLO Coder思考过程我来帮你继续补齐测试。首先让我了解一下当前项目的结构和现有的测试框架。T042Thought让我先查看一下项目的核心代码结构和现有测试文件：package.jsonREADME.md在工作区搜索 '**/*test*.{ts,tsx,js,jsx}'src\\lib\\export-servic"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 47,
+          "right": 463.66668701171875,
+          "bottom": 63,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 55
+        },
+        "contentText": "我来帮你继续补齐测试。首先让我了解一下当前项目的结构和现有的测试框架。T042Thought让我先查看一下项目的核心代码结构和现有测试文件：package.jsonREADME.md在工作区搜索 '**/*test*.{ts,tsx,js,jsx}'src\\lib\\export-service.tssrc\\lib\\qu"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 47,
+          "right": 463.66668701171875,
+          "bottom": 63,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 55
+        },
+        "contentText": "我来帮你继续补齐测试。首先让我了解一下当前项目的结构和现有的测试框架。T042Thought让我先查看一下项目的核心代码结构和现有测试文件：package.jsonREADME.md在工作区搜索 '**/*test*.{ts,tsx,js,jsx}'src\\lib\\export-service.tssrc\\lib\\qu"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 47,
+          "right": 463.66668701171875,
+          "bottom": 63,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 55
+        },
+        "contentText": "SOLO Coder思考过程我来帮你继续补齐测试。首先让我了解一下当前项目的结构和现有的测试框架。T042Thought让我先查看一下项目的核心代码结构和现有测试文件：package.jsonREADME.md在工作区搜索 '**/*test*.{ts,tsx,js,jsx}'src\\lib\\export-servic"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "ai-agent-task-section-indicator__icon completed",
+        "text": "ai-agent-task-section-indicator__icon completed",
+        "rect": {
+          "left": 415,
+          "top": 61.333335876464844,
+          "right": 431,
+          "bottom": 77.33333587646484,
+          "width": 16,
+          "height": 16,
+          "x": 423,
+          "y": 69.33333587646484
+        },
+        "contentText": "我来帮你继续补齐测试。首先让我了解一下当前项目的结构和现有的测试框架。T042Thought让我先查看一下项目的核心代码结构和现有测试文件：package.jsonREADME.md在工作区搜索 '**/*test*.{ts,tsx,js,jsx}'src\\lib\\export-service.tssrc\\lib\\qu"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "ai-agent-task-section-indicator__icon completed",
+        "text": "ai-agent-task-section-indicator__icon completed",
+        "rect": {
+          "left": 415,
+          "top": 61.333335876464844,
+          "right": 431,
+          "bottom": 77.33333587646484,
+          "width": 16,
+          "height": 16,
+          "x": 423,
+          "y": 69.33333587646484
+        },
+        "contentText": "我来帮你继续补齐测试。首先让我了解一下当前项目的结构和现有的测试框架。T042Thought让我先查看一下项目的核心代码结构和现有测试文件：package.jsonREADME.md在工作区搜索 '**/*test*.{ts,tsx,js,jsx}'src\\lib\\export-service.tssrc\\lib\\qu"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "ai-agent-task-section-indicator__icon completed",
+        "text": "ai-agent-task-section-indicator__icon completed",
+        "rect": {
+          "left": 415,
+          "top": 61.333335876464844,
+          "right": 431,
+          "bottom": 77.33333587646484,
+          "width": 16,
+          "height": 16,
+          "x": 423,
+          "y": 69.33333587646484
+        },
+        "contentText": "SOLO Coder思考过程我来帮你继续补齐测试。首先让我了解一下当前项目的结构和现有的测试框架。T042Thought让我先查看一下项目的核心代码结构和现有测试文件：package.jsonREADME.md在工作区搜索 '**/*test*.{ts,tsx,js,jsx}'src\\lib\\export-servic"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 71,
+          "right": 463.66668701171875,
+          "bottom": 87,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 79
+        },
+        "contentText": "我来帮你继续补齐测试。首先让我了解一下当前项目的结构和现有的测试框架。T042Thought让我先查看一下项目的核心代码结构和现有测试文件：package.jsonREADME.md在工作区搜索 '**/*test*.{ts,tsx,js,jsx}'src\\lib\\export-service.tssrc\\lib\\qu"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 71,
+          "right": 463.66668701171875,
+          "bottom": 87,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 79
+        },
+        "contentText": "我来帮你继续补齐测试。首先让我了解一下当前项目的结构和现有的测试框架。T042Thought让我先查看一下项目的核心代码结构和现有测试文件：package.jsonREADME.md在工作区搜索 '**/*test*.{ts,tsx,js,jsx}'src\\lib\\export-service.tssrc\\lib\\qu"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 71,
+          "right": 463.66668701171875,
+          "bottom": 87,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 79
+        },
+        "contentText": "SOLO Coder思考过程我来帮你继续补齐测试。首先让我了解一下当前项目的结构和现有的测试框架。T042Thought让我先查看一下项目的核心代码结构和现有测试文件：package.jsonREADME.md在工作区搜索 '**/*test*.{ts,tsx,js,jsx}'src\\lib\\export-servic"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 95,
+          "right": 463.66668701171875,
+          "bottom": 111,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 103
+        },
+        "contentText": "我来帮你继续补齐测试。首先让我了解一下当前项目的结构和现有的测试框架。T042Thought让我先查看一下项目的核心代码结构和现有测试文件：package.jsonREADME.md在工作区搜索 '**/*test*.{ts,tsx,js,jsx}'src\\lib\\export-service.tssrc\\lib\\qu"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 95,
+          "right": 463.66668701171875,
+          "bottom": 111,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 103
+        },
+        "contentText": "我来帮你继续补齐测试。首先让我了解一下当前项目的结构和现有的测试框架。T042Thought让我先查看一下项目的核心代码结构和现有测试文件：package.jsonREADME.md在工作区搜索 '**/*test*.{ts,tsx,js,jsx}'src\\lib\\export-service.tssrc\\lib\\qu"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 95,
+          "right": 463.66668701171875,
+          "bottom": 111,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 103
+        },
+        "contentText": "SOLO Coder思考过程我来帮你继续补齐测试。首先让我了解一下当前项目的结构和现有的测试框架。T042Thought让我先查看一下项目的核心代码结构和现有测试文件：package.jsonREADME.md在工作区搜索 '**/*test*.{ts,tsx,js,jsx}'src\\lib\\export-servic"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "ai-agent-task-section-indicator__icon completed",
+        "text": "ai-agent-task-section-indicator__icon completed",
+        "rect": {
+          "left": 415,
+          "top": 101.33333587646484,
+          "right": 431,
+          "bottom": 117.33333587646484,
+          "width": 16,
+          "height": 16,
+          "x": 423,
+          "y": 109.33333587646484
+        },
+        "contentText": "我来帮你继续补齐测试。首先让我了解一下当前项目的结构和现有的测试框架。T042Thought让我先查看一下项目的核心代码结构和现有测试文件：package.jsonREADME.md在工作区搜索 '**/*test*.{ts,tsx,js,jsx}'src\\lib\\export-service.tssrc\\lib\\qu"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "ai-agent-task-section-indicator__icon completed",
+        "text": "ai-agent-task-section-indicator__icon completed",
+        "rect": {
+          "left": 415,
+          "top": 101.33333587646484,
+          "right": 431,
+          "bottom": 117.33333587646484,
+          "width": 16,
+          "height": 16,
+          "x": 423,
+          "y": 109.33333587646484
+        },
+        "contentText": "我来帮你继续补齐测试。首先让我了解一下当前项目的结构和现有的测试框架。T042Thought让我先查看一下项目的核心代码结构和现有测试文件：package.jsonREADME.md在工作区搜索 '**/*test*.{ts,tsx,js,jsx}'src\\lib\\export-service.tssrc\\lib\\qu"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "ai-agent-task-section-indicator__icon completed",
+        "text": "ai-agent-task-section-indicator__icon completed",
+        "rect": {
+          "left": 415,
+          "top": 101.33333587646484,
+          "right": 431,
+          "bottom": 117.33333587646484,
+          "width": 16,
+          "height": 16,
+          "x": 423,
+          "y": 109.33333587646484
+        },
+        "contentText": "SOLO Coder思考过程我来帮你继续补齐测试。首先让我了解一下当前项目的结构和现有的测试框架。T042Thought让我先查看一下项目的核心代码结构和现有测试文件：package.jsonREADME.md在工作区搜索 '**/*test*.{ts,tsx,js,jsx}'src\\lib\\export-servic"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 119,
+          "right": 463.66668701171875,
+          "bottom": 135,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 127
+        },
+        "contentText": "我来帮你继续补齐测试。首先让我了解一下当前项目的结构和现有的测试框架。T042Thought让我先查看一下项目的核心代码结构和现有测试文件：package.jsonREADME.md在工作区搜索 '**/*test*.{ts,tsx,js,jsx}'src\\lib\\export-service.tssrc\\lib\\qu"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 119,
+          "right": 463.66668701171875,
+          "bottom": 135,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 127
+        },
+        "contentText": "我来帮你继续补齐测试。首先让我了解一下当前项目的结构和现有的测试框架。T042Thought让我先查看一下项目的核心代码结构和现有测试文件：package.jsonREADME.md在工作区搜索 '**/*test*.{ts,tsx,js,jsx}'src\\lib\\export-service.tssrc\\lib\\qu"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 119,
+          "right": 463.66668701171875,
+          "bottom": 135,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 127
+        },
+        "contentText": "SOLO Coder思考过程我来帮你继续补齐测试。首先让我了解一下当前项目的结构和现有的测试框架。T042Thought让我先查看一下项目的核心代码结构和现有测试文件：package.jsonREADME.md在工作区搜索 '**/*test*.{ts,tsx,js,jsx}'src\\lib\\export-servic"
+      }
+    ]
+  }
+}

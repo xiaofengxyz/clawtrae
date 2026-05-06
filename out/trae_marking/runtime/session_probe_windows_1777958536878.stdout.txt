@@ -1,0 +1,389 @@
+{
+  "ok": false,
+  "sessionId": "",
+  "clipboardPreview": "",
+  "copyAttempt": null,
+  "target": {
+    "title": "quizResult.server.test.ts - T020 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "inspectedTargetCount": 4,
+    "browser": "Chrome/142.0.7444.235"
+  },
+  "sessionIdSource": "",
+  "domScan": {
+    "sessionIds": [],
+    "sourceCount": 0,
+    "sources": []
+  },
+  "busyScan": {
+    "isBusy": false,
+    "topTaskCard": {
+      "text": "修复课程进度与测验并发问题 任务完成 13:06",
+      "rect": {
+        "left": 12,
+        "top": 201,
+        "right": 387,
+        "bottom": 263,
+        "width": 375,
+        "height": 62,
+        "x": 199.5,
+        "y": 232
+      }
+    },
+    "busyTerms": [],
+    "incompletePlans": [],
+    "preview": " 34 35 import { describe, it, expect, vi, beforeEach } from \"vitest\"; import { PrismaClient } from \"@prisma/client\"; vi.mock(\"@prisma/client\", () => { const mockPrisma = { quizResult: { findUnique: vi.fn(), findMany: vi.fn(), upsert: vi.fn(), }, }; return { PrismaClient: vi.fn(() => mockPrisma) }; }); const prisma = new PrismaClient(); describe(\"quizResult.server\", () => { beforeEach(() => { vi.clearAllMocks(); }); describe(\"submitQuizResult\", () => { it(\"首次提交应该设置 attemptCount 为 1\", async () => { const { submitQuizResult } = await import(\"./quizResult.server\"); const mockResult = { id: \"1\", quizId: \"quiz-1\", userId: \"user-1\", score: 80, totalPoints: 100, attemptCount: 1, isPassed: true, submittedAt: new Date(), }; 资源管理器 文件 app models progress.server.test.ts progress.server.ts quizResult.server.test.ts quizResult.server.ts routes prisma schema.prisma package.json README.md 大纲 时间线 Cue-Pro 暂无编辑建议，请先进行编码操作… 已处理 0/0 个变更点 Claude Code Codex 5 0 DISK 99% CUE TypeScript CRLF UTF-8 空格: 4 行 1，列 1"
+  },
+  "screenshotPath": "D:\\workplace\\openclaw-trae\\out\\trae_marking\\session_probe_diagnostics\\account_1_T020_round_2_after_stop_1.png",
+  "error": null,
+  "diagnostics": {
+    "title": "quizResult.server.test.ts - T020 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "contentCount": 3,
+    "composerTop": 724,
+    "labelCount": 0,
+    "candidateCount": 189,
+    "candidates": [
+      {
+        "score": 19,
+        "tag": "svg",
+        "className": "",
+        "text": "",
+        "rect": {
+          "left": 417.5,
+          "top": 475.5,
+          "right": 430.5,
+          "bottom": 488.5,
+          "width": 13,
+          "height": 13,
+          "x": 424,
+          "y": 482
+        },
+        "contentText": "我来分析这两个问题。首先让我查看相关代码以了解问题的根因。app\\models\\quizResult.server.test.ts在工作区搜索 '**/*quizResult*.ts'在工作区搜索 '**/*progress*.ts'Thought让我查看实际的实现代码：app\\models\\quizResult.se"
+      },
+      {
+        "score": 19,
+        "tag": "svg",
+        "className": "",
+        "text": "",
+        "rect": {
+          "left": 417.5,
+          "top": 475.5,
+          "right": 430.5,
+          "bottom": 488.5,
+          "width": 13,
+          "height": 13,
+          "x": 424,
+          "y": 482
+        },
+        "contentText": "我来分析这两个问题。首先让我查看相关代码以了解问题的根因。app\\models\\quizResult.server.test.ts在工作区搜索 '**/*quizResult*.ts'在工作区搜索 '**/*progress*.ts'Thought让我查看实际的实现代码：app\\models\\quizResult.se"
+      },
+      {
+        "score": 19,
+        "tag": "svg",
+        "className": "",
+        "text": "",
+        "rect": {
+          "left": 417.5,
+          "top": 475.5,
+          "right": 430.5,
+          "bottom": 488.5,
+          "width": 13,
+          "height": 13,
+          "x": 424,
+          "y": 482
+        },
+        "contentText": "SOLO Coder思考过程我来分析这两个问题。首先让我查看相关代码以了解问题的根因。app\\models\\quizResult.server.test.ts在工作区搜索 '**/*quizResult*.ts'在工作区搜索 '**/*progress*.ts'Thought让我查看实际的实现代码：app\\models"
+      },
+      {
+        "score": 19,
+        "tag": "span",
+        "className": "icon-wrapper",
+        "text": "icon-wrapper",
+        "rect": {
+          "left": 415,
+          "top": 690,
+          "right": 431,
+          "bottom": 706,
+          "width": 16,
+          "height": 16,
+          "x": 423,
+          "y": 698
+        },
+        "contentText": "我来分析这两个问题。首先让我查看相关代码以了解问题的根因。app\\models\\quizResult.server.test.ts在工作区搜索 '**/*quizResult*.ts'在工作区搜索 '**/*progress*.ts'Thought让我查看实际的实现代码：app\\models\\quizResult.se"
+      },
+      {
+        "score": 19,
+        "tag": "span",
+        "className": "icon-wrapper",
+        "text": "icon-wrapper",
+        "rect": {
+          "left": 415,
+          "top": 690,
+          "right": 431,
+          "bottom": 706,
+          "width": 16,
+          "height": 16,
+          "x": 423,
+          "y": 698
+        },
+        "contentText": "我来分析这两个问题。首先让我查看相关代码以了解问题的根因。app\\models\\quizResult.server.test.ts在工作区搜索 '**/*quizResult*.ts'在工作区搜索 '**/*progress*.ts'Thought让我查看实际的实现代码：app\\models\\quizResult.se"
+      },
+      {
+        "score": 22,
+        "tag": "svg",
+        "className": "",
+        "text": "",
+        "rect": {
+          "left": 415,
+          "top": 690,
+          "right": 431,
+          "bottom": 706,
+          "width": 16,
+          "height": 16,
+          "x": 423,
+          "y": 698
+        },
+        "contentText": "SOLO Coder思考过程我来分析这两个问题。首先让我查看相关代码以了解问题的根因。app\\models\\quizResult.server.test.ts在工作区搜索 '**/*quizResult*.ts'在工作区搜索 '**/*progress*.ts'Thought让我查看实际的实现代码：app\\models"
+      },
+      {
+        "score": 22,
+        "tag": "button",
+        "className": "icd-btn feedback-like  icd-btn-default icd-btn-small icd-btn-icon-only",
+        "text": "赞 icd-btn feedback-like icd-btn-default icd-btn-small icd-btn-icon-only",
+        "rect": {
+          "left": 770,
+          "top": 688,
+          "right": 790,
+          "bottom": 708,
+          "width": 20,
+          "height": 20,
+          "x": 780,
+          "y": 698
+        },
+        "contentText": "SOLO Coder思考过程我来分析这两个问题。首先让我查看相关代码以了解问题的根因。app\\models\\quizResult.server.test.ts在工作区搜索 '**/*quizResult*.ts'在工作区搜索 '**/*progress*.ts'Thought让我查看实际的实现代码：app\\models"
+      },
+      {
+        "score": 22,
+        "tag": "button",
+        "className": "icd-btn feedback-unlike  icd-btn-default icd-btn-small icd-btn-icon-only",
+        "text": "踩 icd-btn feedback-unlike icd-btn-default icd-btn-small icd-btn-icon-only",
+        "rect": {
+          "left": 794,
+          "top": 688,
+          "right": 814,
+          "bottom": 708,
+          "width": 20,
+          "height": 20,
+          "x": 804,
+          "y": 698
+        },
+        "contentText": "SOLO Coder思考过程我来分析这两个问题。首先让我查看相关代码以了解问题的根因。app\\models\\quizResult.server.test.ts在工作区搜索 '**/*quizResult*.ts'在工作区搜索 '**/*progress*.ts'Thought让我查看实际的实现代码：app\\models"
+      },
+      {
+        "score": 22,
+        "tag": "button",
+        "className": "icd-btn copy-all icd-btn-default icd-btn-small icd-btn-icon-only",
+        "text": "复制全部 icd-btn copy-all icd-btn-default icd-btn-small icd-btn-icon-only",
+        "rect": {
+          "left": 818,
+          "top": 688,
+          "right": 838,
+          "bottom": 708,
+          "width": 20,
+          "height": 20,
+          "x": 828,
+          "y": 698
+        },
+        "contentText": "SOLO Coder思考过程我来分析这两个问题。首先让我查看相关代码以了解问题的根因。app\\models\\quizResult.server.test.ts在工作区搜索 '**/*quizResult*.ts'在工作区搜索 '**/*progress*.ts'Thought让我查看实际的实现代码：app\\models"
+      },
+      {
+        "score": 22,
+        "tag": "button",
+        "className": "icd-btn retry icd-btn-default icd-btn-small icd-btn-icon-only",
+        "text": "重试 icd-btn retry icd-btn-default icd-btn-small icd-btn-icon-only",
+        "rect": {
+          "left": 842,
+          "top": 688,
+          "right": 862,
+          "bottom": 708,
+          "width": 20,
+          "height": 20,
+          "x": 852,
+          "y": 698
+        },
+        "contentText": "SOLO Coder思考过程我来分析这两个问题。首先让我查看相关代码以了解问题的根因。app\\models\\quizResult.server.test.ts在工作区搜索 '**/*quizResult*.ts'在工作区搜索 '**/*progress*.ts'Thought让我查看实际的实现代码：app\\models"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 192,
+          "right": 435,
+          "bottom": 212,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 202
+        },
+        "contentText": "我来分析这两个问题。首先让我查看相关代码以了解问题的根因。app\\models\\quizResult.server.test.ts在工作区搜索 '**/*quizResult*.ts'在工作区搜索 '**/*progress*.ts'Thought让我查看实际的实现代码：app\\models\\quizResult.se"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 192,
+          "right": 435,
+          "bottom": 212,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 202
+        },
+        "contentText": "我来分析这两个问题。首先让我查看相关代码以了解问题的根因。app\\models\\quizResult.server.test.ts在工作区搜索 '**/*quizResult*.ts'在工作区搜索 '**/*progress*.ts'Thought让我查看实际的实现代码：app\\models\\quizResult.se"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 192,
+          "right": 435,
+          "bottom": 212,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 202
+        },
+        "contentText": "SOLO Coder思考过程我来分析这两个问题。首先让我查看相关代码以了解问题的根因。app\\models\\quizResult.server.test.ts在工作区搜索 '**/*quizResult*.ts'在工作区搜索 '**/*progress*.ts'Thought让我查看实际的实现代码：app\\models"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 224,
+          "right": 435,
+          "bottom": 244,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 234
+        },
+        "contentText": "我来分析这两个问题。首先让我查看相关代码以了解问题的根因。app\\models\\quizResult.server.test.ts在工作区搜索 '**/*quizResult*.ts'在工作区搜索 '**/*progress*.ts'Thought让我查看实际的实现代码：app\\models\\quizResult.se"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 224,
+          "right": 435,
+          "bottom": 244,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 234
+        },
+        "contentText": "我来分析这两个问题。首先让我查看相关代码以了解问题的根因。app\\models\\quizResult.server.test.ts在工作区搜索 '**/*quizResult*.ts'在工作区搜索 '**/*progress*.ts'Thought让我查看实际的实现代码：app\\models\\quizResult.se"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 224,
+          "right": 435,
+          "bottom": 244,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 234
+        },
+        "contentText": "SOLO Coder思考过程我来分析这两个问题。首先让我查看相关代码以了解问题的根因。app\\models\\quizResult.server.test.ts在工作区搜索 '**/*quizResult*.ts'在工作区搜索 '**/*progress*.ts'Thought让我查看实际的实现代码：app\\models"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 440,
+          "right": 435,
+          "bottom": 460,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 450
+        },
+        "contentText": "我来分析这两个问题。首先让我查看相关代码以了解问题的根因。app\\models\\quizResult.server.test.ts在工作区搜索 '**/*quizResult*.ts'在工作区搜索 '**/*progress*.ts'Thought让我查看实际的实现代码：app\\models\\quizResult.se"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 440,
+          "right": 435,
+          "bottom": 460,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 450
+        },
+        "contentText": "我来分析这两个问题。首先让我查看相关代码以了解问题的根因。app\\models\\quizResult.server.test.ts在工作区搜索 '**/*quizResult*.ts'在工作区搜索 '**/*progress*.ts'Thought让我查看实际的实现代码：app\\models\\quizResult.se"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 440,
+          "right": 435,
+          "bottom": 460,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 450
+        },
+        "contentText": "SOLO Coder思考过程我来分析这两个问题。首先让我查看相关代码以了解问题的根因。app\\models\\quizResult.server.test.ts在工作区搜索 '**/*quizResult*.ts'在工作区搜索 '**/*progress*.ts'Thought让我查看实际的实现代码：app\\models"
+      },
+      {
+        "score": 27,
+        "tag": "span",
+        "className": "icon-wrapper",
+        "text": "icon-wrapper",
+        "rect": {
+          "left": 415,
+          "top": 690,
+          "right": 431,
+          "bottom": 706,
+          "width": 16,
+          "height": 16,
+          "x": 423,
+          "y": 698
+        },
+        "contentText": "SOLO Coder思考过程我来分析这两个问题。首先让我查看相关代码以了解问题的根因。app\\models\\quizResult.server.test.ts在工作区搜索 '**/*quizResult*.ts'在工作区搜索 '**/*progress*.ts'Thought让我查看实际的实现代码：app\\models"
+      }
+    ]
+  }
+}

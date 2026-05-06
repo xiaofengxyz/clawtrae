@@ -1,0 +1,396 @@
+{
+  "ok": false,
+  "sessionId": "",
+  "clipboardPreview": "",
+  "copyAttempt": null,
+  "target": {
+    "title": "escalation-actions.ts - T032 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "inspectedTargetCount": 4,
+    "browser": "Chrome/142.0.7444.235"
+  },
+  "sessionIdSource": "",
+  "domScan": {
+    "sessionIds": [],
+    "sourceCount": 0,
+    "sources": []
+  },
+  "busyScan": {
+    "isBusy": true,
+    "topTaskCard": {
+      "text": "重构工单SLA实现 进行中 03:22",
+      "rect": {
+        "left": 12,
+        "top": 130.33334350585938,
+        "right": 387,
+        "bottom": 191.66667938232422,
+        "width": 375,
+        "height": 61.333335876464844,
+        "x": 199.5,
+        "y": 161.0000114440918
+      }
+    },
+    "busyTerms": [
+      "进行中",
+      "思考中"
+    ],
+    "incompletePlans": [
+      "0/5 已完成",
+      "1/5 已完成",
+      "2/5 已完成"
+    ],
+    "preview": "terface CurrentUser { id: string; role: UserRole; teamId: string; } function canManageEscalations(role: UserRole): boolean { return role === \"ADMIN\" || role === \"PARTNER\"; } if (!canManageEscalations(user.role)) { throw new Error(\"无权访问升级规则\"); if (!canManageEscalations(user.role)) { throw new Error(\"无权创建升级规则\"); if (!canManageEscalations(user.role)) { throw new Error(\"无权更新升级规则\"); if (!canManageEscalations(user.role)) { throw new Error(\"无权删除升级规则\"); if (!canManageEscalations(user.role)) { throw new Error(\"无权访问升级审计\"); 资源管理器 文件 page.tsx escalation-rules page.tsx tickets [id] page.tsx page.tsx page.tsx components AddInternalNoteForm.tsx AddReplyForm.tsx SlaCountdown.tsx lib escalation-actions.ts portal.ts ticket-actions.ts tickets.ts next-env.d.ts next.config.js package-lock.json package.json README.md tsconfig.json tsconfig.tsbuildinfo vitest.config.ts escalation-rules app src 大纲 时间线 Cue-Pro 暂无编辑建议，请先进行编码操作… 已处理 0/0 个变更点 Claude Code Codex 66 0 DISK 99% CUE TypeScript CRLF UTF-8 空格: 4 行 1，列 1"
+  },
+  "screenshotPath": "D:\\workplace\\openclaw-trae\\out\\trae_marking\\session_probe_diagnostics\\T032_r5_watch_6.png",
+  "error": null,
+  "diagnostics": {
+    "title": "escalation-actions.ts - T032 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "contentCount": 3,
+    "composerTop": 725.3333740234375,
+    "labelCount": 0,
+    "candidateCount": 384,
+    "candidates": [
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 379.66668701171875,
+          "right": 463.66668701171875,
+          "bottom": 395.66668701171875,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 387.66668701171875
+        },
+        "contentText": "让我先探索一下当前代码库的结构，找到 SLA 相关的代码文件。T032Thought让我查看 SLA 相关的核心文件，包括 tickets.ts、ticket-actions.ts、escalation-actions.ts 和 SlaCountdown.tsx。src\\lib\\tickets.tssrc\\lib\\ti"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 379.66668701171875,
+          "right": 463.66668701171875,
+          "bottom": 395.66668701171875,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 387.66668701171875
+        },
+        "contentText": "SOLO Coder思考过程让我先探索一下当前代码库的结构，找到 SLA 相关的代码文件。T032Thought让我查看 SLA 相关的核心文件，包括 tickets.ts、ticket-actions.ts、escalation-actions.ts 和 SlaCountdown.tsx。src\\lib\\ticket"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-icon active",
+        "text": "icd-tasks-list-icon active",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 566.3333740234375,
+          "right": 463.66668701171875,
+          "bottom": 582.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 574.3333740234375
+        },
+        "contentText": "让我先探索一下当前代码库的结构，找到 SLA 相关的代码文件。T032Thought让我查看 SLA 相关的核心文件，包括 tickets.ts、ticket-actions.ts、escalation-actions.ts 和 SlaCountdown.tsx。src\\lib\\tickets.tssrc\\lib\\ti"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-icon active",
+        "text": "icd-tasks-list-icon active",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 566.3333740234375,
+          "right": 463.66668701171875,
+          "bottom": 582.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 574.3333740234375
+        },
+        "contentText": "让我先探索一下当前代码库的结构，找到 SLA 相关的代码文件。T032Thought让我查看 SLA 相关的核心文件，包括 tickets.ts、ticket-actions.ts、escalation-actions.ts 和 SlaCountdown.tsx。src\\lib\\tickets.tssrc\\lib\\ti"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-icon active",
+        "text": "icd-tasks-list-icon active",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 566.3333740234375,
+          "right": 463.66668701171875,
+          "bottom": 582.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 574.3333740234375
+        },
+        "contentText": "SOLO Coder思考过程让我先探索一下当前代码库的结构，找到 SLA 相关的代码文件。T032Thought让我查看 SLA 相关的核心文件，包括 tickets.ts、ticket-actions.ts、escalation-actions.ts 和 SlaCountdown.tsx。src\\lib\\ticket"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 592.3333740234375,
+          "right": 463.66668701171875,
+          "bottom": 608.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 600.3333740234375
+        },
+        "contentText": "让我先探索一下当前代码库的结构，找到 SLA 相关的代码文件。T032Thought让我查看 SLA 相关的核心文件，包括 tickets.ts、ticket-actions.ts、escalation-actions.ts 和 SlaCountdown.tsx。src\\lib\\tickets.tssrc\\lib\\ti"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 592.3333740234375,
+          "right": 463.66668701171875,
+          "bottom": 608.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 600.3333740234375
+        },
+        "contentText": "让我先探索一下当前代码库的结构，找到 SLA 相关的代码文件。T032Thought让我查看 SLA 相关的核心文件，包括 tickets.ts、ticket-actions.ts、escalation-actions.ts 和 SlaCountdown.tsx。src\\lib\\tickets.tssrc\\lib\\ti"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 592.3333740234375,
+          "right": 463.66668701171875,
+          "bottom": 608.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 600.3333740234375
+        },
+        "contentText": "SOLO Coder思考过程让我先探索一下当前代码库的结构，找到 SLA 相关的代码文件。T032Thought让我查看 SLA 相关的核心文件，包括 tickets.ts、ticket-actions.ts、escalation-actions.ts 和 SlaCountdown.tsx。src\\lib\\ticket"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 616.3333740234375,
+          "right": 463.66668701171875,
+          "bottom": 632.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 624.3333740234375
+        },
+        "contentText": "让我先探索一下当前代码库的结构，找到 SLA 相关的代码文件。T032Thought让我查看 SLA 相关的核心文件，包括 tickets.ts、ticket-actions.ts、escalation-actions.ts 和 SlaCountdown.tsx。src\\lib\\tickets.tssrc\\lib\\ti"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 616.3333740234375,
+          "right": 463.66668701171875,
+          "bottom": 632.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 624.3333740234375
+        },
+        "contentText": "让我先探索一下当前代码库的结构，找到 SLA 相关的代码文件。T032Thought让我查看 SLA 相关的核心文件，包括 tickets.ts、ticket-actions.ts、escalation-actions.ts 和 SlaCountdown.tsx。src\\lib\\tickets.tssrc\\lib\\ti"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 616.3333740234375,
+          "right": 463.66668701171875,
+          "bottom": 632.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 624.3333740234375
+        },
+        "contentText": "SOLO Coder思考过程让我先探索一下当前代码库的结构，找到 SLA 相关的代码文件。T032Thought让我查看 SLA 相关的核心文件，包括 tickets.ts、ticket-actions.ts、escalation-actions.ts 和 SlaCountdown.tsx。src\\lib\\ticket"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 640.3333740234375,
+          "right": 463.66668701171875,
+          "bottom": 656.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 648.3333740234375
+        },
+        "contentText": "让我先探索一下当前代码库的结构，找到 SLA 相关的代码文件。T032Thought让我查看 SLA 相关的核心文件，包括 tickets.ts、ticket-actions.ts、escalation-actions.ts 和 SlaCountdown.tsx。src\\lib\\tickets.tssrc\\lib\\ti"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 640.3333740234375,
+          "right": 463.66668701171875,
+          "bottom": 656.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 648.3333740234375
+        },
+        "contentText": "让我先探索一下当前代码库的结构，找到 SLA 相关的代码文件。T032Thought让我查看 SLA 相关的核心文件，包括 tickets.ts、ticket-actions.ts、escalation-actions.ts 和 SlaCountdown.tsx。src\\lib\\tickets.tssrc\\lib\\ti"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 640.3333740234375,
+          "right": 463.66668701171875,
+          "bottom": 656.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 648.3333740234375
+        },
+        "contentText": "SOLO Coder思考过程让我先探索一下当前代码库的结构，找到 SLA 相关的代码文件。T032Thought让我查看 SLA 相关的核心文件，包括 tickets.ts、ticket-actions.ts、escalation-actions.ts 和 SlaCountdown.tsx。src\\lib\\ticket"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 664.3333740234375,
+          "right": 463.66668701171875,
+          "bottom": 680.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 672.3333740234375
+        },
+        "contentText": "让我先探索一下当前代码库的结构，找到 SLA 相关的代码文件。T032Thought让我查看 SLA 相关的核心文件，包括 tickets.ts、ticket-actions.ts、escalation-actions.ts 和 SlaCountdown.tsx。src\\lib\\tickets.tssrc\\lib\\ti"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 664.3333740234375,
+          "right": 463.66668701171875,
+          "bottom": 680.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 672.3333740234375
+        },
+        "contentText": "让我先探索一下当前代码库的结构，找到 SLA 相关的代码文件。T032Thought让我查看 SLA 相关的核心文件，包括 tickets.ts、ticket-actions.ts、escalation-actions.ts 和 SlaCountdown.tsx。src\\lib\\tickets.tssrc\\lib\\ti"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 664.3333740234375,
+          "right": 463.66668701171875,
+          "bottom": 680.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 672.3333740234375
+        },
+        "contentText": "SOLO Coder思考过程让我先探索一下当前代码库的结构，找到 SLA 相关的代码文件。T032Thought让我查看 SLA 相关的核心文件，包括 tickets.ts、ticket-actions.ts、escalation-actions.ts 和 SlaCountdown.tsx。src\\lib\\ticket"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 688.3333740234375,
+          "right": 463.66668701171875,
+          "bottom": 704.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 696.3333740234375
+        },
+        "contentText": "让我先探索一下当前代码库的结构，找到 SLA 相关的代码文件。T032Thought让我查看 SLA 相关的核心文件，包括 tickets.ts、ticket-actions.ts、escalation-actions.ts 和 SlaCountdown.tsx。src\\lib\\tickets.tssrc\\lib\\ti"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 688.3333740234375,
+          "right": 463.66668701171875,
+          "bottom": 704.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 696.3333740234375
+        },
+        "contentText": "让我先探索一下当前代码库的结构，找到 SLA 相关的代码文件。T032Thought让我查看 SLA 相关的核心文件，包括 tickets.ts、ticket-actions.ts、escalation-actions.ts 和 SlaCountdown.tsx。src\\lib\\tickets.tssrc\\lib\\ti"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 688.3333740234375,
+          "right": 463.66668701171875,
+          "bottom": 704.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 696.3333740234375
+        },
+        "contentText": "SOLO Coder思考过程让我先探索一下当前代码库的结构，找到 SLA 相关的代码文件。T032Thought让我查看 SLA 相关的核心文件，包括 tickets.ts、ticket-actions.ts、escalation-actions.ts 和 SlaCountdown.tsx。src\\lib\\ticket"
+      }
+    ]
+  }
+}

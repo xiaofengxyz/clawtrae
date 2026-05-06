@@ -1,0 +1,194 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum OnboardingStatus {
+  DRAFT
+  SUBMITTED
+  UNDER_REVIEW
+  APPROVED
+  REJECTED
+}
+
+enum AuditAction {
+  SUBMIT
+  REVIEW
+  APPROVE
+  REJECT
+  RESUBMIT
+}
+
+enum TeamRole {
+  OWNER
+  ADMIN
+  MEMBER
+  AUDITOR
+}
+
+enum Permission {
+  VIEW_ONBOARDING
+  EDIT_ONBOARDING
+  SUBMIT_ONBOARDING
+  REVIEW_ONBOARDING
+  APPROVE_ONBOARDING
+  REJECT_ONBOARDING
+  MANAGE_TEAM
+}
+
+model User {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  name      String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  teamMembers  TeamMember[]
+  auditRecords AuditRecord[]
+  onboarding   CarrierOnboarding[]
+
+  @@map("users")
+}
+
+model Team {
+  id        String   @id @default(cuid())
+  name      String   @unique
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  members TeamMember[]
+
+  @@map("teams")
+}
+
+model TeamMember {
+  id        String   @id @default(cuid())
+  teamId    String
+  userId    String
+  role      TeamRole @default(MEMBER)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  team Team @relation(fields: [teamId], references: [id], onDelete: Cascade)
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([teamId, userId])
+  @@map("team_members")
+}
+
+model CarrierOnboarding {
+  id              String           @id @default(cuid())
+  carrierName     String?
+  status          OnboardingStatus @default(DRAFT)
+  submittedAt     DateTime?
+  reviewedAt      DateTime?
+  approvedAt      DateTime?
+  rejectedAt      DateTime?
+  createdBy       String
+  createdAt       DateTime         @default(now())
+  updatedAt       DateTime         @updatedAt
+
+  basicInfo        BasicInfo?
+  businessInfo     BusinessInfo?
+  qualificationInfo QualificationInfo?
+  bankInfo         BankInfo?
+  auditRecords     AuditRecord[]
+  rejectionReasons RejectionReason[]
+  user             User            @relation(fields: [createdBy], references: [id])
+
+  @@map("carrier_onboardings")
+}
+
+model BasicInfo {
+  id              String   @id @default(cuid())
+  onboardingId    String   @unique
+  contactName     String?
+  contactPhone    String?
+  contactEmail    String?
+  companyAddress  String?
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  onboarding CarrierOnboarding @relation(fields: [onboardingId], references: [id], onDelete: Cascade)
+
+  @@map("basic_infos")
+}
+
+model BusinessInfo {
+  id              String   @id @default(cuid())
+  onboardingId    String   @unique
+  businessLicense String?
+  unifiedSocialCode String?
+  legalPerson     String?
+  businessScope   String?
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  onboarding CarrierOnboarding @relation(fields: [onboardingId], references: [id], onDelete: Cascade)
+
+  @@map("business_infos")
+}
+
+model QualificationInfo {
+  id              String   @id @default(cuid())
+  onboardingId    String   @unique
+  roadTransportLicense String?
+  vehicleCount    Int?
+  driverCount     Int?
+  serviceArea     String?
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  onboarding CarrierOnboarding @relation(fields: [onboardingId], references: [id], onDelete: Cascade)
+
+  @@map("qualification_infos")
+}
+
+model BankInfo {
+  id              String   @id @default(cuid())
+  onboardingId    String   @unique
+  bankName        String?
+  bankAccount     String?
+  accountName     String?
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  onboarding CarrierOnboarding @relation(fields: [onboardingId], references: [id], onDelete: Cascade)
+
+  @@map("bank_infos")
+}
+
+model AuditRecord {
+  id           String      @id @default(cuid())
+  onboardingId String
+  userId       String
+  action       AuditAction
+  fromStatus   OnboardingStatus?
+  toStatus     OnboardingStatus
+  comment      String?
+  createdAt    DateTime    @default(now())
+
+  onboarding CarrierOnboarding @relation(fields: [onboardingId], references: [id], onDelete: Cascade)
+  user       User            @relation(fields: [userId], references: [id])
+
+  @@map("audit_records")
+}
+
+model RejectionReason {
+  id           String   @id @default(cuid())
+  onboardingId String
+  category     String
+  reason       String
+  suggestion   String?
+  isResolved   Boolean  @default(false)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  onboarding CarrierOnboarding @relation(fields: [onboardingId], references: [id], onDelete: Cascade)
+
+  @@map("rejection_reasons")
+}

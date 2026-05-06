@@ -1,7 +1,22 @@
 import React from 'react';
-                    import { useDashboardStore } from './state/useDashboardStore';
+import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
+import { DispatchKanban } from './components/DispatchKanban';
 
-                    export default function App() {
-                      const selected = useDashboardStore((s) => s.selected);
-                      return <main><h1>研发任务看板</h1><p>Selected: {selected || 'none'}</p></main>;
-                    }
+const queryClient = new QueryClient({
+  defaultOptions: {
+    queries: {
+      refetchOnWindowFocus: false,
+      retry: 1,
+    },
+  },
+});
+
+export default function App() {
+  return (
+    <QueryClientProvider client={queryClient}>
+      <div className="h-screen w-screen overflow-hidden">
+        <DispatchKanban />
+      </div>
+    </QueryClientProvider>
+  );
+}

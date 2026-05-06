@@ -1,0 +1,381 @@
+{
+  "ok": false,
+  "sessionId": "",
+  "clipboardPreview": "",
+  "copyAttempt": null,
+  "target": {
+    "title": "portal-session.ts - T037 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "inspectedTargetCount": 4,
+    "browser": "Chrome/142.0.7444.235"
+  },
+  "sessionIdSource": "",
+  "domScan": {
+    "sessionIds": [],
+    "sourceCount": 0,
+    "sources": []
+  },
+  "busyScan": {
+    "isBusy": true,
+    "topTaskCard": null,
+    "busyTerms": [],
+    "incompletePlans": [
+      "0/5 已完成",
+      "1/5 已完成",
+      "4/5 已完成"
+    ],
+    "preview": "kspace 保留 Ctrl+Enter 1/1 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 import { cookies } from \"next/headers\"; export type User = { id: string; email: string; name: string; }; export type Team = { id: string; name: string; }; export type PortalSession = { user: User; currentTeam: Team; availableTeams: Team[]; permissions: string[]; }; export const SESSION_COOKIE_NAME = \"partner_portal_session\"; export async function getPortalSession(): Promise<PortalSession | null> { const cookieStore = await cookies(); const sessionCookie = cookieStore.get(SESSION_COOKIE_NAME); if (!sessionCookie) { return null; } try { const session = JSON.parse(sessionCookie.value) as PortalSession; return validateSession(session) ? session : null; } catch { return null; Alt+N Alt+Y 资源管理器 文件 src app lib portal-session.ts portal.ts package.json README.md 大纲 时间线 Cue-Pro 暂无编辑建议，请先进行编码操作… 已处理 0/0 个变更点 Claude Code Codex 0 0 DISK 99% CUE TypeScript CRLF UTF-8 空格: 4 行 1，列 1"
+  },
+  "screenshotPath": "D:\\workplace\\openclaw-trae\\out\\trae_marking\\session_probe_diagnostics\\T037_r1_watch_8.png",
+  "error": null,
+  "diagnostics": {
+    "title": "portal-session.ts - T037 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "contentCount": 3,
+    "composerTop": 725.3333740234375,
+    "labelCount": 0,
+    "candidateCount": 327,
+    "candidates": [
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 287.66668701171875,
+          "right": 463.66668701171875,
+          "bottom": 303.66668701171875,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 295.66668701171875
+        },
+        "contentText": "让我先了解一下项目结构，找到相关的代码文件来分析 Partner Portal 的会话、团队切换和权限判断实现。T037Thoughtpackage.jsonsrc\\lib\\portal.tssrc\\app\\page.tsxThought让我搜索一下是否有更多相关文件，比如关于 session、团队切换或权限判断的代码"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 287.66668701171875,
+          "right": 463.66668701171875,
+          "bottom": 303.66668701171875,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 295.66668701171875
+        },
+        "contentText": "让我先了解一下项目结构，找到相关的代码文件来分析 Partner Portal 的会话、团队切换和权限判断实现。T037Thoughtpackage.jsonsrc\\lib\\portal.tssrc\\app\\page.tsxThought让我搜索一下是否有更多相关文件，比如关于 session、团队切换或权限判断的代码"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 287.66668701171875,
+          "right": 463.66668701171875,
+          "bottom": 303.66668701171875,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 295.66668701171875
+        },
+        "contentText": "SOLO Coder思考过程让我先了解一下项目结构，找到相关的代码文件来分析 Partner Portal 的会话、团队切换和权限判断实现。T037Thoughtpackage.jsonsrc\\lib\\portal.tssrc\\app\\page.tsxThought让我搜索一下是否有更多相关文件，比如关于 sessio"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 291,
+          "right": 463.66668701171875,
+          "bottom": 307,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 299
+        },
+        "contentText": "让我先了解一下项目结构，找到相关的代码文件来分析 Partner Portal 的会话、团队切换和权限判断实现。T037Thoughtpackage.jsonsrc\\lib\\portal.tssrc\\app\\page.tsxThought让我搜索一下是否有更多相关文件，比如关于 session、团队切换或权限判断的代码"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 291,
+          "right": 463.66668701171875,
+          "bottom": 307,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 299
+        },
+        "contentText": "让我先了解一下项目结构，找到相关的代码文件来分析 Partner Portal 的会话、团队切换和权限判断实现。T037Thoughtpackage.jsonsrc\\lib\\portal.tssrc\\app\\page.tsxThought让我搜索一下是否有更多相关文件，比如关于 session、团队切换或权限判断的代码"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 291,
+          "right": 463.66668701171875,
+          "bottom": 307,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 299
+        },
+        "contentText": "SOLO Coder思考过程让我先了解一下项目结构，找到相关的代码文件来分析 Partner Portal 的会话、团队切换和权限判断实现。T037Thoughtpackage.jsonsrc\\lib\\portal.tssrc\\app\\page.tsxThought让我搜索一下是否有更多相关文件，比如关于 sessio"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 311.66668701171875,
+          "right": 463.66668701171875,
+          "bottom": 327.66668701171875,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 319.66668701171875
+        },
+        "contentText": "让我先了解一下项目结构，找到相关的代码文件来分析 Partner Portal 的会话、团队切换和权限判断实现。T037Thoughtpackage.jsonsrc\\lib\\portal.tssrc\\app\\page.tsxThought让我搜索一下是否有更多相关文件，比如关于 session、团队切换或权限判断的代码"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 311.66668701171875,
+          "right": 463.66668701171875,
+          "bottom": 327.66668701171875,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 319.66668701171875
+        },
+        "contentText": "让我先了解一下项目结构，找到相关的代码文件来分析 Partner Portal 的会话、团队切换和权限判断实现。T037Thoughtpackage.jsonsrc\\lib\\portal.tssrc\\app\\page.tsxThought让我搜索一下是否有更多相关文件，比如关于 session、团队切换或权限判断的代码"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 311.66668701171875,
+          "right": 463.66668701171875,
+          "bottom": 327.66668701171875,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 319.66668701171875
+        },
+        "contentText": "SOLO Coder思考过程让我先了解一下项目结构，找到相关的代码文件来分析 Partner Portal 的会话、团队切换和权限判断实现。T037Thoughtpackage.jsonsrc\\lib\\portal.tssrc\\app\\page.tsxThought让我搜索一下是否有更多相关文件，比如关于 sessio"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 315,
+          "right": 463.66668701171875,
+          "bottom": 331,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 323
+        },
+        "contentText": "让我先了解一下项目结构，找到相关的代码文件来分析 Partner Portal 的会话、团队切换和权限判断实现。T037Thoughtpackage.jsonsrc\\lib\\portal.tssrc\\app\\page.tsxThought让我搜索一下是否有更多相关文件，比如关于 session、团队切换或权限判断的代码"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 315,
+          "right": 463.66668701171875,
+          "bottom": 331,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 323
+        },
+        "contentText": "让我先了解一下项目结构，找到相关的代码文件来分析 Partner Portal 的会话、团队切换和权限判断实现。T037Thoughtpackage.jsonsrc\\lib\\portal.tssrc\\app\\page.tsxThought让我搜索一下是否有更多相关文件，比如关于 session、团队切换或权限判断的代码"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 315,
+          "right": 463.66668701171875,
+          "bottom": 331,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 323
+        },
+        "contentText": "SOLO Coder思考过程让我先了解一下项目结构，找到相关的代码文件来分析 Partner Portal 的会话、团队切换和权限判断实现。T037Thoughtpackage.jsonsrc\\lib\\portal.tssrc\\app\\page.tsxThought让我搜索一下是否有更多相关文件，比如关于 sessio"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 335.66668701171875,
+          "right": 463.66668701171875,
+          "bottom": 351.66668701171875,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 343.66668701171875
+        },
+        "contentText": "让我先了解一下项目结构，找到相关的代码文件来分析 Partner Portal 的会话、团队切换和权限判断实现。T037Thoughtpackage.jsonsrc\\lib\\portal.tssrc\\app\\page.tsxThought让我搜索一下是否有更多相关文件，比如关于 session、团队切换或权限判断的代码"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 335.66668701171875,
+          "right": 463.66668701171875,
+          "bottom": 351.66668701171875,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 343.66668701171875
+        },
+        "contentText": "SOLO Coder思考过程让我先了解一下项目结构，找到相关的代码文件来分析 Partner Portal 的会话、团队切换和权限判断实现。T037Thoughtpackage.jsonsrc\\lib\\portal.tssrc\\app\\page.tsxThought让我搜索一下是否有更多相关文件，比如关于 sessio"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-icon active",
+        "text": "icd-tasks-list-icon active",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 490.3333435058594,
+          "right": 463.66668701171875,
+          "bottom": 506.3333435058594,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 498.3333435058594
+        },
+        "contentText": "SOLO Coder思考过程让我先了解一下项目结构，找到相关的代码文件来分析 Partner Portal 的会话、团队切换和权限判断实现。T037Thoughtpackage.jsonsrc\\lib\\portal.tssrc\\app\\page.tsxThought让我搜索一下是否有更多相关文件，比如关于 sessio"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 516.3333740234375,
+          "right": 463.66668701171875,
+          "bottom": 532.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 524.3333740234375
+        },
+        "contentText": "SOLO Coder思考过程让我先了解一下项目结构，找到相关的代码文件来分析 Partner Portal 的会话、团队切换和权限判断实现。T037Thoughtpackage.jsonsrc\\lib\\portal.tssrc\\app\\page.tsxThought让我搜索一下是否有更多相关文件，比如关于 sessio"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 540.3333740234375,
+          "right": 463.66668701171875,
+          "bottom": 556.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 548.3333740234375
+        },
+        "contentText": "SOLO Coder思考过程让我先了解一下项目结构，找到相关的代码文件来分析 Partner Portal 的会话、团队切换和权限判断实现。T037Thoughtpackage.jsonsrc\\lib\\portal.tssrc\\app\\page.tsxThought让我搜索一下是否有更多相关文件，比如关于 sessio"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 564.3333740234375,
+          "right": 463.66668701171875,
+          "bottom": 580.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 572.3333740234375
+        },
+        "contentText": "SOLO Coder思考过程让我先了解一下项目结构，找到相关的代码文件来分析 Partner Portal 的会话、团队切换和权限判断实现。T037Thoughtpackage.jsonsrc\\lib\\portal.tssrc\\app\\page.tsxThought让我搜索一下是否有更多相关文件，比如关于 sessio"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 588.3333740234375,
+          "right": 463.66668701171875,
+          "bottom": 604.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 596.3333740234375
+        },
+        "contentText": "SOLO Coder思考过程让我先了解一下项目结构，找到相关的代码文件来分析 Partner Portal 的会话、团队切换和权限判断实现。T037Thoughtpackage.jsonsrc\\lib\\portal.tssrc\\app\\page.tsxThought让我搜索一下是否有更多相关文件，比如关于 sessio"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 612.3333740234375,
+          "right": 463.66668701171875,
+          "bottom": 628.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 620.3333740234375
+        },
+        "contentText": "SOLO Coder思考过程让我先了解一下项目结构，找到相关的代码文件来分析 Partner Portal 的会话、团队切换和权限判断实现。T037Thoughtpackage.jsonsrc\\lib\\portal.tssrc\\app\\page.tsxThought让我搜索一下是否有更多相关文件，比如关于 sessio"
+      }
+    ]
+  }
+}

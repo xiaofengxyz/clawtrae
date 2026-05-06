@@ -1,0 +1,401 @@
+{
+  "ok": false,
+  "sessionId": "",
+  "clipboardPreview": "",
+  "copyAttempt": null,
+  "target": {
+    "title": "Toast.tsx - T019 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "inspectedTargetCount": 4,
+    "browser": "Chrome/142.0.7444.235"
+  },
+  "sessionIdSource": "",
+  "domScan": {
+    "sessionIds": [],
+    "sourceCount": 0,
+    "sources": []
+  },
+  "busyScan": {
+    "isBusy": true,
+    "topTaskCard": {
+      "text": "财务对账前端功能实现 进行中 12:33",
+      "rect": {
+        "left": 12,
+        "top": 131,
+        "right": 387,
+        "bottom": 193,
+        "width": 375,
+        "height": 62,
+        "x": 199.5,
+        "y": 162
+      }
+    },
+    "busyTerms": [
+      "进行中",
+      "思考中"
+    ],
+    "incompletePlans": [
+      "0/9 已完成",
+      "1/9 已完成",
+      "2/9 已完成",
+      "3/9 已完成",
+      "4/9 已完成",
+      "5/9 已完成",
+      "6/9 已完成",
+      "7/9 已完成"
+    ],
+    "preview": "DashboardStore } from '../state/useDashboardStore'; import { ToastMessage } from '../types'; const toastConfig: Record<ToastMessage['type'], { icon: string; bgColor: string; borderColor: string }> = { success: { icon: '✓', bgColor: ' #d1fae5', borderColor: ' #10b981', }, error: { icon: '✕', bgColor: ' #fee2e2', borderColor: ' #ef4444', }, info: { icon: 'ℹ', bgColor: ' #dbeafe', borderColor: ' #3b82f6', }, warning: { icon: '⚠', bgColor: ' #fef3c7', borderColor: ' #f59e0b', }, }; const getToastStyles = (type: ToastMessage['type']) => { const config = toastConfig[type]; return { container: { backgroundColor: config.bgColor, borderLeft: `4px solid ${config.borderColor}`, }, icon: { Alt+N Alt+Y 资源管理器 文件 src api client.ts components AttachmentPreview.tsx BatchActions.tsx DifferenceGroups.tsx EmptyState.tsx Toast.tsx state useDashboardStore.ts types index.ts App.tsx package.json README.md 大纲 时间线 Cue-Pro 暂无编辑建议，请先进行编码操作… 已处理 0/0 个变更点 Claude Code Codex 4 0 CUE TypeScript JSX UTF-8 空格: 4 行 1，列 1"
+  },
+  "screenshotPath": "D:\\workplace\\openclaw-trae\\out\\trae_marking\\session_probe_diagnostics\\account_1_T019_round_1_monitor_1243.png",
+  "error": null,
+  "diagnostics": {
+    "title": "Toast.tsx - T019 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "contentCount": 3,
+    "composerTop": 724,
+    "labelCount": 0,
+    "candidateCount": 714,
+    "candidates": [
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 290,
+          "right": 464,
+          "bottom": 306,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 298
+        },
+        "contentText": "SOLO Coder思考过程我需要先探索现有项目结构，了解目录组织、组件结构、状态管理方式、接口调用模式和错误处理风格，然后再实现需求中的三个功能。T019Thought让我查看项目的核心文件，了解现有的代码风格和结构。package.jsonsrc\\api\\client.tssrc\\state\\useDashboar"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 293,
+          "right": 464,
+          "bottom": 309,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 301
+        },
+        "contentText": "SOLO Coder思考过程我需要先探索现有项目结构，了解目录组织、组件结构、状态管理方式、接口调用模式和错误处理风格，然后再实现需求中的三个功能。T019Thought让我查看项目的核心文件，了解现有的代码风格和结构。package.jsonsrc\\api\\client.tssrc\\state\\useDashboar"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 295,
+          "right": 464,
+          "bottom": 311,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 303
+        },
+        "contentText": "SOLO Coder思考过程我需要先探索现有项目结构，了解目录组织、组件结构、状态管理方式、接口调用模式和错误处理风格，然后再实现需求中的三个功能。T019Thought让我查看项目的核心文件，了解现有的代码风格和结构。package.jsonsrc\\api\\client.tssrc\\state\\useDashboar"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 296,
+          "right": 464,
+          "bottom": 312,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 304
+        },
+        "contentText": "SOLO Coder思考过程我需要先探索现有项目结构，了解目录组织、组件结构、状态管理方式、接口调用模式和错误处理风格，然后再实现需求中的三个功能。T019Thought让我查看项目的核心文件，了解现有的代码风格和结构。package.jsonsrc\\api\\client.tssrc\\state\\useDashboar"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 448,
+          "top": 304,
+          "right": 464,
+          "bottom": 320,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 312
+        },
+        "contentText": "SOLO Coder思考过程我需要先探索现有项目结构，了解目录组织、组件结构、状态管理方式、接口调用模式和错误处理风格，然后再实现需求中的三个功能。T019Thought让我查看项目的核心文件，了解现有的代码风格和结构。package.jsonsrc\\api\\client.tssrc\\state\\useDashboar"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 312,
+          "right": 464,
+          "bottom": 328,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 320
+        },
+        "contentText": "SOLO Coder思考过程我需要先探索现有项目结构，了解目录组织、组件结构、状态管理方式、接口调用模式和错误处理风格，然后再实现需求中的三个功能。T019Thought让我查看项目的核心文件，了解现有的代码风格和结构。package.jsonsrc\\api\\client.tssrc\\state\\useDashboar"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 448,
+          "top": 317,
+          "right": 464,
+          "bottom": 333,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 325
+        },
+        "contentText": "SOLO Coder思考过程我需要先探索现有项目结构，了解目录组织、组件结构、状态管理方式、接口调用模式和错误处理风格，然后再实现需求中的三个功能。T019Thought让我查看项目的核心文件，了解现有的代码风格和结构。package.jsonsrc\\api\\client.tssrc\\state\\useDashboar"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 320,
+          "right": 464,
+          "bottom": 336,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 328
+        },
+        "contentText": "SOLO Coder思考过程我需要先探索现有项目结构，了解目录组织、组件结构、状态管理方式、接口调用模式和错误处理风格，然后再实现需求中的三个功能。T019Thought让我查看项目的核心文件，了解现有的代码风格和结构。package.jsonsrc\\api\\client.tssrc\\state\\useDashboar"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 328,
+          "right": 464,
+          "bottom": 344,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 336
+        },
+        "contentText": "SOLO Coder思考过程我需要先探索现有项目结构，了解目录组织、组件结构、状态管理方式、接口调用模式和错误处理风格，然后再实现需求中的三个功能。T019Thought让我查看项目的核心文件，了解现有的代码风格和结构。package.jsonsrc\\api\\client.tssrc\\state\\useDashboar"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 341,
+          "right": 464,
+          "bottom": 357,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 349
+        },
+        "contentText": "SOLO Coder思考过程我需要先探索现有项目结构，了解目录组织、组件结构、状态管理方式、接口调用模式和错误处理风格，然后再实现需求中的三个功能。T019Thought让我查看项目的核心文件，了解现有的代码风格和结构。package.jsonsrc\\api\\client.tssrc\\state\\useDashboar"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 344,
+          "right": 464,
+          "bottom": 360,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 352
+        },
+        "contentText": "SOLO Coder思考过程我需要先探索现有项目结构，了解目录组织、组件结构、状态管理方式、接口调用模式和错误处理风格，然后再实现需求中的三个功能。T019Thought让我查看项目的核心文件，了解现有的代码风格和结构。package.jsonsrc\\api\\client.tssrc\\state\\useDashboar"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 352,
+          "right": 464,
+          "bottom": 368,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 360
+        },
+        "contentText": "SOLO Coder思考过程我需要先探索现有项目结构，了解目录组织、组件结构、状态管理方式、接口调用模式和错误处理风格，然后再实现需求中的三个功能。T019Thought让我查看项目的核心文件，了解现有的代码风格和结构。package.jsonsrc\\api\\client.tssrc\\state\\useDashboar"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 365,
+          "right": 464,
+          "bottom": 381,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 373
+        },
+        "contentText": "SOLO Coder思考过程我需要先探索现有项目结构，了解目录组织、组件结构、状态管理方式、接口调用模式和错误处理风格，然后再实现需求中的三个功能。T019Thought让我查看项目的核心文件，了解现有的代码风格和结构。package.jsonsrc\\api\\client.tssrc\\state\\useDashboar"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 448,
+          "top": 368,
+          "right": 464,
+          "bottom": 384,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 376
+        },
+        "contentText": "SOLO Coder思考过程我需要先探索现有项目结构，了解目录组织、组件结构、状态管理方式、接口调用模式和错误处理风格，然后再实现需求中的三个功能。T019Thought让我查看项目的核心文件，了解现有的代码风格和结构。package.jsonsrc\\api\\client.tssrc\\state\\useDashboar"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 389,
+          "right": 464,
+          "bottom": 405,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 397
+        },
+        "contentText": "SOLO Coder思考过程我需要先探索现有项目结构，了解目录组织、组件结构、状态管理方式、接口调用模式和错误处理风格，然后再实现需求中的三个功能。T019Thought让我查看项目的核心文件，了解现有的代码风格和结构。package.jsonsrc\\api\\client.tssrc\\state\\useDashboar"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 392,
+          "right": 464,
+          "bottom": 408,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 400
+        },
+        "contentText": "SOLO Coder思考过程我需要先探索现有项目结构，了解目录组织、组件结构、状态管理方式、接口调用模式和错误处理风格，然后再实现需求中的三个功能。T019Thought让我查看项目的核心文件，了解现有的代码风格和结构。package.jsonsrc\\api\\client.tssrc\\state\\useDashboar"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 413,
+          "right": 464,
+          "bottom": 429,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 421
+        },
+        "contentText": "SOLO Coder思考过程我需要先探索现有项目结构，了解目录组织、组件结构、状态管理方式、接口调用模式和错误处理风格，然后再实现需求中的三个功能。T019Thought让我查看项目的核心文件，了解现有的代码风格和结构。package.jsonsrc\\api\\client.tssrc\\state\\useDashboar"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 437,
+          "right": 464,
+          "bottom": 453,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 445
+        },
+        "contentText": "SOLO Coder思考过程我需要先探索现有项目结构，了解目录组织、组件结构、状态管理方式、接口调用模式和错误处理风格，然后再实现需求中的三个功能。T019Thought让我查看项目的核心文件，了解现有的代码风格和结构。package.jsonsrc\\api\\client.tssrc\\state\\useDashboar"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 461,
+          "right": 464,
+          "bottom": 477,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 469
+        },
+        "contentText": "SOLO Coder思考过程我需要先探索现有项目结构，了解目录组织、组件结构、状态管理方式、接口调用模式和错误处理风格，然后再实现需求中的三个功能。T019Thought让我查看项目的核心文件，了解现有的代码风格和结构。package.jsonsrc\\api\\client.tssrc\\state\\useDashboar"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 485,
+          "right": 464,
+          "bottom": 501,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 493
+        },
+        "contentText": "SOLO Coder思考过程我需要先探索现有项目结构，了解目录组织、组件结构、状态管理方式、接口调用模式和错误处理风格，然后再实现需求中的三个功能。T019Thought让我查看项目的核心文件，了解现有的代码风格和结构。package.jsonsrc\\api\\client.tssrc\\state\\useDashboar"
+      }
+    ]
+  }
+}

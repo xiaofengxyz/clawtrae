@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>仓库库位3D可视化</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      overflow: hidden;
+      background-color: #f0f0f0;
+    }
+    
+    #warehouse-container {
+      width: 100vw;
+      height: 100vh;
+      position: relative;
+    }
+    
+    #loading-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(240, 240, 240, 0.9);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      z-index: 200;
+      transition: opacity 0.3s ease;
+    }
+    
+    #loading-overlay.hidden {
+      opacity: 0;
+      pointer-events: none;
+    }
+    
+    .spinner {
+      width: 50px;
+      height: 50px;
+      border: 4px solid #e0e0e0;
+      border-top-color: #2196F3;
+      border-radius: 50%;
+      animation: spin 1s linear infinite;
+      margin-bottom: 16px;
+    }
+    
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+    
+    #loading-text {
+      color: #666;
+      font-size: 14px;
+    }
+    
+    #error-notification {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      background-color: #ff5252;
+      color: white;
+      padding: 16px 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(255, 82, 82, 0.3);
+      z-index: 300;
+      max-width: 300px;
+      display: none;
+      animation: slideIn 0.3s ease;
+    }
+    
+    #error-notification.visible {
+      display: block;
+    }
+    
+    @keyframes slideIn {
+      from {
+        transform: translateX(100%);
+        opacity: 0;
+      }
+      to {
+        transform: translateX(0);
+        opacity: 1;
+      }
+    }
+    
+    #error-notification h4 {
+      margin-bottom: 8px;
+      font-size: 14px;
+    }
+    
+    #error-notification p {
+      font-size: 12px;
+      opacity: 0.9;
+    }
+    
+    #error-notification .close-btn {
+      position: absolute;
+      top: 8px;
+      right: 12px;
+      background: none;
+      border: none;
+      color: white;
+      font-size: 18px;
+      cursor: pointer;
+      opacity: 0.8;
+    }
+    
+    #error-notification .close-btn:hover {
+      opacity: 1;
+    }
+    
+    #ui-panel {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      background-color: rgba(255, 255, 255, 0.95);
+      border-radius: 8px;
+      padding: 16px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      max-width: 320px;
+      z-index: 100;
+    }
+    
+    #ui-panel h3 {
+      margin-bottom: 12px;
+      color: #333;
+      font-size: 16px;
+    }
+    
+    #ui-panel p {
+      margin-bottom: 8px;
+      color: #666;
+      font-size: 14px;
+    }
+    
+    #statistics {
+      margin-top: 12px;
+      padding: 12px;
+      background-color: #f8f9fa;
+      border-radius: 6px;
+    }
+    
+    #statistics h4 {
+      margin-bottom: 8px;
+      color: #333;
+      font-size: 13px;
+    }
+    
+    .stat-row {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 6px;
+      font-size: 12px;
+    }
+    
+    .stat-label {
+      color: #666;
+    }
+    
+    .stat-value {
+      color: #333;
+      font-weight: 600;
+    }
+    
+    .stat-value.empty {
+      color: #ff5252;
+    }
+    
+    .stat-value.filled {
+      color: #4caf50;
+    }
+    
+    #selected-info {
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid #eee;
+    }
+    
+    #selected-info h4 {
+      margin-bottom: 8px;
+      color: #333;
+      font-size: 14px;
+    }
+    
+    #empty-state {
+      margin-top: 12px;
+      padding: 16px;
+      background-color: #fff3e0;
+      border-radius: 6px;
+      border-left: 4px solid #ff9800;
+      display: none;
+    }
+    
+    #empty-state.visible {
+      display: block;
+    }
+    
+    #empty-state h4 {
+      color: #e65100;
+      font-size: 13px;
+      margin-bottom: 6px;
+    }
+    
+    #empty-state p {
+      color: #ff6f00;
+      font-size: 12px;
+      margin: 0;
+    }
+    
+    #heatmap-legend {
+      position: absolute;
+      bottom: 20px;
+      left: 20px;
+      background-color: rgba(255, 255, 255, 0.95);
+      border-radius: 8px;
+      padding: 16px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      z-index: 100;
+    }
+    
+    #heatmap-legend h4 {
+      margin-bottom: 12px;
+      color: #333;
+      font-size: 14px;
+    }
+    
+    .legend-gradient {
+      width: 200px;
+      height: 20px;
+      background: linear-gradient(to right, #00ff00, #ffff00, #ff0000);
+      border-radius: 4px;
+      margin-bottom: 8px;
+    }
+    
+    .legend-labels {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      color: #666;
+    }
+    
+    .empty-location {
+      margin-top: 8px;
+      padding: 8px;
+      background-color: #f5f5f5;
+      border-radius: 4px;
+      font-size: 12px;
+      color: #666;
+    }
+    
+    .empty-indicator {
+      display: inline-block;
+      width: 16px;
+      height: 16px;
+      background-color: #cccccc;
+      border-radius: 2px;
+      margin-right: 8px;
+      vertical-align: middle;
+      opacity: 0.3;
+    }
+    
+    .toast {
+      position: fixed;
+      bottom: 80px;
+      left: 50%;
+      transform: translateX(-50%);
+      background-color: rgba(0, 0, 0, 0.8);
+      color: white;
+      padding: 12px 24px;
+      border-radius: 4px;
+      font-size: 14px;
+      z-index: 400;
+      display: none;
+      animation: fadeInUp 0.3s ease;
+    }
+    
+    .toast.visible {
+      display: block;
+    }
+    
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateX(-50%) translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="warehouse-container"></div>
+  
+  <div id="loading-overlay">
+    <div class="spinner"></div>
+    <p id="loading-text">正在加载3D可视化...</p>
+  </div>
+  
+  <div id="error-notification">
+    <button class="close-btn" onclick="hideError()">&times;</button>
+    <h4>发生错误</h4>
+    <p id="error-message">未知错误</p>
+  </div>
+  
+  <div class="toast" id="toast"></div>
+  
+  <div id="ui-panel">
+    <h3>仓库库位3D可视化</h3>
+    <p><strong>操作说明：</strong></p>
+    <p>• 鼠标左键拖动：旋转视角</p>
+    <p>• 鼠标滚轮：缩放视图</p>
+    <p>• 鼠标右键拖动：平移视图</p>
+    <p>• 点击库位：查看详细信息</p>
+    
+    <div id="statistics">
+      <h4>库位统计</h4>
+      <div class="stat-row">
+        <span class="stat-label">总库位数：</span>
+        <span class="stat-value" id="total-locations">-</span>
+      </div>
+      <div class="stat-row">
+        <span class="stat-label">空库位数：</span>
+        <span class="stat-value empty" id="empty-locations">-</span>
+      </div>
+      <div class="stat-row">
+        <span class="stat-label">已占用：</span>
+        <span class="stat-value filled" id="filled-locations">-</span>
+      </div>
+    </div>
+    
+    <div id="empty-state">
+      <h4>⚠️ 仓库状态提示</h4>
+      <p id="empty-state-message">当前仓库为空或库存不足。</p>
+    </div>
+    
+    <div id="selected-info" style="display: none;">
+      <h4>选中库位信息</h4>
+      <p id="location-id">库位ID: -</p>
+      <p id="location-inventory">库存数量: -</p>
+      <p id="location-position">位置: -</p>
+    </div>
+  </div>
+  
+  <div id="heatmap-legend">
+    <h4>库存热力图</h4>
+    <div class="legend-gradient"></div>
+    <div class="legend-labels">
+      <span>低库存 (0)</span>
+      <span>高库存 (100)</span>
+    </div>
+    <div class="empty-location">
+      <span class="empty-indicator"></span>
+      库存为0的库位
+    </div>
+  </div>
+  
+  <script type="module" src="/src/main.ts"></script>
+  <script>
+    let visualizationReady = false;
+    
+    function showToast(message, duration = 3000) {
+      const toast = document.getElementById('toast');
+      toast.textContent = message;
+      toast.classList.add('visible');
+      
+      setTimeout(() => {
+        toast.classList.remove('visible');
+      }, duration);
+    }
+    
+    function showError(message) {
+      const errorNotification = document.getElementById('error-notification');
+      const errorMessage = document.getElementById('error-message');
+      errorMessage.textContent = message;
+      errorNotification.classList.add('visible');
+    }
+    
+    function hideError() {
+      const errorNotification = document.getElementById('error-notification');
+      errorNotification.classList.remove('visible');
+    }
+    
+    function hideLoading() {
+      const loadingOverlay = document.getElementById('loading-overlay');
+      loadingOverlay.classList.add('hidden');
+    }
+    
+    function updateStatistics(visualization) {
+      if (!visualization) return;
+      
+      const total = visualization.getTotalLocations();
+      const empty = visualization.getEmptyLocations();
+      const filled = visualization.getFilledLocations();
+      
+      document.getElementById('total-locations').textContent = total;
+      document.getElementById('empty-locations').textContent = empty;
+      document.getElementById('filled-locations').textContent = filled;
+      
+      const emptyState = document.getElementById('empty-state');
+      const emptyStateMessage = document.getElementById('empty-state-message');
+      
+      if (total === 0) {
+        emptyState.classList.add('visible');
+        emptyStateMessage.textContent = '当前仓库没有配置任何库位。请检查配置。';
+      } else if (empty === total) {
+        emptyState.classList.add('visible');
+        emptyStateMessage.textContent = '当前仓库所有库位均为空。';
+      } else if (empty > total * 0.8) {
+        emptyState.classList.add('visible');
+        emptyStateMessage.textContent = `当前仓库空库位较多（${empty}/${total}），请及时补货。`;
+      } else {
+        emptyState.classList.remove('visible');
+      }
+    }
+    
+    function updateSelectedInfo(location) {
+      const selectedInfo = document.getElementById('selected-info');
+      const locationId = document.getElementById('location-id');
+      const locationInventory = document.getElementById('location-inventory');
+      const locationPosition = document.getElementById('location-position');
+      
+      if (location) {
+        selectedInfo.style.display = 'block';
+        locationId.textContent = `库位ID: ${location.id}`;
+        
+        if (location.inventory === 0) {
+          locationInventory.innerHTML = `库存数量: <span style="color: #ff5252;">${location.inventory} (空)</span>`;
+        } else {
+          locationInventory.textContent = `库存数量: ${location.inventory}`;
+        }
+        
+        locationPosition.textContent = `位置: 行${location.row}, 列${location.col}, 层${location.level}`;
+      }
+    }
+    
+    function clearSelectedInfo() {
+      const selectedInfo = document.getElementById('selected-info');
+      selectedInfo.style.display = 'none';
+    }
+    
+    function checkVisualization() {
+      if (window.warehouseVisualization && window.warehouseVisualization.getIsInitialized()) {
+        if (!visualizationReady) {
+          visualizationReady = true;
+          hideLoading();
+          showToast('3D可视化加载成功！');
+          updateStatistics(window.warehouseVisualization);
+        }
+        
+        window.warehouseVisualization.setOnLocationSelect((location) => {
+          if (location) {
+            updateSelectedInfo(location);
+            console.log('Selected location:', location);
+          } else {
+            clearSelectedInfo();
+          }
+        });
+        
+        window.warehouseVisualization.setOnError((error) => {
+          console.error('Visualization error:', error);
+          showError(error.message || '发生未知错误');
+        });
+        
+        window.warehouseVisualization.setOnLoading((isLoading) => {
+          if (isLoading) {
+            document.getElementById('loading-text').textContent = '正在更新数据...';
+            document.getElementById('loading-overlay').classList.remove('hidden');
+          } else {
+            hideLoading();
+          }
+        });
+        
+        console.log('Visualization callbacks registered');
+      } else {
+        setTimeout(checkVisualization, 100);
+      }
+    }
+    
+    window.addEventListener('DOMContentLoaded', () => {
+      checkVisualization();
+    });
+  </script>
+</body>
+</html>

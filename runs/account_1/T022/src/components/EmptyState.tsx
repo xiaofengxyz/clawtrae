@@ -1,3 +1,3 @@
-export function EmptyState() {
-                      return <div role="status">No data</div>;
-                    }
+export function EmptyState({ label }: { label: string }) {
+  return <div role="status">{label}</div>;
+}

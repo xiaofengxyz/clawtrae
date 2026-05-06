@@ -1,0 +1,392 @@
+{
+  "ok": false,
+  "sessionId": "",
+  "clipboardPreview": "",
+  "copyAttempt": null,
+  "target": {
+    "title": "useOpsStore.ts - T040 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "inspectedTargetCount": 4,
+    "browser": "Chrome/142.0.7444.235"
+  },
+  "sessionIdSource": "",
+  "domScan": {
+    "sessionIds": [],
+    "sourceCount": 0,
+    "sources": []
+  },
+  "busyScan": {
+    "isBusy": true,
+    "topTaskCard": {
+      "text": "补齐测试：地图/列表联动等 进行中 06:40",
+      "rect": {
+        "left": 12,
+        "top": 130.33334350585938,
+        "right": 387,
+        "bottom": 191.66667938232422,
+        "width": 375,
+        "height": 61.333335876464844,
+        "x": 199.5,
+        "y": 161.0000114440918
+      }
+    },
+    "busyTerms": [
+      "进行中",
+      "思考中"
+    ],
+    "incompletePlans": [],
+    "preview": "us: route.status === 'locked' ? 'pending' : route.status }; }); return { selectedWarehouse: id, routes: resetRoutes }; }), setFilter: (key, value) => set((state) => ({ filters: { ...state.filters, [key]: value } })), setWarehouses: (warehouses) => set({ warehouses }), setCarriers: (carriers) => set({ carriers }), setRoutes: (routes) => set({ routes }), setIsLoading: (isLoading) => set({ isLoading }), setNotification: (notification) => set({ notification }), resetRouteEta: (routeId) => set((state) => ({ routes: state.routes.map((route) => 64 export const useOpsStore = create<State>((set, get) => ({ 资源管理器 文件 node_modules src api client.ts components EmptyState.tsx FilterBar.tsx Notification.tsx RouteList.tsx RouteMap.tsx RoutePlanningWorkbench.tsx state useOpsStore.ts App.tsx index.css main.tsx index.html package.json README.md tsconfig.json tsconfig.node.json vite.config.ts 大纲 时间线 Cue-Pro 暂无编辑建议，请先进行编码操作… 已处理 0/0 个变更点 Claude Code Codex 1 1 DISK 99% CUE TypeScript LF UTF-8 空格: 2 行 77，列 1"
+  },
+  "screenshotPath": "D:\\workplace\\openclaw-trae\\out\\trae_marking\\session_probe_diagnostics\\T040_r3_retry2_diagnose_20s.png",
+  "error": null,
+  "diagnostics": {
+    "title": "useOpsStore.ts - T040 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "contentCount": 4,
+    "composerTop": 725.3333740234375,
+    "labelCount": 3,
+    "candidateCount": 329,
+    "candidates": [
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 530.6666870117188,
+          "right": 435,
+          "bottom": 550.6666870117188,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 540.6666870117188
+        },
+        "contentText": "SOLO Coder思考过程让我先探索项目结构，了解现有的测试框架和相关文件。T040src\\state\\useOpsStore.ts在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我查看 package.json 和组件文件，了解项目依赖和功能实现。package.js"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 562.6666870117188,
+          "right": 435,
+          "bottom": 582.6666870117188,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 572.6666870117188
+        },
+        "contentText": "让我先探索项目结构，了解现有的测试框架和相关文件。T040src\\state\\useOpsStore.ts在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我查看 package.json 和组件文件，了解项目依赖和功能实现。package.jsonsrc\\componen"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 562.6666870117188,
+          "right": 435,
+          "bottom": 582.6666870117188,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 572.6666870117188
+        },
+        "contentText": "让我先探索项目结构，了解现有的测试框架和相关文件。T040src\\state\\useOpsStore.ts在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我查看 package.json 和组件文件，了解项目依赖和功能实现。package.jsonsrc\\componen"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 562.6666870117188,
+          "right": 435,
+          "bottom": 582.6666870117188,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 572.6666870117188
+        },
+        "contentText": "SOLO Coder思考过程让我先探索项目结构，了解现有的测试框架和相关文件。T040src\\state\\useOpsStore.ts在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我查看 package.json 和组件文件，了解项目依赖和功能实现。package.js"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 658.6666870117188,
+          "right": 435,
+          "bottom": 678.6666870117188,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 668.6666870117188
+        },
+        "contentText": "让我先探索项目结构，了解现有的测试框架和相关文件。T040src\\state\\useOpsStore.ts在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我查看 package.json 和组件文件，了解项目依赖和功能实现。package.jsonsrc\\componen"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 658.6666870117188,
+          "right": 435,
+          "bottom": 678.6666870117188,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 668.6666870117188
+        },
+        "contentText": "让我先探索项目结构，了解现有的测试框架和相关文件。T040src\\state\\useOpsStore.ts在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我查看 package.json 和组件文件，了解项目依赖和功能实现。package.jsonsrc\\componen"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 415,
+          "top": 658.6666870117188,
+          "right": 435,
+          "bottom": 678.6666870117188,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 668.6666870117188
+        },
+        "contentText": "SOLO Coder思考过程让我先探索项目结构，了解现有的测试框架和相关文件。T040src\\state\\useOpsStore.ts在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我查看 package.json 和组件文件，了解项目依赖和功能实现。package.js"
+      },
+      {
+        "score": 98.58203125,
+        "tag": "action-label",
+        "className": "codicon codicon-icube-PanelLeft",
+        "text": "codicon codicon-icube-PanelLeft",
+        "rect": {
+          "left": 371.3125,
+          "top": 12,
+          "right": 386.6770839691162,
+          "bottom": 28,
+          "width": 15.364583969116211,
+          "height": 16,
+          "x": 378.9947919845581,
+          "y": 20
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 98.66536450386047,
+        "tag": "action-label",
+        "className": "codicon codicon-icube-PanelLeft",
+        "text": "codicon codicon-icube-PanelLeft",
+        "rect": {
+          "left": 371.3125,
+          "top": 12,
+          "right": 386.6770839691162,
+          "bottom": 28,
+          "width": 15.364583969116211,
+          "height": 16,
+          "x": 378.9947919845581,
+          "y": 20
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 105.16536450386047,
+        "tag": "action-label",
+        "className": "codicon codicon-icube-PanelLeft",
+        "text": "codicon codicon-icube-PanelLeft",
+        "rect": {
+          "left": 371.3125,
+          "top": 12,
+          "right": 386.6770839691162,
+          "bottom": 28,
+          "width": 15.364583969116211,
+          "height": 16,
+          "x": 378.9947919845581,
+          "y": 20
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 115.91666674613953,
+        "tag": "div",
+        "className": "icd-avatar-img ai-avatar",
+        "text": "icd-avatar-img ai-avatar",
+        "rect": {
+          "left": 415,
+          "top": -13.333333969116211,
+          "right": 435,
+          "bottom": 6.666666030883789,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": -3.333333969116211
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 115.91666674613953,
+        "tag": "div",
+        "className": "agent-avatar-container dark builder-simple solo-coder",
+        "text": "agent-avatar-container dark builder-simple solo-coder",
+        "rect": {
+          "left": 415,
+          "top": -13.333333969116211,
+          "right": 435,
+          "bottom": 6.666666030883789,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": -3.333333969116211
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 115.91666674613953,
+        "tag": "svg",
+        "className": "",
+        "text": "",
+        "rect": {
+          "left": 417.96875,
+          "top": -8.333333969116211,
+          "right": 432.03125,
+          "bottom": 1.666666030883789,
+          "width": 14.0625,
+          "height": 10,
+          "x": 425,
+          "y": -3.333333969116211
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 116,
+        "tag": "div",
+        "className": "icd-avatar-img ai-avatar",
+        "text": "icd-avatar-img ai-avatar",
+        "rect": {
+          "left": 415,
+          "top": -13.333333969116211,
+          "right": 435,
+          "bottom": 6.666666030883789,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": -3.333333969116211
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 116,
+        "tag": "div",
+        "className": "agent-avatar-container dark builder-simple solo-coder",
+        "text": "agent-avatar-container dark builder-simple solo-coder",
+        "rect": {
+          "left": 415,
+          "top": -13.333333969116211,
+          "right": 435,
+          "bottom": 6.666666030883789,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": -3.333333969116211
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 116,
+        "tag": "svg",
+        "className": "",
+        "text": "",
+        "rect": {
+          "left": 417.96875,
+          "top": -8.333333969116211,
+          "right": 432.03125,
+          "bottom": 1.666666030883789,
+          "width": 14.0625,
+          "height": 10,
+          "x": 425,
+          "y": -3.333333969116211
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 117.25781273841858,
+        "tag": "div",
+        "className": "trae-ai-title action-item-no-bg",
+        "text": "trae-ai-title action-item-no-bg TRAE",
+        "rect": {
+          "left": 407,
+          "top": -17.33333396911621,
+          "right": 453.7291679382324,
+          "bottom": 10.666666030883789,
+          "width": 46.72916793823242,
+          "height": 28,
+          "x": 430.3645839691162,
+          "y": -3.333333969116211
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 117.25781273841858,
+        "tag": "a",
+        "className": "action-label codicon",
+        "text": "TRAE action-label codicon TRAE",
+        "rect": {
+          "left": 415,
+          "top": -13.333333969116211,
+          "right": 445.7291679382324,
+          "bottom": 6.666666030883789,
+          "width": 30.729167938232422,
+          "height": 20,
+          "x": 430.3645839691162,
+          "y": -3.333333969116211
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 117.34114599227905,
+        "tag": "div",
+        "className": "trae-ai-title action-item-no-bg",
+        "text": "trae-ai-title action-item-no-bg TRAE",
+        "rect": {
+          "left": 407,
+          "top": -17.33333396911621,
+          "right": 453.7291679382324,
+          "bottom": 10.666666030883789,
+          "width": 46.72916793823242,
+          "height": 28,
+          "x": 430.3645839691162,
+          "y": -3.333333969116211
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 117.34114599227905,
+        "tag": "a",
+        "className": "action-label codicon",
+        "text": "TRAE action-label codicon TRAE",
+        "rect": {
+          "left": 415,
+          "top": -13.333333969116211,
+          "right": 445.7291679382324,
+          "bottom": 6.666666030883789,
+          "width": 30.729167938232422,
+          "height": 20,
+          "x": 430.3645839691162,
+          "y": -3.333333969116211
+        },
+        "contentText": "SOLO Coder"
+      }
+    ]
+  }
+}

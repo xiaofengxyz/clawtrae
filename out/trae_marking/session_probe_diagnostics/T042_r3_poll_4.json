@@ -1,0 +1,397 @@
+{
+  "ok": false,
+  "sessionId": "",
+  "clipboardPreview": "",
+  "copyAttempt": null,
+  "target": {
+    "title": "TROUBLESHOOTING.md (Preview) - T042 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "inspectedTargetCount": 5,
+    "browser": "Chrome/142.0.7444.235"
+  },
+  "sessionIdSource": "",
+  "domScan": {
+    "sessionIds": [],
+    "sourceCount": 0,
+    "sources": []
+  },
+  "busyScan": {
+    "isBusy": true,
+    "topTaskCard": {
+      "text": "完善报表导出中心工程化 进行中 07:30",
+      "rect": {
+        "left": 12,
+        "top": 130.33334350585938,
+        "right": 387,
+        "bottom": 191.66667938232422,
+        "width": 375,
+        "height": 61.333335876464844,
+        "x": 199.5,
+        "y": 161.0000114440918
+      }
+    },
+    "busyTerms": [
+      "进行中"
+    ],
+    "incompletePlans": [
+      "0/5 已完成",
+      "1/5 已完成",
+      "2/5 已完成",
+      "3/5 已完成",
+      "4/5 已完成"
+    ],
+    "preview": "必要的环境变量 确保 .env 文件包含以下配置（参考 .env.example）： 变量 必填 说明 默认值 DATABASE_URL 是 数据库连接字符串 - QUEUE_MODE 否 队列模式 mock OBJECT_STORAGE_MODE 否 存储模式 local LOCAL_STORAGE_PATH 否 本地存储路径 ./exports EXPORT_TIMEOUT_MS 否 导出超时时间(ms) 300000 检查配置加载 可以在开发环境中临时添加调试代码，检查环境变量是否正确加载： typescript 1 2 console.log ('Queue mode:', process.env. QUEUE_MODE); console.log ('Storage mode:', process.env. OBJECT_STORAGE_MOD E); 清理和重置 如果以上方法都无法解决问题，可以尝试清理并重置： bash 1 2 3 4 5 6 7 8 9 10 11 # 清理构建缓存 rm -rf .next # 清理导出文件（可 选） rm -rf exports # 重置数据库（谨慎操 作） # npx prisma migrate reset # 重启开发服务器 npm run dev 资源管理器 文件 download-file\\[key] route.ts route.ts export-center page.tsx globals.css layout.tsx page.tsx components export-center.tsx lib db.ts export-service.ts portal.ts queue-mock.ts storage.ts .env.example package-lock.json package.json postcss.config.js README.md tailwind.config.ts TROUBLESHOOTING.md tsconfig.json tsconfig.tsbuildinfo api\\export app src 大纲 时间线 Cue-Pro 暂无编辑建议，请先进行编码操作… 已处理 0/0 个变更点 Claude Code Codex 24 0 DISK 99% CUE"
+  },
+  "screenshotPath": "D:\\workplace\\openclaw-trae\\out\\trae_marking\\session_probe_diagnostics\\T042_r3_poll_4.png",
+  "error": null,
+  "diagnostics": {
+    "title": "TROUBLESHOOTING.md (Preview) - T042 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "contentCount": 3,
+    "composerTop": 142,
+    "labelCount": 0,
+    "candidateCount": 102,
+    "candidates": [
+      {
+        "score": 14,
+        "tag": "svg",
+        "className": "",
+        "text": "",
+        "rect": {
+          "left": 20.666667938232422,
+          "top": 63.66666793823242,
+          "right": 36.66666793823242,
+          "bottom": 79.66666793823242,
+          "width": 16,
+          "height": 16,
+          "x": 28.666667938232422,
+          "y": 71.66666793823242
+        },
+        "contentText": "让我先了解一下当前项目的结构，看看已经有哪些文件，然后再进行工程化补充。T042src\\app\\api\\export\\download\\[id]\\route.tsThought让我继续查看更多相关文件，了解项目的完整架构。src\\lib\\export-service.tssrc\\app\\api\\export\\route"
+      },
+      {
+        "score": 14,
+        "tag": "svg",
+        "className": "",
+        "text": "",
+        "rect": {
+          "left": 20.666667938232422,
+          "top": 63.66666793823242,
+          "right": 36.66666793823242,
+          "bottom": 79.66666793823242,
+          "width": 16,
+          "height": 16,
+          "x": 28.666667938232422,
+          "y": 71.66666793823242
+        },
+        "contentText": "SOLO Coder思考过程让我先了解一下当前项目的结构，看看已经有哪些文件，然后再进行工程化补充。T042src\\app\\api\\export\\download\\[id]\\route.tsThought让我继续查看更多相关文件，了解项目的完整架构。src\\lib\\export-service.tssrc\\app\\ap"
+      },
+      {
+        "score": 16,
+        "tag": "action-label",
+        "className": "codicon codicon-icube-PanelLeft",
+        "text": "codicon codicon-icube-PanelLeft",
+        "rect": {
+          "left": 371.3125,
+          "top": 12,
+          "right": 386.6770839691162,
+          "bottom": 28,
+          "width": 15.364583969116211,
+          "height": 16,
+          "x": 378.9947919845581,
+          "y": 20
+        },
+        "contentText": "让我先了解一下当前项目的结构，看看已经有哪些文件，然后再进行工程化补充。T042src\\app\\api\\export\\download\\[id]\\route.tsThought让我继续查看更多相关文件，了解项目的完整架构。src\\lib\\export-service.tssrc\\app\\api\\export\\route"
+      },
+      {
+        "score": 16,
+        "tag": "action-label",
+        "className": "codicon codicon-icube-PanelLeft",
+        "text": "codicon codicon-icube-PanelLeft",
+        "rect": {
+          "left": 371.3125,
+          "top": 12,
+          "right": 386.6770839691162,
+          "bottom": 28,
+          "width": 15.364583969116211,
+          "height": 16,
+          "x": 378.9947919845581,
+          "y": 20
+        },
+        "contentText": "让我先了解一下当前项目的结构，看看已经有哪些文件，然后再进行工程化补充。T042src\\app\\api\\export\\download\\[id]\\route.tsThought让我继续查看更多相关文件，了解项目的完整架构。src\\lib\\export-service.tssrc\\app\\api\\export\\route"
+      },
+      {
+        "score": 16,
+        "tag": "action-label",
+        "className": "codicon codicon-icube-PanelLeft",
+        "text": "codicon codicon-icube-PanelLeft",
+        "rect": {
+          "left": 371.3125,
+          "top": 12,
+          "right": 386.6770839691162,
+          "bottom": 28,
+          "width": 15.364583969116211,
+          "height": 16,
+          "x": 378.9947919845581,
+          "y": 20
+        },
+        "contentText": "SOLO Coder思考过程让我先了解一下当前项目的结构，看看已经有哪些文件，然后再进行工程化补充。T042src\\app\\api\\export\\download\\[id]\\route.tsThought让我继续查看更多相关文件，了解项目的完整架构。src\\lib\\export-service.tssrc\\app\\ap"
+      },
+      {
+        "score": 19,
+        "tag": "div",
+        "className": "trae-ai-title action-item-no-bg",
+        "text": "trae-ai-title action-item-no-bg TRAE",
+        "rect": {
+          "left": 407,
+          "top": -17.33333396911621,
+          "right": 453.7291679382324,
+          "bottom": 10.666666030883789,
+          "width": 46.72916793823242,
+          "height": 28,
+          "x": 430.3645839691162,
+          "y": -3.333333969116211
+        },
+        "contentText": "让我先了解一下当前项目的结构，看看已经有哪些文件，然后再进行工程化补充。T042src\\app\\api\\export\\download\\[id]\\route.tsThought让我继续查看更多相关文件，了解项目的完整架构。src\\lib\\export-service.tssrc\\app\\api\\export\\route"
+      },
+      {
+        "score": 19,
+        "tag": "a",
+        "className": "action-label codicon",
+        "text": "TRAE action-label codicon TRAE",
+        "rect": {
+          "left": 415,
+          "top": -13.333333969116211,
+          "right": 445.7291679382324,
+          "bottom": 6.666666030883789,
+          "width": 30.729167938232422,
+          "height": 20,
+          "x": 430.3645839691162,
+          "y": -3.333333969116211
+        },
+        "contentText": "让我先了解一下当前项目的结构，看看已经有哪些文件，然后再进行工程化补充。T042src\\app\\api\\export\\download\\[id]\\route.tsThought让我继续查看更多相关文件，了解项目的完整架构。src\\lib\\export-service.tssrc\\app\\api\\export\\route"
+      },
+      {
+        "score": 19,
+        "tag": "div",
+        "className": "trae-ai-title action-item-no-bg",
+        "text": "trae-ai-title action-item-no-bg TRAE",
+        "rect": {
+          "left": 407,
+          "top": -17.33333396911621,
+          "right": 453.7291679382324,
+          "bottom": 10.666666030883789,
+          "width": 46.72916793823242,
+          "height": 28,
+          "x": 430.3645839691162,
+          "y": -3.333333969116211
+        },
+        "contentText": "让我先了解一下当前项目的结构，看看已经有哪些文件，然后再进行工程化补充。T042src\\app\\api\\export\\download\\[id]\\route.tsThought让我继续查看更多相关文件，了解项目的完整架构。src\\lib\\export-service.tssrc\\app\\api\\export\\route"
+      },
+      {
+        "score": 19,
+        "tag": "a",
+        "className": "action-label codicon",
+        "text": "TRAE action-label codicon TRAE",
+        "rect": {
+          "left": 415,
+          "top": -13.333333969116211,
+          "right": 445.7291679382324,
+          "bottom": 6.666666030883789,
+          "width": 30.729167938232422,
+          "height": 20,
+          "x": 430.3645839691162,
+          "y": -3.333333969116211
+        },
+        "contentText": "让我先了解一下当前项目的结构，看看已经有哪些文件，然后再进行工程化补充。T042src\\app\\api\\export\\download\\[id]\\route.tsThought让我继续查看更多相关文件，了解项目的完整架构。src\\lib\\export-service.tssrc\\app\\api\\export\\route"
+      },
+      {
+        "score": 19,
+        "tag": "div",
+        "className": "trae-ai-title action-item-no-bg",
+        "text": "trae-ai-title action-item-no-bg TRAE",
+        "rect": {
+          "left": 407,
+          "top": -17.33333396911621,
+          "right": 453.7291679382324,
+          "bottom": 10.666666030883789,
+          "width": 46.72916793823242,
+          "height": 28,
+          "x": 430.3645839691162,
+          "y": -3.333333969116211
+        },
+        "contentText": "SOLO Coder思考过程让我先了解一下当前项目的结构，看看已经有哪些文件，然后再进行工程化补充。T042src\\app\\api\\export\\download\\[id]\\route.tsThought让我继续查看更多相关文件，了解项目的完整架构。src\\lib\\export-service.tssrc\\app\\ap"
+      },
+      {
+        "score": 19,
+        "tag": "a",
+        "className": "action-label codicon",
+        "text": "TRAE action-label codicon TRAE",
+        "rect": {
+          "left": 415,
+          "top": -13.333333969116211,
+          "right": 445.7291679382324,
+          "bottom": 6.666666030883789,
+          "width": 30.729167938232422,
+          "height": 20,
+          "x": 430.3645839691162,
+          "y": -3.333333969116211
+        },
+        "contentText": "SOLO Coder思考过程让我先了解一下当前项目的结构，看看已经有哪些文件，然后再进行工程化补充。T042src\\app\\api\\export\\download\\[id]\\route.tsThought让我继续查看更多相关文件，了解项目的完整架构。src\\lib\\export-service.tssrc\\app\\ap"
+      },
+      {
+        "score": 19,
+        "tag": "div",
+        "className": "menubar-menu-title toolbar-toggle-more codicon codicon-icube-menuToggle",
+        "text": "menubar-menu-title toolbar-toggle-more codicon codicon-icube-menuToggle",
+        "rect": {
+          "left": 76,
+          "top": -1.6666667461395264,
+          "right": 112,
+          "bottom": 26.333333253860474,
+          "width": 36,
+          "height": 28,
+          "x": 94,
+          "y": 12.333333253860474
+        },
+        "contentText": "让我先了解一下当前项目的结构，看看已经有哪些文件，然后再进行工程化补充。T042src\\app\\api\\export\\download\\[id]\\route.tsThought让我继续查看更多相关文件，了解项目的完整架构。src\\lib\\export-service.tssrc\\app\\api\\export\\route"
+      },
+      {
+        "score": 19,
+        "tag": "div",
+        "className": "menubar-menu-title toolbar-toggle-more codicon codicon-icube-menuToggle",
+        "text": "menubar-menu-title toolbar-toggle-more codicon codicon-icube-menuToggle",
+        "rect": {
+          "left": 76,
+          "top": -1.6666667461395264,
+          "right": 112,
+          "bottom": 26.333333253860474,
+          "width": 36,
+          "height": 28,
+          "x": 94,
+          "y": 12.333333253860474
+        },
+        "contentText": "让我先了解一下当前项目的结构，看看已经有哪些文件，然后再进行工程化补充。T042src\\app\\api\\export\\download\\[id]\\route.tsThought让我继续查看更多相关文件，了解项目的完整架构。src\\lib\\export-service.tssrc\\app\\api\\export\\route"
+      },
+      {
+        "score": 19,
+        "tag": "div",
+        "className": "menubar-menu-title toolbar-toggle-more codicon codicon-icube-menuToggle",
+        "text": "menubar-menu-title toolbar-toggle-more codicon codicon-icube-menuToggle",
+        "rect": {
+          "left": 76,
+          "top": -1.6666667461395264,
+          "right": 112,
+          "bottom": 26.333333253860474,
+          "width": 36,
+          "height": 28,
+          "x": 94,
+          "y": 12.333333253860474
+        },
+        "contentText": "SOLO Coder思考过程让我先了解一下当前项目的结构，看看已经有哪些文件，然后再进行工程化补充。T042src\\app\\api\\export\\download\\[id]\\route.tsThought让我继续查看更多相关文件，了解项目的完整架构。src\\lib\\export-service.tssrc\\app\\ap"
+      },
+      {
+        "score": 19,
+        "tag": "span",
+        "className": "codicon codicon-icube-SoloSwitch",
+        "text": "codicon codicon-icube-SoloSwitch",
+        "rect": {
+          "left": 54,
+          "top": 11,
+          "right": 70,
+          "bottom": 27,
+          "width": 16,
+          "height": 16,
+          "x": 62,
+          "y": 19
+        },
+        "contentText": "让我先了解一下当前项目的结构，看看已经有哪些文件，然后再进行工程化补充。T042src\\app\\api\\export\\download\\[id]\\route.tsThought让我继续查看更多相关文件，了解项目的完整架构。src\\lib\\export-service.tssrc\\app\\api\\export\\route"
+      },
+      {
+        "score": 19,
+        "tag": "span",
+        "className": "codicon codicon-icube-SoloSwitch",
+        "text": "codicon codicon-icube-SoloSwitch",
+        "rect": {
+          "left": 54,
+          "top": 11,
+          "right": 70,
+          "bottom": 27,
+          "width": 16,
+          "height": 16,
+          "x": 62,
+          "y": 19
+        },
+        "contentText": "让我先了解一下当前项目的结构，看看已经有哪些文件，然后再进行工程化补充。T042src\\app\\api\\export\\download\\[id]\\route.tsThought让我继续查看更多相关文件，了解项目的完整架构。src\\lib\\export-service.tssrc\\app\\api\\export\\route"
+      },
+      {
+        "score": 19,
+        "tag": "span",
+        "className": "codicon codicon-icube-SoloSwitch",
+        "text": "codicon codicon-icube-SoloSwitch",
+        "rect": {
+          "left": 54,
+          "top": 11,
+          "right": 70,
+          "bottom": 27,
+          "width": 16,
+          "height": 16,
+          "x": 62,
+          "y": 19
+        },
+        "contentText": "SOLO Coder思考过程让我先了解一下当前项目的结构，看看已经有哪些文件，然后再进行工程化补充。T042src\\app\\api\\export\\download\\[id]\\route.tsThought让我继续查看更多相关文件，了解项目的完整架构。src\\lib\\export-service.tssrc\\app\\ap"
+      },
+      {
+        "score": 19,
+        "tag": "div",
+        "className": "index-module__new-task-icon___s7jgW",
+        "text": "index-module__new-task-icon___s7jgW",
+        "rect": {
+          "left": 20.666667938232422,
+          "top": 63.66666793823242,
+          "right": 36.66666793823242,
+          "bottom": 79.66666793823242,
+          "width": 16,
+          "height": 16,
+          "x": 28.666667938232422,
+          "y": 71.66666793823242
+        },
+        "contentText": "让我先了解一下当前项目的结构，看看已经有哪些文件，然后再进行工程化补充。T042src\\app\\api\\export\\download\\[id]\\route.tsThought让我继续查看更多相关文件，了解项目的完整架构。src\\lib\\export-service.tssrc\\app\\api\\export\\route"
+      },
+      {
+        "score": 19,
+        "tag": "div",
+        "className": "index-module__new-task-icon___s7jgW",
+        "text": "index-module__new-task-icon___s7jgW",
+        "rect": {
+          "left": 20.666667938232422,
+          "top": 63.66666793823242,
+          "right": 36.66666793823242,
+          "bottom": 79.66666793823242,
+          "width": 16,
+          "height": 16,
+          "x": 28.666667938232422,
+          "y": 71.66666793823242
+        },
+        "contentText": "让我先了解一下当前项目的结构，看看已经有哪些文件，然后再进行工程化补充。T042src\\app\\api\\export\\download\\[id]\\route.tsThought让我继续查看更多相关文件，了解项目的完整架构。src\\lib\\export-service.tssrc\\app\\api\\export\\route"
+      },
+      {
+        "score": 19,
+        "tag": "div",
+        "className": "index-module__new-task-icon___s7jgW",
+        "text": "index-module__new-task-icon___s7jgW",
+        "rect": {
+          "left": 20.666667938232422,
+          "top": 63.66666793823242,
+          "right": 36.66666793823242,
+          "bottom": 79.66666793823242,
+          "width": 16,
+          "height": 16,
+          "x": 28.666667938232422,
+          "y": 71.66666793823242
+        },
+        "contentText": "SOLO Coder思考过程让我先了解一下当前项目的结构，看看已经有哪些文件，然后再进行工程化补充。T042src\\app\\api\\export\\download\\[id]\\route.tsThought让我继续查看更多相关文件，了解项目的完整架构。src\\lib\\export-service.tssrc\\app\\ap"
+      }
+    ]
+  }
+}

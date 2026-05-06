@@ -1,0 +1,397 @@
+{
+  "ok": false,
+  "sessionId": "",
+  "clipboardPreview": "",
+  "copyAttempt": null,
+  "target": {
+    "title": "error_report.py - T021 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "inspectedTargetCount": 4,
+    "browser": "Chrome/142.0.7444.235"
+  },
+  "sessionIdSource": "",
+  "domScan": {
+    "sessionIds": [],
+    "sourceCount": 0,
+    "sources": []
+  },
+  "busyScan": {
+    "isBusy": true,
+    "topTaskCard": {
+      "text": "修复温度缺失值导致拟合 NaN 进行中 13:58",
+      "rect": {
+        "left": 12,
+        "top": 131,
+        "right": 387,
+        "bottom": 193,
+        "width": 375,
+        "height": 62,
+        "x": 199.5,
+        "y": 162
+      }
+    },
+    "busyTerms": [
+      "进行中"
+    ],
+    "incompletePlans": [
+      "0/6 已完成",
+      "1/6 已完成",
+      "2/6 已完成",
+      "3/6 已完成",
+      "4/6 已完成"
+    ],
+    "preview": " class ErrorReport: @dataclass class AnomalousIntervalInfo: \"\"\"异常区间信息\"\"\" label: str status: IntervalStatus error_message: str Alt+N Alt+Y Alt+N Alt+Y from .core import TemperatureFitter, DegradationModel 各区间的误差指标字典 self.calculate_for_interval(label) if not self._interval_errors: return \"没有可用的误差数据\" # 表头 header = f\"{'温度区间':<15} {'RMSE':<10} {'MAE':<10} {'MAPE(%)':<10} {'R²':<10}\" lines.append(header) lines.append(\"-\" * 60) # 各区间数据 for label, metrics in self._interval_errors.items(): line = (f\"{label:<15} \" f\"{metrics.rmse:<10.6f} \" f\"{metrics.mae:<10.6f} \" f\"{metrics.mape:<10.4f} \" f\"{metrics.r2:<10.6f}\") lines.append(line) result = {} result[label] = { 资源管理器 文件 .pytest_cache src\\battery_simulator __pycache__ __init__.py core.py error_report.py exceptions.py parameter_export.py tests __pycache__ test_battery_simulator.py main.py pyproject.toml requirements.txt verify_project.py 大纲 时间线 Cue-Pro 暂无编辑建议，请先进行编码操作… 已处理 0/0 个变更点 Claude Code Codex 0 0 DISK 99% CUE Python CRLF UTF-8 空格: 4 行 1，列 1"
+  },
+  "screenshotPath": "D:\\workplace\\openclaw-trae\\out\\trae_marking\\session_probe_diagnostics\\account_1_T021_round_2_monitor_4.png",
+  "error": null,
+  "diagnostics": {
+    "title": "error_report.py - T021 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "contentCount": 3,
+    "composerTop": 724,
+    "labelCount": 0,
+    "candidateCount": 408,
+    "candidates": [
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 427,
+          "right": 464,
+          "bottom": 443,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 435
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前代码的结构，特别是温度数据处理和拟合逻辑，以便分析根因。让我查看相关文件。verify_project.py在工作区搜索 '**/*.py'Thought让我查看核心代码文件，特别是 TemperatureFitter 和 ErrorReport 类的实现。src\\batte"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 451,
+          "right": 464,
+          "bottom": 467,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 459
+        },
+        "contentText": "我需要先了解当前代码的结构，特别是温度数据处理和拟合逻辑，以便分析根因。让我查看相关文件。verify_project.py在工作区搜索 '**/*.py'Thought让我查看核心代码文件，特别是 TemperatureFitter 和 ErrorReport 类的实现。src\\battery_simulator\\c"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 451,
+          "right": 464,
+          "bottom": 467,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 459
+        },
+        "contentText": "我需要先了解当前代码的结构，特别是温度数据处理和拟合逻辑，以便分析根因。让我查看相关文件。verify_project.py在工作区搜索 '**/*.py'Thought让我查看核心代码文件，特别是 TemperatureFitter 和 ErrorReport 类的实现。src\\battery_simulator\\c"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 451,
+          "right": 464,
+          "bottom": 467,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 459
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前代码的结构，特别是温度数据处理和拟合逻辑，以便分析根因。让我查看相关文件。verify_project.py在工作区搜索 '**/*.py'Thought让我查看核心代码文件，特别是 TemperatureFitter 和 ErrorReport 类的实现。src\\batte"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 475,
+          "right": 464,
+          "bottom": 491,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 483
+        },
+        "contentText": "我需要先了解当前代码的结构，特别是温度数据处理和拟合逻辑，以便分析根因。让我查看相关文件。verify_project.py在工作区搜索 '**/*.py'Thought让我查看核心代码文件，特别是 TemperatureFitter 和 ErrorReport 类的实现。src\\battery_simulator\\c"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 475,
+          "right": 464,
+          "bottom": 491,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 483
+        },
+        "contentText": "我需要先了解当前代码的结构，特别是温度数据处理和拟合逻辑，以便分析根因。让我查看相关文件。verify_project.py在工作区搜索 '**/*.py'Thought让我查看核心代码文件，特别是 TemperatureFitter 和 ErrorReport 类的实现。src\\battery_simulator\\c"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 475,
+          "right": 464,
+          "bottom": 491,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 483
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前代码的结构，特别是温度数据处理和拟合逻辑，以便分析根因。让我查看相关文件。verify_project.py在工作区搜索 '**/*.py'Thought让我查看核心代码文件，特别是 TemperatureFitter 和 ErrorReport 类的实现。src\\batte"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-icon active",
+        "text": "icd-tasks-list-icon active",
+        "rect": {
+          "left": 448,
+          "top": 505,
+          "right": 464,
+          "bottom": 521,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 513
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前代码的结构，特别是温度数据处理和拟合逻辑，以便分析根因。让我查看相关文件。verify_project.py在工作区搜索 '**/*.py'Thought让我查看核心代码文件，特别是 TemperatureFitter 和 ErrorReport 类的实现。src\\batte"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 531,
+          "right": 464,
+          "bottom": 547,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 539
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前代码的结构，特别是温度数据处理和拟合逻辑，以便分析根因。让我查看相关文件。verify_project.py在工作区搜索 '**/*.py'Thought让我查看核心代码文件，特别是 TemperatureFitter 和 ErrorReport 类的实现。src\\batte"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 555,
+          "right": 464,
+          "bottom": 571,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 563
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前代码的结构，特别是温度数据处理和拟合逻辑，以便分析根因。让我查看相关文件。verify_project.py在工作区搜索 '**/*.py'Thought让我查看核心代码文件，特别是 TemperatureFitter 和 ErrorReport 类的实现。src\\batte"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-icon active",
+        "text": "icd-tasks-list-icon active",
+        "rect": {
+          "left": 448,
+          "top": 575,
+          "right": 464,
+          "bottom": 591,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 583
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前代码的结构，特别是温度数据处理和拟合逻辑，以便分析根因。让我查看相关文件。verify_project.py在工作区搜索 '**/*.py'Thought让我查看核心代码文件，特别是 TemperatureFitter 和 ErrorReport 类的实现。src\\batte"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 579,
+          "right": 464,
+          "bottom": 595,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 587
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前代码的结构，特别是温度数据处理和拟合逻辑，以便分析根因。让我查看相关文件。verify_project.py在工作区搜索 '**/*.py'Thought让我查看核心代码文件，特别是 TemperatureFitter 和 ErrorReport 类的实现。src\\batte"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 601,
+          "right": 464,
+          "bottom": 617,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 609
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前代码的结构，特别是温度数据处理和拟合逻辑，以便分析根因。让我查看相关文件。verify_project.py在工作区搜索 '**/*.py'Thought让我查看核心代码文件，特别是 TemperatureFitter 和 ErrorReport 类的实现。src\\batte"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 448,
+          "top": 603,
+          "right": 464,
+          "bottom": 619,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 611
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前代码的结构，特别是温度数据处理和拟合逻辑，以便分析根因。让我查看相关文件。verify_project.py在工作区搜索 '**/*.py'Thought让我查看核心代码文件，特别是 TemperatureFitter 和 ErrorReport 类的实现。src\\batte"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 625,
+          "right": 464,
+          "bottom": 641,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 633
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前代码的结构，特别是温度数据处理和拟合逻辑，以便分析根因。让我查看相关文件。verify_project.py在工作区搜索 '**/*.py'Thought让我查看核心代码文件，特别是 TemperatureFitter 和 ErrorReport 类的实现。src\\batte"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 627,
+          "right": 464,
+          "bottom": 643,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 635
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前代码的结构，特别是温度数据处理和拟合逻辑，以便分析根因。让我查看相关文件。verify_project.py在工作区搜索 '**/*.py'Thought让我查看核心代码文件，特别是 TemperatureFitter 和 ErrorReport 类的实现。src\\batte"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 649,
+          "right": 464,
+          "bottom": 665,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 657
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前代码的结构，特别是温度数据处理和拟合逻辑，以便分析根因。让我查看相关文件。verify_project.py在工作区搜索 '**/*.py'Thought让我查看核心代码文件，特别是 TemperatureFitter 和 ErrorReport 类的实现。src\\batte"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 448,
+          "top": 651,
+          "right": 464,
+          "bottom": 667,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 659
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前代码的结构，特别是温度数据处理和拟合逻辑，以便分析根因。让我查看相关文件。verify_project.py在工作区搜索 '**/*.py'Thought让我查看核心代码文件，特别是 TemperatureFitter 和 ErrorReport 类的实现。src\\batte"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 448,
+          "top": 673,
+          "right": 464,
+          "bottom": 689,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 681
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前代码的结构，特别是温度数据处理和拟合逻辑，以便分析根因。让我查看相关文件。verify_project.py在工作区搜索 '**/*.py'Thought让我查看核心代码文件，特别是 TemperatureFitter 和 ErrorReport 类的实现。src\\batte"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 448,
+          "top": 697,
+          "right": 464,
+          "bottom": 713,
+          "width": 16,
+          "height": 16,
+          "x": 456,
+          "y": 705
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前代码的结构，特别是温度数据处理和拟合逻辑，以便分析根因。让我查看相关文件。verify_project.py在工作区搜索 '**/*.py'Thought让我查看核心代码文件，特别是 TemperatureFitter 和 ErrorReport 类的实现。src\\batte"
+      }
+    ]
+  }
+}

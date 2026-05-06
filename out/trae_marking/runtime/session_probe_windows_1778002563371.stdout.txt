@@ -1,0 +1,398 @@
+{
+  "ok": false,
+  "sessionId": "",
+  "clipboardPreview": "",
+  "copyAttempt": null,
+  "target": {
+    "title": "eventMock.test.ts - T030 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "inspectedTargetCount": 4,
+    "browser": "Chrome/142.0.7444.235"
+  },
+  "sessionIdSource": "",
+  "domScan": {
+    "sessionIds": [],
+    "sourceCount": 0,
+    "sources": []
+  },
+  "busyScan": {
+    "isBusy": true,
+    "topTaskCard": {
+      "text": "Admin Web 实时事件面板工程化 进行中 01:31",
+      "rect": {
+        "left": 12,
+        "top": 130.33334350585938,
+        "right": 387,
+        "bottom": 191.66667938232422,
+        "width": 375,
+        "height": 61.333335876464844,
+        "x": 199.5,
+        "y": 161.0000114440918
+      }
+    },
+    "busyTerms": [
+      "进行中",
+      "思考中"
+    ],
+    "incompletePlans": [
+      "0/7 已完成",
+      "1/7 已完成",
+      "2/7 已完成",
+      "3/7 已完成",
+      "4/7 已完成"
+    ],
+    "preview": "nt.status).toBe(EventStatus.ACTIVE); expect(event.createdAt).toBeInstanceOf(Date); expect(event.updatedAt).toBeInstanceOf(Date); }); it('should generate delayed order event when specified', () => { const event = generateMockEvent(EventType.DELAYED_ORDER); expect(event.type).toBe(EventType.DELAYED_ORDER); expect('orderId' in event).toBe(true); expect('orderNumber' in event).toBe(true); expect('customerName' in event).toBe(true); expect('delayMinutes' in event).toBe(true); }); it('should generate inventory alert event when specified', () => { const event = generateMockEvent(EventType.INVENTORY_ALERT); expect(event.type).toBe(EventType.INVENTORY_ALERT); expect('sku' in event).toBe(true); Alt+N Alt+Y 资源管理器 文件 src api components mocks eventMock.ts state useOpsStore.ts types events.ts App.tsx tests eventMock.test.ts setup.ts .env.example package.json README.md vitest.config.ts 大纲 时间线 Cue-Pro 暂无编辑建议，请先进行编码操作… 已处理 0/0 个变更点 Claude Code Codex 22 0 DISK 99% CUE TypeScript CRLF UTF-8 空格: 4 行 1，列 1"
+  },
+  "screenshotPath": "D:\\workplace\\openclaw-trae\\out\\trae_marking\\session_probe_diagnostics\\T030_r1_diag_06.png",
+  "error": null,
+  "diagnostics": {
+    "title": "eventMock.test.ts - T030 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "contentCount": 3,
+    "composerTop": 725.3333740234375,
+    "labelCount": 0,
+    "candidateCount": 348,
+    "candidates": [
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-icon active",
+        "text": "icd-tasks-list-icon active",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 314.3333435058594,
+          "right": 463.66668701171875,
+          "bottom": 330.3333435058594,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 322.3333435058594
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构和技术栈，然后制定详细的工程化计划。让我先探索项目目录结构。T030Thought让我查看项目的关键文件，了解技术栈和现有配置。package.jsonREADME.mdsrc\\App.tsxsrc\\state\\useOpsStore.tsThought现在我了解了"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 340.3333435058594,
+          "right": 463.66668701171875,
+          "bottom": 356.3333435058594,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 348.3333435058594
+        },
+        "contentText": "我需要先了解当前项目的结构和技术栈，然后制定详细的工程化计划。让我先探索项目目录结构。T030Thought让我查看项目的关键文件，了解技术栈和现有配置。package.jsonREADME.mdsrc\\App.tsxsrc\\state\\useOpsStore.tsThought现在我了解了项目结构和技术栈。这是一个 "
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 340.3333435058594,
+          "right": 463.66668701171875,
+          "bottom": 356.3333435058594,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 348.3333435058594
+        },
+        "contentText": "我需要先了解当前项目的结构和技术栈，然后制定详细的工程化计划。让我先探索项目目录结构。T030Thought让我查看项目的关键文件，了解技术栈和现有配置。package.jsonREADME.mdsrc\\App.tsxsrc\\state\\useOpsStore.tsThought现在我了解了项目结构和技术栈。这是一个 "
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 340.3333435058594,
+          "right": 463.66668701171875,
+          "bottom": 356.3333435058594,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 348.3333435058594
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构和技术栈，然后制定详细的工程化计划。让我先探索项目目录结构。T030Thought让我查看项目的关键文件，了解技术栈和现有配置。package.jsonREADME.mdsrc\\App.tsxsrc\\state\\useOpsStore.tsThought现在我了解了"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 364.3333435058594,
+          "right": 463.66668701171875,
+          "bottom": 380.3333435058594,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 372.3333435058594
+        },
+        "contentText": "我需要先了解当前项目的结构和技术栈，然后制定详细的工程化计划。让我先探索项目目录结构。T030Thought让我查看项目的关键文件，了解技术栈和现有配置。package.jsonREADME.mdsrc\\App.tsxsrc\\state\\useOpsStore.tsThought现在我了解了项目结构和技术栈。这是一个 "
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 364.3333435058594,
+          "right": 463.66668701171875,
+          "bottom": 380.3333435058594,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 372.3333435058594
+        },
+        "contentText": "我需要先了解当前项目的结构和技术栈，然后制定详细的工程化计划。让我先探索项目目录结构。T030Thought让我查看项目的关键文件，了解技术栈和现有配置。package.jsonREADME.mdsrc\\App.tsxsrc\\state\\useOpsStore.tsThought现在我了解了项目结构和技术栈。这是一个 "
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 364.3333435058594,
+          "right": 463.66668701171875,
+          "bottom": 380.3333435058594,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 372.3333435058594
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构和技术栈，然后制定详细的工程化计划。让我先探索项目目录结构。T030Thought让我查看项目的关键文件，了解技术栈和现有配置。package.jsonREADME.mdsrc\\App.tsxsrc\\state\\useOpsStore.tsThought现在我了解了"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 388.3333435058594,
+          "right": 463.66668701171875,
+          "bottom": 404.3333435058594,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 396.3333435058594
+        },
+        "contentText": "我需要先了解当前项目的结构和技术栈，然后制定详细的工程化计划。让我先探索项目目录结构。T030Thought让我查看项目的关键文件，了解技术栈和现有配置。package.jsonREADME.mdsrc\\App.tsxsrc\\state\\useOpsStore.tsThought现在我了解了项目结构和技术栈。这是一个 "
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 388.3333435058594,
+          "right": 463.66668701171875,
+          "bottom": 404.3333435058594,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 396.3333435058594
+        },
+        "contentText": "我需要先了解当前项目的结构和技术栈，然后制定详细的工程化计划。让我先探索项目目录结构。T030Thought让我查看项目的关键文件，了解技术栈和现有配置。package.jsonREADME.mdsrc\\App.tsxsrc\\state\\useOpsStore.tsThought现在我了解了项目结构和技术栈。这是一个 "
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 388.3333435058594,
+          "right": 463.66668701171875,
+          "bottom": 404.3333435058594,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 396.3333435058594
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构和技术栈，然后制定详细的工程化计划。让我先探索项目目录结构。T030Thought让我查看项目的关键文件，了解技术栈和现有配置。package.jsonREADME.mdsrc\\App.tsxsrc\\state\\useOpsStore.tsThought现在我了解了"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 412.3333435058594,
+          "right": 463.66668701171875,
+          "bottom": 428.3333435058594,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 420.3333435058594
+        },
+        "contentText": "我需要先了解当前项目的结构和技术栈，然后制定详细的工程化计划。让我先探索项目目录结构。T030Thought让我查看项目的关键文件，了解技术栈和现有配置。package.jsonREADME.mdsrc\\App.tsxsrc\\state\\useOpsStore.tsThought现在我了解了项目结构和技术栈。这是一个 "
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 412.3333435058594,
+          "right": 463.66668701171875,
+          "bottom": 428.3333435058594,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 420.3333435058594
+        },
+        "contentText": "我需要先了解当前项目的结构和技术栈，然后制定详细的工程化计划。让我先探索项目目录结构。T030Thought让我查看项目的关键文件，了解技术栈和现有配置。package.jsonREADME.mdsrc\\App.tsxsrc\\state\\useOpsStore.tsThought现在我了解了项目结构和技术栈。这是一个 "
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 412.3333435058594,
+          "right": 463.66668701171875,
+          "bottom": 428.3333435058594,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 420.3333435058594
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构和技术栈，然后制定详细的工程化计划。让我先探索项目目录结构。T030Thought让我查看项目的关键文件，了解技术栈和现有配置。package.jsonREADME.mdsrc\\App.tsxsrc\\state\\useOpsStore.tsThought现在我了解了"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 436.3333435058594,
+          "right": 463.66668701171875,
+          "bottom": 452.3333435058594,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 444.3333435058594
+        },
+        "contentText": "我需要先了解当前项目的结构和技术栈，然后制定详细的工程化计划。让我先探索项目目录结构。T030Thought让我查看项目的关键文件，了解技术栈和现有配置。package.jsonREADME.mdsrc\\App.tsxsrc\\state\\useOpsStore.tsThought现在我了解了项目结构和技术栈。这是一个 "
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 436.3333435058594,
+          "right": 463.66668701171875,
+          "bottom": 452.3333435058594,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 444.3333435058594
+        },
+        "contentText": "我需要先了解当前项目的结构和技术栈，然后制定详细的工程化计划。让我先探索项目目录结构。T030Thought让我查看项目的关键文件，了解技术栈和现有配置。package.jsonREADME.mdsrc\\App.tsxsrc\\state\\useOpsStore.tsThought现在我了解了项目结构和技术栈。这是一个 "
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 436.3333435058594,
+          "right": 463.66668701171875,
+          "bottom": 452.3333435058594,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 444.3333435058594
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构和技术栈，然后制定详细的工程化计划。让我先探索项目目录结构。T030Thought让我查看项目的关键文件，了解技术栈和现有配置。package.jsonREADME.mdsrc\\App.tsxsrc\\state\\useOpsStore.tsThought现在我了解了"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 460.3333435058594,
+          "right": 463.66668701171875,
+          "bottom": 476.3333435058594,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 468.3333435058594
+        },
+        "contentText": "我需要先了解当前项目的结构和技术栈，然后制定详细的工程化计划。让我先探索项目目录结构。T030Thought让我查看项目的关键文件，了解技术栈和现有配置。package.jsonREADME.mdsrc\\App.tsxsrc\\state\\useOpsStore.tsThought现在我了解了项目结构和技术栈。这是一个 "
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 460.3333435058594,
+          "right": 463.66668701171875,
+          "bottom": 476.3333435058594,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 468.3333435058594
+        },
+        "contentText": "我需要先了解当前项目的结构和技术栈，然后制定详细的工程化计划。让我先探索项目目录结构。T030Thought让我查看项目的关键文件，了解技术栈和现有配置。package.jsonREADME.mdsrc\\App.tsxsrc\\state\\useOpsStore.tsThought现在我了解了项目结构和技术栈。这是一个 "
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 460.3333435058594,
+          "right": 463.66668701171875,
+          "bottom": 476.3333435058594,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 468.3333435058594
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构和技术栈，然后制定详细的工程化计划。让我先探索项目目录结构。T030Thought让我查看项目的关键文件，了解技术栈和现有配置。package.jsonREADME.mdsrc\\App.tsxsrc\\state\\useOpsStore.tsThought现在我了解了"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 484.3333435058594,
+          "right": 463.66668701171875,
+          "bottom": 500.3333435058594,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 492.3333435058594
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解当前项目的结构和技术栈，然后制定详细的工程化计划。让我先探索项目目录结构。T030Thought让我查看项目的关键文件，了解技术栈和现有配置。package.jsonREADME.mdsrc\\App.tsxsrc\\state\\useOpsStore.tsThought现在我了解了"
+      }
+    ]
+  }
+}

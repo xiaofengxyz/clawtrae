@@ -1,0 +1,43 @@
+{
+  "ok": false,
+  "sessionId": "",
+  "clipboardPreview": "X-Secret-Key",
+  "copyAttempt": null,
+  "target": {
+    "title": "app.py - T025 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "inspectedTargetCount": 5,
+    "browser": "Chrome/142.0.7444.235"
+  },
+  "sessionIdSource": "",
+  "domScan": {
+    "sessionIds": [],
+    "sourceCount": 0,
+    "sources": []
+  },
+  "busyScan": {
+    "isBusy": false,
+    "topTaskCard": {
+      "text": "修复跨天筛选和异常订单钻取 任务完成 22:15",
+      "rect": {
+        "left": 12,
+        "top": 130.33334350585938,
+        "right": 387,
+        "bottom": 191.66667938232422,
+        "width": 375,
+        "height": 61.333335876464844,
+        "x": 199.5,
+        "y": 161.0000114440918
+      }
+    },
+    "busyTerms": [],
+    "incompletePlans": [
+      "0/3 已完成",
+      "1/3 已完成",
+      "2/3 已完成"
+    ],
+    "preview": "01-10 比较时被正确包含。 问题2：异常订单 drilldown 在筛选为空时仍显示旧列表 根因：当筛选条件改变导致 exception-type-dropdown 的选项变化时，之前选择的 value 不会自动重置。 用户选择了\"延迟配送\"类型 改变筛选条件后，新的选项列表中没有\"延迟配送\" 但 selected_exception_type 仍然是\"延迟配送\" 导致 get_exception_orders 用旧的类型值过滤，显示空列表或错误数据 修复 (app.py)： 在 callback 的 Output 中添加 exception-type-dropdown 的 value (app.py:492)： Python 1 Output(\"exception-type-dropdown\", \"value\"), 在 update_dashboard 函数中添加验证逻辑 (app.py:544-546)： Python 1 2 3 available_type_values = [opt[\"value\"] for opt in exception_type_options] if selected_exception_type is not None and selected_exception_type not in available_type_values: selected_exception_type = None 在返回值中包含更新后的 selected_exception_type (app.py:568)： Python 1 selected_exception_type, 关键点：当新的筛选条件下，之前选中的异常类型不再可用时，自动将其重置为 None，确保 drilldown 显示正确的数据（所有可用的异常订单或空状态）。 产物汇总 2个文件已更改 +10 -2 查看变更 data_loader.py data_loader.py +10 -2 app.py app.py +0 -0 任务完成 代码变更 32% @SOLO Coder @ Seed-Code-DogFooding 实时跟随 PowerShell Extension powershell powershell 内置智能体 SOLO Coder SOLO Only 创建智能体"
+  },
+  "screenshotPath": "D:\\workplace\\openclaw-trae\\out\\trae_marking\\session_probe_diagnostics\\account_1_T025_round_2_click_avatar_425_239.png",
+  "error": "Clipboard did not contain a valid Trae Session ID."
+}

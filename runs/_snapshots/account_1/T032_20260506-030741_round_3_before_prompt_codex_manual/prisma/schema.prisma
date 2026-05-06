@@ -1,0 +1,147 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  name      String
+  role      UserRole @default(PARTNER)
+  teamId    String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  tickets   Ticket[]
+  replies   TicketReply[]
+  notes     InternalNote[]
+
+  @@map("users")
+}
+
+enum UserRole {
+  ADMIN
+  PARTNER
+  CUSTOMER
+}
+
+model Ticket {
+  id          String        @id @default(cuid())
+  title       String
+  description String
+  status      TicketStatus  @default(OPEN)
+  priority    TicketPriority
+  customerId  String
+  assigneeId  String?
+  teamId      String
+  slaPolicyId String
+  slaDeadline DateTime
+  createdAt   DateTime      @default(now())
+  updatedAt   DateTime      @updatedAt
+
+  customer    User          @relation("CustomerTickets", fields: [customerId], references: [id], onDelete: Cascade)
+  assignee    User?         @relation("AssigneeTickets", fields: [assigneeId], references: [id], onDelete: SetNull)
+  slaPolicy   SlaPolicy     @relation(fields: [slaPolicyId], references: [id])
+  replies     TicketReply[]
+  notes       InternalNote[]
+  escalations Escalation[]
+
+  @@map("tickets")
+}
+
+enum TicketStatus {
+  OPEN
+  IN_PROGRESS
+  RESOLVED
+  CLOSED
+  PAUSED
+}
+
+enum TicketPriority {
+  LOW
+  MEDIUM
+  HIGH
+  URGENT
+}
+
+model SlaPolicy {
+  id               String          @id @default(cuid())
+  name             String
+  description      String?
+  priority         TicketPriority
+  responseTimeHours Int
+  resolveTimeHours Int
+  isActive         Boolean         @default(true)
+  createdAt        DateTime        @default(now())
+  updatedAt        DateTime        @updatedAt
+
+  tickets          Ticket[]
+  escalationRules  EscalationRule[]
+
+  @@map("sla_policies")
+}
+
+model EscalationRule {
+  id          String          @id @default(cuid())
+  slaPolicyId String
+  triggerPercent Int
+  action      EscalationAction
+  message     String
+  createdAt   DateTime        @default(now())
+
+  slaPolicy   SlaPolicy       @relation(fields: [slaPolicyId], references: [id], onDelete: Cascade)
+
+  @@map("escalation_rules")
+}
+
+enum EscalationAction {
+  NOTIFY_TEAM
+  ESCALATE_TO_MANAGER
+  CHANGE_PRIORITY
+}
+
+model Escalation {
+  id        String         @id @default(cuid())
+  ticketId  String
+  ruleId    String
+  triggeredAt DateTime     @default(now())
+  action    EscalationAction
+  message   String
+
+  ticket    Ticket         @relation(fields: [ticketId], references: [id], onDelete: Cascade)
+  rule      EscalationRule @relation(fields: [ruleId], references: [id])
+
+  @@map("escalations")
+}
+
+model TicketReply {
+  id        String      @id @default(cuid())
+  ticketId  String
+  authorId  String
+  content   String
+  isVisibleToCustomer Boolean @default(true)
+  createdAt DateTime    @default(now())
+
+  ticket    Ticket      @relation(fields: [ticketId], references: [id], onDelete: Cascade)
+  author    User        @relation(fields: [authorId], references: [id], onDelete: Cascade)
+
+  @@map("ticket_replies")
+}
+
+model InternalNote {
+  id        String   @id @default(cuid())
+  ticketId  String
+  authorId  String
+  teamId    String
+  content   String
+  createdAt DateTime @default(now())
+
+  ticket    Ticket   @relation(fields: [ticketId], references: [id], onDelete: Cascade)
+  author    User     @relation(fields: [authorId], references: [id], onDelete: Cascade)
+
+  @@map("internal_notes")
+}

@@ -1,0 +1,16 @@
+Testing desensitize_string function...
+Input: 13812345678
+Output: 138****5678
+
+Testing nested JSON...
+{
+  "user": {
+    "phone": "138****5678",
+    "contacts": [
+      {
+        "phone": "139****4321"
+      }
+    ]
+  },
+  "tracking_id": "track_123456789012"
+}

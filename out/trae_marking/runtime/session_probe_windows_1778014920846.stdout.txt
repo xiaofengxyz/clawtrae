@@ -1,0 +1,393 @@
+{
+  "ok": false,
+  "sessionId": "",
+  "clipboardPreview": "",
+  "copyAttempt": null,
+  "target": {
+    "title": "portal-session.test.ts - T037 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "inspectedTargetCount": 5,
+    "browser": "Chrome/142.0.7444.235"
+  },
+  "sessionIdSource": "",
+  "domScan": {
+    "sessionIds": [],
+    "sourceCount": 0,
+    "sources": []
+  },
+  "busyScan": {
+    "isBusy": true,
+    "topTaskCard": {
+      "text": "补齐 OAuth 测试 进行中 05:01",
+      "rect": {
+        "left": 12,
+        "top": 130.33334350585938,
+        "right": 387,
+        "bottom": 191.66667938232422,
+        "width": 375,
+        "height": 61.333335876464844,
+        "x": 199.5,
+        "y": 161.0000114440918
+      }
+    },
+    "busyTerms": [
+      "进行中"
+    ],
+    "incompletePlans": [
+      "0/7 已完成"
+    ],
+    "preview": "eturn null when session validation fails\", async () => { mockCookies.get.mockReturnValue({ value: JSON.stringify({ invalid: true }) }); const result = await getPortalSession(); expect(result).toBeNull(); }); it(\"should return valid session when cookie exists\", async () => { mockCookies.get.mockReturnValue({ value: JSON.stringify(mockSession) }); const result = await getPortalSession(); expect(result).toEqual(mockSession); }); it(\"should auto-correct currentTeam if it's not in availableTeams\", async () => { const invalidSession = { ...mockSession, currentTeam: { id: \"invalid_team\", name: \"Invalid\" }, }; mockCookies.get.mockReturnValue({ value: JSON.stringify(invalidSession) }); const result = await getPortalSession(); expect(result 资源管理器 文件 node_modules src app actions.ts page.tsx lib portal-session.test.ts portal-session.ts portal.ts package-lock.json package.json README.md 大纲 时间线 Cue-Pro 暂无编辑建议，请先进行编码操作… 已处理 0/0 个变更点 Claude Code Codex 43 0 DISK 99% CUE TypeScript UTF-8 空格: 4 行 79，列 20"
+  },
+  "screenshotPath": "D:\\workplace\\openclaw-trae\\out\\trae_marking\\session_probe_diagnostics\\T037_r3_watch_1.png",
+  "error": null,
+  "diagnostics": {
+    "title": "portal-session.test.ts - T037 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "contentCount": 3,
+    "composerTop": 725.3333740234375,
+    "labelCount": 0,
+    "candidateCount": 225,
+    "candidates": [
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 175,
+          "right": 463.66668701171875,
+          "bottom": 191,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 183
+        },
+        "contentText": "让我先探索一下项目结构，了解当前已有的测试文件和相关代码。T037src\\lib\\portal-session.ts在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我查看 package.json 来了解项目配置和可用的依赖，然后再查看其他相关文件。package.jso"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 175,
+          "right": 463.66668701171875,
+          "bottom": 191,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 183
+        },
+        "contentText": "SOLO Coder思考过程让我先探索一下项目结构，了解当前已有的测试文件和相关代码。T037src\\lib\\portal-session.ts在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我查看 package.json 来了解项目配置和可用的依赖，然后再查看其他相关"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 199,
+          "right": 463.66668701171875,
+          "bottom": 215,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 207
+        },
+        "contentText": "让我先探索一下项目结构，了解当前已有的测试文件和相关代码。T037src\\lib\\portal-session.ts在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我查看 package.json 来了解项目配置和可用的依赖，然后再查看其他相关文件。package.jso"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 199,
+          "right": 463.66668701171875,
+          "bottom": 215,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 207
+        },
+        "contentText": "让我先探索一下项目结构，了解当前已有的测试文件和相关代码。T037src\\lib\\portal-session.ts在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我查看 package.json 来了解项目配置和可用的依赖，然后再查看其他相关文件。package.jso"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 199,
+          "right": 463.66668701171875,
+          "bottom": 215,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 207
+        },
+        "contentText": "SOLO Coder思考过程让我先探索一下项目结构，了解当前已有的测试文件和相关代码。T037src\\lib\\portal-session.ts在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我查看 package.json 来了解项目配置和可用的依赖，然后再查看其他相关"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 223,
+          "right": 463.66668701171875,
+          "bottom": 239,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 231
+        },
+        "contentText": "让我先探索一下项目结构，了解当前已有的测试文件和相关代码。T037src\\lib\\portal-session.ts在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我查看 package.json 来了解项目配置和可用的依赖，然后再查看其他相关文件。package.jso"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 223,
+          "right": 463.66668701171875,
+          "bottom": 239,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 231
+        },
+        "contentText": "让我先探索一下项目结构，了解当前已有的测试文件和相关代码。T037src\\lib\\portal-session.ts在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我查看 package.json 来了解项目配置和可用的依赖，然后再查看其他相关文件。package.jso"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 223,
+          "right": 463.66668701171875,
+          "bottom": 239,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 231
+        },
+        "contentText": "SOLO Coder思考过程让我先探索一下项目结构，了解当前已有的测试文件和相关代码。T037src\\lib\\portal-session.ts在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我查看 package.json 来了解项目配置和可用的依赖，然后再查看其他相关"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 247,
+          "right": 463.66668701171875,
+          "bottom": 263,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 255
+        },
+        "contentText": "让我先探索一下项目结构，了解当前已有的测试文件和相关代码。T037src\\lib\\portal-session.ts在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我查看 package.json 来了解项目配置和可用的依赖，然后再查看其他相关文件。package.jso"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 247,
+          "right": 463.66668701171875,
+          "bottom": 263,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 255
+        },
+        "contentText": "让我先探索一下项目结构，了解当前已有的测试文件和相关代码。T037src\\lib\\portal-session.ts在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我查看 package.json 来了解项目配置和可用的依赖，然后再查看其他相关文件。package.jso"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 247,
+          "right": 463.66668701171875,
+          "bottom": 263,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 255
+        },
+        "contentText": "SOLO Coder思考过程让我先探索一下项目结构，了解当前已有的测试文件和相关代码。T037src\\lib\\portal-session.ts在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我查看 package.json 来了解项目配置和可用的依赖，然后再查看其他相关"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 271,
+          "right": 463.66668701171875,
+          "bottom": 287,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 279
+        },
+        "contentText": "让我先探索一下项目结构，了解当前已有的测试文件和相关代码。T037src\\lib\\portal-session.ts在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我查看 package.json 来了解项目配置和可用的依赖，然后再查看其他相关文件。package.jso"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 271,
+          "right": 463.66668701171875,
+          "bottom": 287,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 279
+        },
+        "contentText": "让我先探索一下项目结构，了解当前已有的测试文件和相关代码。T037src\\lib\\portal-session.ts在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我查看 package.json 来了解项目配置和可用的依赖，然后再查看其他相关文件。package.jso"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 271,
+          "right": 463.66668701171875,
+          "bottom": 287,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 279
+        },
+        "contentText": "SOLO Coder思考过程让我先探索一下项目结构，了解当前已有的测试文件和相关代码。T037src\\lib\\portal-session.ts在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我查看 package.json 来了解项目配置和可用的依赖，然后再查看其他相关"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 295,
+          "right": 463.66668701171875,
+          "bottom": 311,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 303
+        },
+        "contentText": "让我先探索一下项目结构，了解当前已有的测试文件和相关代码。T037src\\lib\\portal-session.ts在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我查看 package.json 来了解项目配置和可用的依赖，然后再查看其他相关文件。package.jso"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 295,
+          "right": 463.66668701171875,
+          "bottom": 311,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 303
+        },
+        "contentText": "让我先探索一下项目结构，了解当前已有的测试文件和相关代码。T037src\\lib\\portal-session.ts在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我查看 package.json 来了解项目配置和可用的依赖，然后再查看其他相关文件。package.jso"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 295,
+          "right": 463.66668701171875,
+          "bottom": 311,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 303
+        },
+        "contentText": "SOLO Coder思考过程让我先探索一下项目结构，了解当前已有的测试文件和相关代码。T037src\\lib\\portal-session.ts在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我查看 package.json 来了解项目配置和可用的依赖，然后再查看其他相关"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 319,
+          "right": 463.66668701171875,
+          "bottom": 335,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 327
+        },
+        "contentText": "让我先探索一下项目结构，了解当前已有的测试文件和相关代码。T037src\\lib\\portal-session.ts在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我查看 package.json 来了解项目配置和可用的依赖，然后再查看其他相关文件。package.jso"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 319,
+          "right": 463.66668701171875,
+          "bottom": 335,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 327
+        },
+        "contentText": "让我先探索一下项目结构，了解当前已有的测试文件和相关代码。T037src\\lib\\portal-session.ts在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我查看 package.json 来了解项目配置和可用的依赖，然后再查看其他相关文件。package.jso"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 319,
+          "right": 463.66668701171875,
+          "bottom": 335,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 327
+        },
+        "contentText": "SOLO Coder思考过程让我先探索一下项目结构，了解当前已有的测试文件和相关代码。T037src\\lib\\portal-session.ts在工作区搜索 '**/*.test.*'在工作区搜索 '**/*.spec.*'Thought让我查看 package.json 来了解项目配置和可用的依赖，然后再查看其他相关"
+      }
+    ]
+  }
+}

@@ -1,0 +1,391 @@
+{
+  "ok": false,
+  "sessionId": "",
+  "clipboardPreview": "",
+  "copyAttempt": null,
+  "target": {
+    "title": "quizResult.server.test.ts - T020 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "inspectedTargetCount": 4,
+    "browser": "Chrome/142.0.7444.235"
+  },
+  "sessionIdSource": "",
+  "domScan": {
+    "sessionIds": [],
+    "sourceCount": 0,
+    "sources": []
+  },
+  "busyScan": {
+    "isBusy": true,
+    "topTaskCard": {
+      "text": "补齐测试和边界验证 进行中 13:29",
+      "rect": {
+        "left": 12,
+        "top": 131,
+        "right": 387,
+        "bottom": 193,
+        "width": 375,
+        "height": 62,
+        "x": 199.5,
+        "y": 162
+      }
+    },
+    "busyTerms": [
+      "进行中"
+    ],
+    "incompletePlans": [],
+    "preview": " 34 35 import { describe, it, expect, vi, beforeEach } from \"vitest\"; import { PrismaClient } from \"@prisma/client\"; vi.mock(\"@prisma/client\", () => { const mockPrisma = { quizResult: { findUnique: vi.fn(), findMany: vi.fn(), upsert: vi.fn(), }, }; return { PrismaClient: vi.fn(() => mockPrisma) }; }); const prisma = new PrismaClient(); describe(\"quizResult.server\", () => { beforeEach(() => { vi.clearAllMocks(); }); describe(\"submitQuizResult\", () => { it(\"首次提交应该设置 attemptCount 为 1\", async () => { const { submitQuizResult } = await import(\"./quizResult.server\"); const mockResult = { id: \"1\", quizId: \"quiz-1\", userId: \"user-1\", score: 80, totalPoints: 100, attemptCount: 1, isPassed: true, submittedAt: new Date(), }; 资源管理器 文件 app models progress.server.test.ts progress.server.ts quizResult.server.test.ts quizResult.server.ts routes prisma schema.prisma package.json README.md 大纲 时间线 Cue-Pro 暂无编辑建议，请先进行编码操作… 已处理 0/0 个变更点 Claude Code Codex 5 0 DISK 99% CUE TypeScript CRLF UTF-8 空格: 4 行 1，列 1"
+  },
+  "screenshotPath": "D:\\workplace\\openclaw-trae\\out\\trae_marking\\session_probe_diagnostics\\account_1_T020_round_3_after_send_probe.png",
+  "error": null,
+  "diagnostics": {
+    "title": "quizResult.server.test.ts - T020 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "contentCount": 2,
+    "composerTop": 724,
+    "labelCount": 3,
+    "candidateCount": 110,
+    "candidates": [
+      {
+        "score": 14,
+        "tag": "img",
+        "className": "",
+        "text": "avatar",
+        "rect": {
+          "left": 749.46875,
+          "top": 57,
+          "right": 769.46875,
+          "bottom": 77,
+          "width": 20,
+          "height": 20,
+          "x": 759.46875,
+          "y": 67
+        },
+        "contentText": "SOLO Coder正在分析问题..."
+      },
+      {
+        "score": 14,
+        "tag": "img",
+        "className": "",
+        "text": "avatar",
+        "rect": {
+          "left": 749.46875,
+          "top": 57,
+          "right": 769.46875,
+          "bottom": 77,
+          "width": 20,
+          "height": 20,
+          "x": 759.46875,
+          "y": 67
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 16,
+        "tag": "span",
+        "className": "codicon codicon-icube-AIStar ai-deep-thinking-state-bar__icon thinking",
+        "text": "codicon codicon-icube-AIStar ai-deep-thinking-state-bar__icon thinking",
+        "rect": {
+          "left": 419.3999938964844,
+          "top": 232,
+          "right": 432.20001220703125,
+          "bottom": 248,
+          "width": 12.800018310546875,
+          "height": 16,
+          "x": 425.8000030517578,
+          "y": 240
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 19,
+        "tag": "svg",
+        "className": "",
+        "text": "",
+        "rect": {
+          "left": 417.96875,
+          "top": 194,
+          "right": 432.03125,
+          "bottom": 204,
+          "width": 14.0625,
+          "height": 10,
+          "x": 425,
+          "y": 199
+        },
+        "contentText": "SOLO Coder正在分析问题..."
+      },
+      {
+        "score": 19,
+        "tag": "svg",
+        "className": "",
+        "text": "",
+        "rect": {
+          "left": 417.96875,
+          "top": 194,
+          "right": 432.03125,
+          "bottom": 204,
+          "width": 14.0625,
+          "height": 10,
+          "x": 425,
+          "y": 199
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 24,
+        "tag": "div",
+        "className": "icd-avatar",
+        "text": "icd-avatar SOLO Coder",
+        "rect": {
+          "left": 415,
+          "top": 189,
+          "right": 507.15625,
+          "bottom": 209,
+          "width": 92.15625,
+          "height": 20,
+          "x": 461.078125,
+          "y": 199
+        },
+        "contentText": "SOLO Coder正在分析问题..."
+      },
+      {
+        "score": 24,
+        "tag": "div",
+        "className": "icd-avatar-name",
+        "text": "icd-avatar-name SOLO Coder",
+        "rect": {
+          "left": 441,
+          "top": 190,
+          "right": 507.15625,
+          "bottom": 208,
+          "width": 66.15625,
+          "height": 18,
+          "x": 474.078125,
+          "y": 199
+        },
+        "contentText": "SOLO Coder正在分析问题..."
+      },
+      {
+        "score": 24,
+        "tag": "div",
+        "className": "icd-avatar",
+        "text": "icd-avatar SOLO Coder",
+        "rect": {
+          "left": 415,
+          "top": 189,
+          "right": 507.15625,
+          "bottom": 209,
+          "width": 92.15625,
+          "height": 20,
+          "x": 461.078125,
+          "y": 199
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 24,
+        "tag": "div",
+        "className": "icd-avatar-name",
+        "text": "icd-avatar-name SOLO Coder",
+        "rect": {
+          "left": 441,
+          "top": 190,
+          "right": 507.15625,
+          "bottom": 208,
+          "width": 66.15625,
+          "height": 18,
+          "x": 474.078125,
+          "y": 199
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 24,
+        "tag": "span",
+        "className": "codicon codicon-icube-AIStar ai-deep-thinking-state-bar__icon thinking",
+        "text": "codicon codicon-icube-AIStar ai-deep-thinking-state-bar__icon thinking",
+        "rect": {
+          "left": 419.3999938964844,
+          "top": 232,
+          "right": 432.20001220703125,
+          "bottom": 248,
+          "width": 12.800018310546875,
+          "height": 16,
+          "x": 425.8000030517578,
+          "y": 240
+        },
+        "contentText": "SOLO Coder正在分析问题..."
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-avatar-img ai-avatar",
+        "text": "icd-avatar-img ai-avatar",
+        "rect": {
+          "left": 415,
+          "top": 189,
+          "right": 435,
+          "bottom": 209,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 199
+        },
+        "contentText": "SOLO Coder正在分析问题..."
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "agent-avatar-container dark builder-simple solo-coder",
+        "text": "agent-avatar-container dark builder-simple solo-coder",
+        "rect": {
+          "left": 415,
+          "top": 189,
+          "right": 435,
+          "bottom": 209,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 199
+        },
+        "contentText": "SOLO Coder正在分析问题..."
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-avatar-img ai-avatar",
+        "text": "icd-avatar-img ai-avatar",
+        "rect": {
+          "left": 415,
+          "top": 189,
+          "right": 435,
+          "bottom": 209,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 199
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "agent-avatar-container dark builder-simple solo-coder",
+        "text": "agent-avatar-container dark builder-simple solo-coder",
+        "rect": {
+          "left": 415,
+          "top": 189,
+          "right": 435,
+          "bottom": 209,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 199
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 116,
+        "tag": "div",
+        "className": "icd-avatar-img ai-avatar",
+        "text": "icd-avatar-img ai-avatar",
+        "rect": {
+          "left": 415,
+          "top": 189,
+          "right": 435,
+          "bottom": 209,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 199
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 116,
+        "tag": "div",
+        "className": "agent-avatar-container dark builder-simple solo-coder",
+        "text": "agent-avatar-container dark builder-simple solo-coder",
+        "rect": {
+          "left": 415,
+          "top": 189,
+          "right": 435,
+          "bottom": 209,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 199
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 116,
+        "tag": "svg",
+        "className": "",
+        "text": "",
+        "rect": {
+          "left": 417.96875,
+          "top": 194,
+          "right": 432.03125,
+          "bottom": 204,
+          "width": 14.0625,
+          "height": 10,
+          "x": 425,
+          "y": 199
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 116,
+        "tag": "div",
+        "className": "icd-avatar-img ai-avatar",
+        "text": "icd-avatar-img ai-avatar",
+        "rect": {
+          "left": 415,
+          "top": 189,
+          "right": 435,
+          "bottom": 209,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 199
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 116,
+        "tag": "div",
+        "className": "agent-avatar-container dark builder-simple solo-coder",
+        "text": "agent-avatar-container dark builder-simple solo-coder",
+        "rect": {
+          "left": 415,
+          "top": 189,
+          "right": 435,
+          "bottom": 209,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 199
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 116,
+        "tag": "svg",
+        "className": "",
+        "text": "",
+        "rect": {
+          "left": 417.96875,
+          "top": 194,
+          "right": 432.03125,
+          "bottom": 204,
+          "width": 14.0625,
+          "height": 10,
+          "x": 425,
+          "y": 199
+        },
+        "contentText": "SOLO Coder"
+      }
+    ]
+  }
+}

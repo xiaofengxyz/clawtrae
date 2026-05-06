@@ -1,0 +1,393 @@
+{
+  "ok": false,
+  "sessionId": "",
+  "clipboardPreview": "",
+  "copyAttempt": null,
+  "target": {
+    "title": "T044 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "inspectedTargetCount": 2,
+    "browser": "Chrome/142.0.7444.235"
+  },
+  "sessionIdSource": "",
+  "domScan": {
+    "sessionIds": [],
+    "sourceCount": 0,
+    "sources": []
+  },
+  "busyScan": {
+    "isBusy": true,
+    "topTaskCard": {
+      "text": "CLI Toolkit 发布前检查 进行中 08:10",
+      "rect": {
+        "left": 12,
+        "top": 130.33334350585938,
+        "right": 387,
+        "bottom": 191.66667938232422,
+        "width": 375,
+        "height": 61.333335876464844,
+        "x": 199.5,
+        "y": 161.0000114440918
+      }
+    },
+    "busyTerms": [
+      "进行中"
+    ],
+    "incompletePlans": [
+      "0/5 已完成"
+    ],
+    "preview": "SOLO IDE 搜索 新任务 Ctrl+Alt+N 任务 1 CLI Toolkit 发布前检查 进行中 08:10 TRAE 08:10 用户1271873593 CLI Toolkit 需要发布前检查命令组。请实现版本号校验、迁移文件检查、必需环境变量检查、JSON 报告输出和非零退出码。要求命令结构清晰，能在 CI 中使用。 SOLO Coder 思考过程 调用技能: find-skills Thought 在工作区搜索 '**/*.{ts,js,json}' T044 Thought src\\cli.py pyproject.toml Thought 0/5 已完成 Implement version number validation check Implement migration file check Implement required environment variable check Implement JSON report output Ensure non-zero exit codes on failures for CI Thought tests\\test_cli.py Thought 生成中 正在生成 ... @SOLO Coder 您正在与 SOLO Coder 聊天，输入 '/' 获取更多能力，如 '/plan', '/spec' Auto 实时跟随 编辑器 一切就绪，只等你动手。 资源管理器 文件 src tests pyproject.toml README.md 大纲 时间线 Claude Code Codex 0 0 DISK 99% CUE"
+  },
+  "screenshotPath": "D:\\workplace\\openclaw-trae\\out\\trae_marking\\session_probe_diagnostics\\T044_r1_after_send_timeout.png",
+  "error": null,
+  "diagnostics": {
+    "title": "T044 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "contentCount": 3,
+    "composerTop": 725.3333740234375,
+    "labelCount": 0,
+    "candidateCount": 162,
+    "candidates": [
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-icon active",
+        "text": "icd-tasks-list-icon active",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 149,
+          "right": 463.66668701171875,
+          "bottom": 165,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 157
+        },
+        "contentText": "调用技能: find-skillsThought在工作区搜索 '**/*.{ts,js,json}'T044Thoughtsrc\\cli.pypyproject.tomlThought0/5 已完成Implement version number validation checkImplement migration "
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-icon active",
+        "text": "icd-tasks-list-icon active",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 149,
+          "right": 463.66668701171875,
+          "bottom": 165,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 157
+        },
+        "contentText": "SOLO Coder思考过程调用技能: find-skillsThought在工作区搜索 '**/*.{ts,js,json}'T044Thoughtsrc\\cli.pypyproject.tomlThought0/5 已完成Implement version number validation checkImplem"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 175,
+          "right": 463.66668701171875,
+          "bottom": 191,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 183
+        },
+        "contentText": "调用技能: find-skillsThought在工作区搜索 '**/*.{ts,js,json}'T044Thoughtsrc\\cli.pypyproject.tomlThought0/5 已完成Implement version number validation checkImplement migration "
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 175,
+          "right": 463.66668701171875,
+          "bottom": 191,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 183
+        },
+        "contentText": "调用技能: find-skillsThought在工作区搜索 '**/*.{ts,js,json}'T044Thoughtsrc\\cli.pypyproject.tomlThought0/5 已完成Implement version number validation checkImplement migration "
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 175,
+          "right": 463.66668701171875,
+          "bottom": 191,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 183
+        },
+        "contentText": "SOLO Coder思考过程调用技能: find-skillsThought在工作区搜索 '**/*.{ts,js,json}'T044Thoughtsrc\\cli.pypyproject.tomlThought0/5 已完成Implement version number validation checkImplem"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 199,
+          "right": 463.66668701171875,
+          "bottom": 215,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 207
+        },
+        "contentText": "调用技能: find-skillsThought在工作区搜索 '**/*.{ts,js,json}'T044Thoughtsrc\\cli.pypyproject.tomlThought0/5 已完成Implement version number validation checkImplement migration "
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 199,
+          "right": 463.66668701171875,
+          "bottom": 215,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 207
+        },
+        "contentText": "调用技能: find-skillsThought在工作区搜索 '**/*.{ts,js,json}'T044Thoughtsrc\\cli.pypyproject.tomlThought0/5 已完成Implement version number validation checkImplement migration "
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 199,
+          "right": 463.66668701171875,
+          "bottom": 215,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 207
+        },
+        "contentText": "SOLO Coder思考过程调用技能: find-skillsThought在工作区搜索 '**/*.{ts,js,json}'T044Thoughtsrc\\cli.pypyproject.tomlThought0/5 已完成Implement version number validation checkImplem"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 223,
+          "right": 463.66668701171875,
+          "bottom": 239,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 231
+        },
+        "contentText": "调用技能: find-skillsThought在工作区搜索 '**/*.{ts,js,json}'T044Thoughtsrc\\cli.pypyproject.tomlThought0/5 已完成Implement version number validation checkImplement migration "
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 223,
+          "right": 463.66668701171875,
+          "bottom": 239,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 231
+        },
+        "contentText": "调用技能: find-skillsThought在工作区搜索 '**/*.{ts,js,json}'T044Thoughtsrc\\cli.pypyproject.tomlThought0/5 已完成Implement version number validation checkImplement migration "
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 223,
+          "right": 463.66668701171875,
+          "bottom": 239,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 231
+        },
+        "contentText": "SOLO Coder思考过程调用技能: find-skillsThought在工作区搜索 '**/*.{ts,js,json}'T044Thoughtsrc\\cli.pypyproject.tomlThought0/5 已完成Implement version number validation checkImplem"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 247,
+          "right": 463.66668701171875,
+          "bottom": 263,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 255
+        },
+        "contentText": "调用技能: find-skillsThought在工作区搜索 '**/*.{ts,js,json}'T044Thoughtsrc\\cli.pypyproject.tomlThought0/5 已完成Implement version number validation checkImplement migration "
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 247,
+          "right": 463.66668701171875,
+          "bottom": 263,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 255
+        },
+        "contentText": "调用技能: find-skillsThought在工作区搜索 '**/*.{ts,js,json}'T044Thoughtsrc\\cli.pypyproject.tomlThought0/5 已完成Implement version number validation checkImplement migration "
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 247,
+          "right": 463.66668701171875,
+          "bottom": 263,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 255
+        },
+        "contentText": "SOLO Coder思考过程调用技能: find-skillsThought在工作区搜索 '**/*.{ts,js,json}'T044Thoughtsrc\\cli.pypyproject.tomlThought0/5 已完成Implement version number validation checkImplem"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 271,
+          "right": 463.66668701171875,
+          "bottom": 287,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 279
+        },
+        "contentText": "调用技能: find-skillsThought在工作区搜索 '**/*.{ts,js,json}'T044Thoughtsrc\\cli.pypyproject.tomlThought0/5 已完成Implement version number validation checkImplement migration "
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 271,
+          "right": 463.66668701171875,
+          "bottom": 287,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 279
+        },
+        "contentText": "调用技能: find-skillsThought在工作区搜索 '**/*.{ts,js,json}'T044Thoughtsrc\\cli.pypyproject.tomlThought0/5 已完成Implement version number validation checkImplement migration "
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 271,
+          "right": 463.66668701171875,
+          "bottom": 287,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 279
+        },
+        "contentText": "SOLO Coder思考过程调用技能: find-skillsThought在工作区搜索 '**/*.{ts,js,json}'T044Thoughtsrc\\cli.pypyproject.tomlThought0/5 已完成Implement version number validation checkImplem"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 439,
+          "top": 340.66668701171875,
+          "right": 459,
+          "bottom": 360.66668701171875,
+          "width": 20,
+          "height": 20,
+          "x": 449,
+          "y": 350.66668701171875
+        },
+        "contentText": "调用技能: find-skillsThought在工作区搜索 '**/*.{ts,js,json}'T044Thoughtsrc\\cli.pypyproject.tomlThought0/5 已完成Implement version number validation checkImplement migration "
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 439,
+          "top": 340.66668701171875,
+          "right": 459,
+          "bottom": 360.66668701171875,
+          "width": 20,
+          "height": 20,
+          "x": 449,
+          "y": 350.66668701171875
+        },
+        "contentText": "调用技能: find-skillsThought在工作区搜索 '**/*.{ts,js,json}'T044Thoughtsrc\\cli.pypyproject.tomlThought0/5 已完成Implement version number validation checkImplement migration "
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 439,
+          "top": 340.66668701171875,
+          "right": 459,
+          "bottom": 360.66668701171875,
+          "width": 20,
+          "height": 20,
+          "x": 449,
+          "y": 350.66668701171875
+        },
+        "contentText": "SOLO Coder思考过程调用技能: find-skillsThought在工作区搜索 '**/*.{ts,js,json}'T044Thoughtsrc\\cli.pypyproject.tomlThought0/5 已完成Implement version number validation checkImplem"
+      }
+    ]
+  }
+}

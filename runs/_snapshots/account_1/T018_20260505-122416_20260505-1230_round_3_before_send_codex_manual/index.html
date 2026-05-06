@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>仓库库位3D可视化</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      overflow: hidden;
+      background-color: #f0f0f0;
+    }
+    
+    #warehouse-container {
+      width: 100vw;
+      height: 100vh;
+      position: relative;
+    }
+    
+    #ui-panel {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      background-color: rgba(255, 255, 255, 0.9);
+      border-radius: 8px;
+      padding: 16px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      max-width: 300px;
+      z-index: 100;
+    }
+    
+    #ui-panel h3 {
+      margin-bottom: 12px;
+      color: #333;
+      font-size: 16px;
+    }
+    
+    #ui-panel p {
+      margin-bottom: 8px;
+      color: #666;
+      font-size: 14px;
+    }
+    
+    #selected-info {
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid #eee;
+    }
+    
+    #selected-info h4 {
+      margin-bottom: 8px;
+      color: #333;
+      font-size: 14px;
+    }
+    
+    #heatmap-legend {
+      position: absolute;
+      bottom: 20px;
+      left: 20px;
+      background-color: rgba(255, 255, 255, 0.9);
+      border-radius: 8px;
+      padding: 16px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      z-index: 100;
+    }
+    
+    #heatmap-legend h4 {
+      margin-bottom: 12px;
+      color: #333;
+      font-size: 14px;
+    }
+    
+    .legend-gradient {
+      width: 200px;
+      height: 20px;
+      background: linear-gradient(to right, #00ff00, #ffff00, #ff0000);
+      border-radius: 4px;
+      margin-bottom: 8px;
+    }
+    
+    .legend-labels {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      color: #666;
+    }
+    
+    .empty-location {
+      margin-top: 8px;
+      padding: 8px;
+      background-color: #f5f5f5;
+      border-radius: 4px;
+      font-size: 12px;
+      color: #666;
+    }
+    
+    .empty-indicator {
+      display: inline-block;
+      width: 16px;
+      height: 16px;
+      background-color: #cccccc;
+      border-radius: 2px;
+      margin-right: 8px;
+      vertical-align: middle;
+      opacity: 0.3;
+    }
+  </style>
+</head>
+<body>
+  <div id="warehouse-container"></div>
+  
+  <div id="ui-panel">
+    <h3>仓库库位3D可视化</h3>
+    <p><strong>操作说明：</strong></p>
+    <p>• 鼠标左键拖动：旋转视角</p>
+    <p>• 鼠标滚轮：缩放视图</p>
+    <p>• 鼠标右键拖动：平移视图</p>
+    <p>• 点击库位：查看详细信息</p>
+    
+    <div id="selected-info" style="display: none;">
+      <h4>选中库位信息</h4>
+      <p id="location-id">库位ID: -</p>
+      <p id="location-inventory">库存数量: -</p>
+      <p id="location-position">位置: -</p>
+    </div>
+  </div>
+  
+  <div id="heatmap-legend">
+    <h4>库存热力图</h4>
+    <div class="legend-gradient"></div>
+    <div class="legend-labels">
+      <span>低库存 (0)</span>
+      <span>高库存 (100)</span>
+    </div>
+    <div class="empty-location">
+      <span class="empty-indicator"></span>
+      库存为0的库位
+    </div>
+  </div>
+  
+  <script type="module" src="/src/main.ts"></script>
+  <script>
+    function checkVisualization() {
+      if (window.warehouseVisualization) {
+        window.warehouseVisualization.setOnLocationSelect((location) => {
+          if (location) {
+            updateSelectedInfo(location);
+          } else {
+            clearSelectedInfo();
+          }
+        });
+        console.log('Location select callback registered');
+      } else {
+        setTimeout(checkVisualization, 100);
+      }
+    }
+    
+    window.addEventListener('DOMContentLoaded', () => {
+      checkVisualization();
+    });
+    
+    function updateSelectedInfo(location) {
+      const selectedInfo = document.getElementById('selected-info');
+      const locationId = document.getElementById('location-id');
+      const locationInventory = document.getElementById('location-inventory');
+      const locationPosition = document.getElementById('location-position');
+      
+      if (location) {
+        selectedInfo.style.display = 'block';
+        locationId.textContent = `库位ID: ${location.id}`;
+        locationInventory.textContent = `库存数量: ${location.inventory}`;
+        locationPosition.textContent = `位置: 行${location.row}, 列${location.col}, 层${location.level}`;
+      }
+    }
+    
+    function clearSelectedInfo() {
+      const selectedInfo = document.getElementById('selected-info');
+      selectedInfo.style.display = 'none';
+    }
+  </script>
+</body>
+</html>

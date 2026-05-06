@@ -1,0 +1,395 @@
+{
+  "ok": false,
+  "sessionId": "",
+  "clipboardPreview": "",
+  "copyAttempt": null,
+  "target": {
+    "title": "useOpsStore.test.ts - T030 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "inspectedTargetCount": 5,
+    "browser": "Chrome/142.0.7444.235"
+  },
+  "sessionIdSource": "",
+  "domScan": {
+    "sessionIds": [],
+    "sourceCount": 0,
+    "sources": []
+  },
+  "busyScan": {
+    "isBusy": true,
+    "topTaskCard": {
+      "text": "实时事件面板测试用例 进行中 01:50",
+      "rect": {
+        "left": 12,
+        "top": 130.33334350585938,
+        "right": 387,
+        "bottom": 191.66667938232422,
+        "width": 375,
+        "height": 61.333335876464844,
+        "x": 199.5,
+        "y": 161.0000114440918
+      }
+    },
+    "busyTerms": [
+      "进行中"
+    ],
+    "incompletePlans": [
+      "0/7 已完成",
+      "1/7 已完成",
+      "2/7 已完成"
+    ],
+    "preview": "ME.md (Preview) tests useOpsStore.test.ts 正在生成代码... 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 stopEventService(); }); afterEach(() => { const { stopEventService } = getStoreState(); stopEventService(); vi.useRealTimers(); }); it('should not have duplicate event IDs in the store', () => { const { startEventService } = getStoreState(); startEventService(50); for (let i = 0; i < 10; i++) { vi.advanceTimersByTime(100); } const events = getStoreState().events; const eventIds = events.map(e => e.id); const uniqueIds = new Set(eventIds); expect(uniqueIds.size). 资源管理器 文件 node_modules src api components mocks eventMock.ts state useOpsStore.ts types events.ts App.tsx main.tsx tests eventMock.test.ts setup.ts useOpsStore.test.ts .env.example .gitignore index.html package.json README.md tsconfig.json tsconfig.node.json vite.config.ts vitest.config.ts 大纲 时间线 Cue-Pro 暂无编辑建议，请先进行编码操作… 已处理 0/0 个变更点 Claude Code Codex 3 4 DISK 99% CUE TypeScript UTF-8 空格: 4 行 105，列 42"
+  },
+  "screenshotPath": "D:\\workplace\\openclaw-trae\\out\\trae_marking\\session_probe_diagnostics\\T030_r3_diag_02.png",
+  "error": null,
+  "diagnostics": {
+    "title": "useOpsStore.test.ts - T030 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "contentCount": 3,
+    "composerTop": 725.3333740234375,
+    "labelCount": 0,
+    "candidateCount": 336,
+    "candidates": [
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 439,
+          "top": 204,
+          "right": 459,
+          "bottom": 224,
+          "width": 20,
+          "height": 20,
+          "x": 449,
+          "y": 214
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解实时事件面板的实现和现有测试情况，然后制定测试计划。了解实时事件面板的实现和现有测试了解了项目结构：useOpsStore 管理事件服务订阅，MockEventService 提供模拟事件，EmptyState 组件已存在。测试框架使用 Vitest，现有测试在 eventMoc"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 439,
+          "top": 285.3333435058594,
+          "right": 459,
+          "bottom": 305.3333435058594,
+          "width": 20,
+          "height": 20,
+          "x": 449,
+          "y": 295.3333435058594
+        },
+        "contentText": "我需要先了解实时事件面板的实现和现有测试情况，然后制定测试计划。了解实时事件面板的实现和现有测试了解了项目结构：useOpsStore 管理事件服务订阅，MockEventService 提供模拟事件，EmptyState 组件已存在。测试框架使用 Vitest，现有测试在 eventMock.test.ts 中。0/"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 439,
+          "top": 285.3333435058594,
+          "right": 459,
+          "bottom": 305.3333435058594,
+          "width": 20,
+          "height": 20,
+          "x": 449,
+          "y": 295.3333435058594
+        },
+        "contentText": "我需要先了解实时事件面板的实现和现有测试情况，然后制定测试计划。了解实时事件面板的实现和现有测试了解了项目结构：useOpsStore 管理事件服务订阅，MockEventService 提供模拟事件，EmptyState 组件已存在。测试框架使用 Vitest，现有测试在 eventMock.test.ts 中。0/"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 439,
+          "top": 285.3333435058594,
+          "right": 459,
+          "bottom": 305.3333435058594,
+          "width": 20,
+          "height": 20,
+          "x": 449,
+          "y": 295.3333435058594
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解实时事件面板的实现和现有测试情况，然后制定测试计划。了解实时事件面板的实现和现有测试了解了项目结构：useOpsStore 管理事件服务订阅，MockEventService 提供模拟事件，EmptyState 组件已存在。测试框架使用 Vitest，现有测试在 eventMoc"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-icon active",
+        "text": "icd-tasks-list-icon active",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 327.66668701171875,
+          "right": 463.66668701171875,
+          "bottom": 343.66668701171875,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 335.66668701171875
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解实时事件面板的实现和现有测试情况，然后制定测试计划。了解实时事件面板的实现和现有测试了解了项目结构：useOpsStore 管理事件服务订阅，MockEventService 提供模拟事件，EmptyState 组件已存在。测试框架使用 Vitest，现有测试在 eventMoc"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 353.66668701171875,
+          "right": 463.66668701171875,
+          "bottom": 369.66668701171875,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 361.66668701171875
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解实时事件面板的实现和现有测试情况，然后制定测试计划。了解实时事件面板的实现和现有测试了解了项目结构：useOpsStore 管理事件服务订阅，MockEventService 提供模拟事件，EmptyState 组件已存在。测试框架使用 Vitest，现有测试在 eventMoc"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 377.66668701171875,
+          "right": 463.66668701171875,
+          "bottom": 393.66668701171875,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 385.66668701171875
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解实时事件面板的实现和现有测试情况，然后制定测试计划。了解实时事件面板的实现和现有测试了解了项目结构：useOpsStore 管理事件服务订阅，MockEventService 提供模拟事件，EmptyState 组件已存在。测试框架使用 Vitest，现有测试在 eventMoc"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 401.66668701171875,
+          "right": 463.66668701171875,
+          "bottom": 417.66668701171875,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 409.66668701171875
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解实时事件面板的实现和现有测试情况，然后制定测试计划。了解实时事件面板的实现和现有测试了解了项目结构：useOpsStore 管理事件服务订阅，MockEventService 提供模拟事件，EmptyState 组件已存在。测试框架使用 Vitest，现有测试在 eventMoc"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-icon active",
+        "text": "icd-tasks-list-icon active",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 409,
+          "right": 463.66668701171875,
+          "bottom": 425,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 417
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解实时事件面板的实现和现有测试情况，然后制定测试计划。了解实时事件面板的实现和现有测试了解了项目结构：useOpsStore 管理事件服务订阅，MockEventService 提供模拟事件，EmptyState 组件已存在。测试框架使用 Vitest，现有测试在 eventMoc"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 425.66668701171875,
+          "right": 463.66668701171875,
+          "bottom": 441.66668701171875,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 433.66668701171875
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解实时事件面板的实现和现有测试情况，然后制定测试计划。了解实时事件面板的实现和现有测试了解了项目结构：useOpsStore 管理事件服务订阅，MockEventService 提供模拟事件，EmptyState 组件已存在。测试框架使用 Vitest，现有测试在 eventMoc"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 435,
+          "right": 463.66668701171875,
+          "bottom": 451,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 443
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解实时事件面板的实现和现有测试情况，然后制定测试计划。了解实时事件面板的实现和现有测试了解了项目结构：useOpsStore 管理事件服务订阅，MockEventService 提供模拟事件，EmptyState 组件已存在。测试框架使用 Vitest，现有测试在 eventMoc"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 449.66668701171875,
+          "right": 463.66668701171875,
+          "bottom": 465.66668701171875,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 457.66668701171875
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解实时事件面板的实现和现有测试情况，然后制定测试计划。了解实时事件面板的实现和现有测试了解了项目结构：useOpsStore 管理事件服务订阅，MockEventService 提供模拟事件，EmptyState 组件已存在。测试框架使用 Vitest，现有测试在 eventMoc"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 459,
+          "right": 463.66668701171875,
+          "bottom": 475,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 467
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解实时事件面板的实现和现有测试情况，然后制定测试计划。了解实时事件面板的实现和现有测试了解了项目结构：useOpsStore 管理事件服务订阅，MockEventService 提供模拟事件，EmptyState 组件已存在。测试框架使用 Vitest，现有测试在 eventMoc"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 473.66668701171875,
+          "right": 463.66668701171875,
+          "bottom": 489.66668701171875,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 481.66668701171875
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解实时事件面板的实现和现有测试情况，然后制定测试计划。了解实时事件面板的实现和现有测试了解了项目结构：useOpsStore 管理事件服务订阅，MockEventService 提供模拟事件，EmptyState 组件已存在。测试框架使用 Vitest，现有测试在 eventMoc"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 483,
+          "right": 463.66668701171875,
+          "bottom": 499,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 491
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解实时事件面板的实现和现有测试情况，然后制定测试计划。了解实时事件面板的实现和现有测试了解了项目结构：useOpsStore 管理事件服务订阅，MockEventService 提供模拟事件，EmptyState 组件已存在。测试框架使用 Vitest，现有测试在 eventMoc"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 497.66668701171875,
+          "right": 463.66668701171875,
+          "bottom": 513.6666870117188,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 505.66668701171875
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解实时事件面板的实现和现有测试情况，然后制定测试计划。了解实时事件面板的实现和现有测试了解了项目结构：useOpsStore 管理事件服务订阅，MockEventService 提供模拟事件，EmptyState 组件已存在。测试框架使用 Vitest，现有测试在 eventMoc"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 507,
+          "right": 463.66668701171875,
+          "bottom": 523,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 515
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解实时事件面板的实现和现有测试情况，然后制定测试计划。了解实时事件面板的实现和现有测试了解了项目结构：useOpsStore 管理事件服务订阅，MockEventService 提供模拟事件，EmptyState 组件已存在。测试框架使用 Vitest，现有测试在 eventMoc"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 531,
+          "right": 463.66668701171875,
+          "bottom": 547,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 539
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解实时事件面板的实现和现有测试情况，然后制定测试计划。了解实时事件面板的实现和现有测试了解了项目结构：useOpsStore 管理事件服务订阅，MockEventService 提供模拟事件，EmptyState 组件已存在。测试框架使用 Vitest，现有测试在 eventMoc"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 555,
+          "right": 463.66668701171875,
+          "bottom": 571,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 563
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解实时事件面板的实现和现有测试情况，然后制定测试计划。了解实时事件面板的实现和现有测试了解了项目结构：useOpsStore 管理事件服务订阅，MockEventService 提供模拟事件，EmptyState 组件已存在。测试框架使用 Vitest，现有测试在 eventMoc"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 579,
+          "right": 463.66668701171875,
+          "bottom": 595,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 587
+        },
+        "contentText": "SOLO Coder思考过程我需要先了解实时事件面板的实现和现有测试情况，然后制定测试计划。了解实时事件面板的实现和现有测试了解了项目结构：useOpsStore 管理事件服务订阅，MockEventService 提供模拟事件，EmptyState 组件已存在。测试框架使用 Vitest，现有测试在 eventMoc"
+      }
+    ]
+  }
+}

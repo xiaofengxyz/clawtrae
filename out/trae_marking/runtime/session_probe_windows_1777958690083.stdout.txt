@@ -1,0 +1,394 @@
+{
+  "ok": false,
+  "sessionId": "",
+  "clipboardPreview": "",
+  "copyAttempt": null,
+  "target": {
+    "title": "quizResult.server.test.ts - T020 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "inspectedTargetCount": 4,
+    "browser": "Chrome/142.0.7444.235"
+  },
+  "sessionIdSource": "",
+  "domScan": {
+    "sessionIds": [],
+    "sourceCount": 0,
+    "sources": []
+  },
+  "busyScan": {
+    "isBusy": true,
+    "topTaskCard": {
+      "text": "修复章节进度与测验次数问题 进行中 13:22",
+      "rect": {
+        "left": 12,
+        "top": 131,
+        "right": 387,
+        "bottom": 193,
+        "width": 375,
+        "height": 62,
+        "x": 199.5,
+        "y": 162
+      }
+    },
+    "busyTerms": [
+      "进行中",
+      "思考中"
+    ],
+    "incompletePlans": [
+      "0/6 已完成"
+    ],
+    "preview": " 34 35 import { describe, it, expect, vi, beforeEach } from \"vitest\"; import { PrismaClient } from \"@prisma/client\"; vi.mock(\"@prisma/client\", () => { const mockPrisma = { quizResult: { findUnique: vi.fn(), findMany: vi.fn(), upsert: vi.fn(), }, }; return { PrismaClient: vi.fn(() => mockPrisma) }; }); const prisma = new PrismaClient(); describe(\"quizResult.server\", () => { beforeEach(() => { vi.clearAllMocks(); }); describe(\"submitQuizResult\", () => { it(\"首次提交应该设置 attemptCount 为 1\", async () => { const { submitQuizResult } = await import(\"./quizResult.server\"); const mockResult = { id: \"1\", quizId: \"quiz-1\", userId: \"user-1\", score: 80, totalPoints: 100, attemptCount: 1, isPassed: true, submittedAt: new Date(), }; 资源管理器 文件 app models progress.server.test.ts progress.server.ts quizResult.server.test.ts quizResult.server.ts routes prisma schema.prisma package.json README.md 大纲 时间线 Cue-Pro 暂无编辑建议，请先进行编码操作… 已处理 0/0 个变更点 Claude Code Codex 5 0 DISK 99% CUE TypeScript CRLF UTF-8 空格: 4 行 1，列 1"
+  },
+  "screenshotPath": "D:\\workplace\\openclaw-trae\\out\\trae_marking\\session_probe_diagnostics\\account_1_T020_round_2_retry_monitor_1.png",
+  "error": null,
+  "diagnostics": {
+    "title": "quizResult.server.test.ts - T020 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "contentCount": 4,
+    "composerTop": 724,
+    "labelCount": 3,
+    "candidateCount": 262,
+    "candidates": [
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 439,
+          "top": 367,
+          "right": 459,
+          "bottom": 387,
+          "width": 20,
+          "height": 20,
+          "x": 449,
+          "y": 377
+        },
+        "contentText": "我需要先探索代码库，了解章节进度管理和测验结果管理的相关代码，分析问题根因。让我先查看相关文件。0/6 已完成探索代码库，了解章节进度和测验结果管理逻辑分析重复打开章节导致进度回退的根因分析测验重做次数并发提交不准确的根因修复章节进度回退问题修复测验重做次数并发问题提供复现和验证步骤Thought让我先搜索章节进度和测"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 439,
+          "top": 367,
+          "right": 459,
+          "bottom": 387,
+          "width": 20,
+          "height": 20,
+          "x": 449,
+          "y": 377
+        },
+        "contentText": "我需要先探索代码库，了解章节进度管理和测验结果管理的相关代码，分析问题根因。让我先查看相关文件。0/6 已完成探索代码库，了解章节进度和测验结果管理逻辑分析重复打开章节导致进度回退的根因分析测验重做次数并发提交不准确的根因修复章节进度回退问题修复测验重做次数并发问题提供复现和验证步骤Thought让我先搜索章节进度和测"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-file-view-icon",
+        "text": "icd-file-view-icon",
+        "rect": {
+          "left": 439,
+          "top": 367,
+          "right": 459,
+          "bottom": 387,
+          "width": 20,
+          "height": 20,
+          "x": 449,
+          "y": 377
+        },
+        "contentText": "SOLO Coder思考过程我需要先探索代码库，了解章节进度管理和测验结果管理的相关代码，分析问题根因。让我先查看相关文件。0/6 已完成探索代码库，了解章节进度和测验结果管理逻辑分析重复打开章节导致进度回退的根因分析测验重做次数并发提交不准确的根因修复章节进度回退问题修复测验重做次数并发问题提供复现和验证步骤Thou"
+      },
+      {
+        "score": 102.5,
+        "tag": "action-label",
+        "className": "codicon codicon-icube-PanelLeft",
+        "text": "codicon codicon-icube-PanelLeft",
+        "rect": {
+          "left": 371.3125,
+          "top": 12,
+          "right": 386.6875,
+          "bottom": 28,
+          "width": 15.375,
+          "height": 16,
+          "x": 379,
+          "y": 20
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 102.5,
+        "tag": "action-label",
+        "className": "codicon codicon-icube-PanelLeft",
+        "text": "codicon codicon-icube-PanelLeft",
+        "rect": {
+          "left": 371.3125,
+          "top": 12,
+          "right": 386.6875,
+          "bottom": 28,
+          "width": 15.375,
+          "height": 16,
+          "x": 379,
+          "y": 20
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 109,
+        "tag": "action-label",
+        "className": "codicon codicon-icube-PanelLeft",
+        "text": "codicon codicon-icube-PanelLeft",
+        "rect": {
+          "left": 371.3125,
+          "top": 12,
+          "right": 386.6875,
+          "bottom": 28,
+          "width": 15.375,
+          "height": 16,
+          "x": 379,
+          "y": 20
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 109.591796875,
+        "tag": "div",
+        "className": "trae-ai-title action-item-no-bg",
+        "text": "trae-ai-title action-item-no-bg TRAE",
+        "rect": {
+          "left": 407,
+          "top": -17,
+          "right": 453.734375,
+          "bottom": 11,
+          "width": 46.734375,
+          "height": 28,
+          "x": 430.3671875,
+          "y": -3
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 109.591796875,
+        "tag": "a",
+        "className": "action-label codicon",
+        "text": "TRAE action-label codicon TRAE",
+        "rect": {
+          "left": 415,
+          "top": -13,
+          "right": 445.734375,
+          "bottom": 7,
+          "width": 30.734375,
+          "height": 20,
+          "x": 430.3671875,
+          "y": -3
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 109.591796875,
+        "tag": "div",
+        "className": "trae-ai-title action-item-no-bg",
+        "text": "trae-ai-title action-item-no-bg TRAE",
+        "rect": {
+          "left": 407,
+          "top": -17,
+          "right": 453.734375,
+          "bottom": 11,
+          "width": 46.734375,
+          "height": 28,
+          "x": 430.3671875,
+          "y": -3
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 109.591796875,
+        "tag": "a",
+        "className": "action-label codicon",
+        "text": "TRAE action-label codicon TRAE",
+        "rect": {
+          "left": 415,
+          "top": -13,
+          "right": 445.734375,
+          "bottom": 7,
+          "width": 30.734375,
+          "height": 20,
+          "x": 430.3671875,
+          "y": -3
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 112.75,
+        "tag": "svg",
+        "className": "",
+        "text": "",
+        "rect": {
+          "left": 442,
+          "top": 42,
+          "right": 456,
+          "bottom": 56,
+          "width": 14,
+          "height": 14,
+          "x": 449,
+          "y": 49
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 112.75,
+        "tag": "svg",
+        "className": "",
+        "text": "",
+        "rect": {
+          "left": 442,
+          "top": 42,
+          "right": 456,
+          "bottom": 56,
+          "width": 14,
+          "height": 14,
+          "x": 449,
+          "y": 49
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 115.25,
+        "tag": "svg",
+        "className": "",
+        "text": "",
+        "rect": {
+          "left": 442,
+          "top": 10,
+          "right": 456,
+          "bottom": 24,
+          "width": 14,
+          "height": 14,
+          "x": 449,
+          "y": 17
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 115.25,
+        "tag": "svg",
+        "className": "",
+        "text": "",
+        "rect": {
+          "left": 442,
+          "top": 10,
+          "right": 456,
+          "bottom": 24,
+          "width": 14,
+          "height": 14,
+          "x": 449,
+          "y": 17
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 116,
+        "tag": "div",
+        "className": "icd-avatar-img ai-avatar",
+        "text": "icd-avatar-img ai-avatar",
+        "rect": {
+          "left": 415,
+          "top": 18,
+          "right": 435,
+          "bottom": 38,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 28
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 116,
+        "tag": "div",
+        "className": "agent-avatar-container dark builder-simple solo-coder",
+        "text": "agent-avatar-container dark builder-simple solo-coder",
+        "rect": {
+          "left": 415,
+          "top": 18,
+          "right": 435,
+          "bottom": 38,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 28
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 116,
+        "tag": "svg",
+        "className": "",
+        "text": "",
+        "rect": {
+          "left": 417.96875,
+          "top": 23,
+          "right": 432.03125,
+          "bottom": 33,
+          "width": 14.0625,
+          "height": 10,
+          "x": 425,
+          "y": 28
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 116,
+        "tag": "div",
+        "className": "icd-avatar-img ai-avatar",
+        "text": "icd-avatar-img ai-avatar",
+        "rect": {
+          "left": 415,
+          "top": 18,
+          "right": 435,
+          "bottom": 38,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 28
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 116,
+        "tag": "div",
+        "className": "agent-avatar-container dark builder-simple solo-coder",
+        "text": "agent-avatar-container dark builder-simple solo-coder",
+        "rect": {
+          "left": 415,
+          "top": 18,
+          "right": 435,
+          "bottom": 38,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 28
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 116,
+        "tag": "svg",
+        "className": "",
+        "text": "",
+        "rect": {
+          "left": 417.96875,
+          "top": 23,
+          "right": 432.03125,
+          "bottom": 33,
+          "width": 14.0625,
+          "height": 10,
+          "x": 425,
+          "y": 28
+        },
+        "contentText": "SOLO Coder"
+      }
+    ]
+  }
+}

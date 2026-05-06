@@ -1,0 +1,396 @@
+{
+  "ok": false,
+  "sessionId": "",
+  "clipboardPreview": "",
+  "copyAttempt": null,
+  "target": {
+    "title": "vitest.config.ts - T042 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "inspectedTargetCount": 5,
+    "browser": "Chrome/142.0.7444.235"
+  },
+  "sessionIdSource": "",
+  "domScan": {
+    "sessionIds": [],
+    "sourceCount": 0,
+    "sources": []
+  },
+  "busyScan": {
+    "isBusy": true,
+    "topTaskCard": {
+      "text": "补齐任务测试 进行中 07:37",
+      "rect": {
+        "left": 12,
+        "top": 130.33334350585938,
+        "right": 387,
+        "bottom": 191.66667938232422,
+        "width": 375,
+        "height": 61.333335876464844,
+        "x": 199.5,
+        "y": 161.0000114440918
+      }
+    },
+    "busyTerms": [
+      "进行中"
+    ],
+    "incompletePlans": [
+      "0/5 已完成",
+      "1/5 已完成",
+      "2/5 已完成",
+      "3/5 已完成"
+    ],
+    "preview": "-mock.test.ts tailwind.config.ts postcss.config.js .env.example queue-mock.ts storage.ts…\\lib tsconfig.json vitest.config.ts 变更已完成，请确认是否采纳。 撤销 Ctrl+Backspace 保留 Ctrl+Enter 1/1 1 2 3 4 5 6 7 8 9 10 12 13 14 15 11 16 import { defineConfig } from 'vitest/config'; import react from '@vitejs/plugin-react'; export default defineConfig({ plugins: [react()], test: { environment: 'jsdom', globals: true, testTimeout: 30000, setupFiles: ['./vitest.setup.ts'], '@': './src', }, }, }); alias: { Alt+N Alt+Y 资源管理器 文件 components export-center.test.tsx export-center.tsx lib __mocks__ db.ts storage.ts db.ts export-service.test.ts export-service.ts portal.ts queue-mock.test.ts queue-mock.ts storage.ts .env.example package-lock.json package.json postcss.config.js README.md tailwind.config.ts TROUBLESHOOTING.md tsconfig.json tsconfig.tsbuildinfo vitest.config.ts vitest.setup.ts components src 大纲 时间线 Cue-Pro 暂无编辑建议，请先进行编码操作… 已处理 0/0 个变更点 Claude Code Codex 24 0 DISK 99% CUE TypeScript CRLF UTF-8 空格: 4 行 1，列 1"
+  },
+  "screenshotPath": "D:\\workplace\\openclaw-trae\\out\\trae_marking\\session_probe_diagnostics\\T042_r4_poll_resume_2.png",
+  "error": null,
+  "diagnostics": {
+    "title": "vitest.config.ts - T042 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "contentCount": 3,
+    "composerTop": 725.3333740234375,
+    "labelCount": 0,
+    "candidateCount": 420,
+    "candidates": [
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 628.3333740234375,
+          "right": 463.66668701171875,
+          "bottom": 644.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 636.3333740234375
+        },
+        "contentText": "我来帮你继续补齐测试。首先让我了解一下当前项目的结构和现有的测试框架。T042Thought让我先查看一下项目的核心代码结构和现有测试文件：package.jsonREADME.md在工作区搜索 '**/*test*.{ts,tsx,js,jsx}'src\\lib\\export-service.tssrc\\lib\\qu"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 628.3333740234375,
+          "right": 463.66668701171875,
+          "bottom": 644.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 636.3333740234375
+        },
+        "contentText": "SOLO Coder思考过程我来帮你继续补齐测试。首先让我了解一下当前项目的结构和现有的测试框架。T042Thought让我先查看一下项目的核心代码结构和现有测试文件：package.jsonREADME.md在工作区搜索 '**/*test*.{ts,tsx,js,jsx}'src\\lib\\export-servic"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 652.3333740234375,
+          "right": 463.66668701171875,
+          "bottom": 668.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 660.3333740234375
+        },
+        "contentText": "我来帮你继续补齐测试。首先让我了解一下当前项目的结构和现有的测试框架。T042Thought让我先查看一下项目的核心代码结构和现有测试文件：package.jsonREADME.md在工作区搜索 '**/*test*.{ts,tsx,js,jsx}'src\\lib\\export-service.tssrc\\lib\\qu"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 652.3333740234375,
+          "right": 463.66668701171875,
+          "bottom": 668.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 660.3333740234375
+        },
+        "contentText": "我来帮你继续补齐测试。首先让我了解一下当前项目的结构和现有的测试框架。T042Thought让我先查看一下项目的核心代码结构和现有测试文件：package.jsonREADME.md在工作区搜索 '**/*test*.{ts,tsx,js,jsx}'src\\lib\\export-service.tssrc\\lib\\qu"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 652.3333740234375,
+          "right": 463.66668701171875,
+          "bottom": 668.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 660.3333740234375
+        },
+        "contentText": "SOLO Coder思考过程我来帮你继续补齐测试。首先让我了解一下当前项目的结构和现有的测试框架。T042Thought让我先查看一下项目的核心代码结构和现有测试文件：package.jsonREADME.md在工作区搜索 '**/*test*.{ts,tsx,js,jsx}'src\\lib\\export-servic"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-icon active",
+        "text": "icd-tasks-list-icon active",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 659.6666870117188,
+          "right": 463.66668701171875,
+          "bottom": 675.6666870117188,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 667.6666870117188
+        },
+        "contentText": "我来帮你继续补齐测试。首先让我了解一下当前项目的结构和现有的测试框架。T042Thought让我先查看一下项目的核心代码结构和现有测试文件：package.jsonREADME.md在工作区搜索 '**/*test*.{ts,tsx,js,jsx}'src\\lib\\export-service.tssrc\\lib\\qu"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-icon active",
+        "text": "icd-tasks-list-icon active",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 659.6666870117188,
+          "right": 463.66668701171875,
+          "bottom": 675.6666870117188,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 667.6666870117188
+        },
+        "contentText": "我来帮你继续补齐测试。首先让我了解一下当前项目的结构和现有的测试框架。T042Thought让我先查看一下项目的核心代码结构和现有测试文件：package.jsonREADME.md在工作区搜索 '**/*test*.{ts,tsx,js,jsx}'src\\lib\\export-service.tssrc\\lib\\qu"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-icon active",
+        "text": "icd-tasks-list-icon active",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 659.6666870117188,
+          "right": 463.66668701171875,
+          "bottom": 675.6666870117188,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 667.6666870117188
+        },
+        "contentText": "SOLO Coder思考过程我来帮你继续补齐测试。首先让我了解一下当前项目的结构和现有的测试框架。T042Thought让我先查看一下项目的核心代码结构和现有测试文件：package.jsonREADME.md在工作区搜索 '**/*test*.{ts,tsx,js,jsx}'src\\lib\\export-servic"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 676.3333740234375,
+          "right": 463.66668701171875,
+          "bottom": 692.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 684.3333740234375
+        },
+        "contentText": "我来帮你继续补齐测试。首先让我了解一下当前项目的结构和现有的测试框架。T042Thought让我先查看一下项目的核心代码结构和现有测试文件：package.jsonREADME.md在工作区搜索 '**/*test*.{ts,tsx,js,jsx}'src\\lib\\export-service.tssrc\\lib\\qu"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 676.3333740234375,
+          "right": 463.66668701171875,
+          "bottom": 692.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 684.3333740234375
+        },
+        "contentText": "我来帮你继续补齐测试。首先让我了解一下当前项目的结构和现有的测试框架。T042Thought让我先查看一下项目的核心代码结构和现有测试文件：package.jsonREADME.md在工作区搜索 '**/*test*.{ts,tsx,js,jsx}'src\\lib\\export-service.tssrc\\lib\\qu"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 676.3333740234375,
+          "right": 463.66668701171875,
+          "bottom": 692.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 684.3333740234375
+        },
+        "contentText": "SOLO Coder思考过程我来帮你继续补齐测试。首先让我了解一下当前项目的结构和现有的测试框架。T042Thought让我先查看一下项目的核心代码结构和现有测试文件：package.jsonREADME.md在工作区搜索 '**/*test*.{ts,tsx,js,jsx}'src\\lib\\export-servic"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 685.6666870117188,
+          "right": 463.66668701171875,
+          "bottom": 701.6666870117188,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 693.6666870117188
+        },
+        "contentText": "我来帮你继续补齐测试。首先让我了解一下当前项目的结构和现有的测试框架。T042Thought让我先查看一下项目的核心代码结构和现有测试文件：package.jsonREADME.md在工作区搜索 '**/*test*.{ts,tsx,js,jsx}'src\\lib\\export-service.tssrc\\lib\\qu"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 685.6666870117188,
+          "right": 463.66668701171875,
+          "bottom": 701.6666870117188,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 693.6666870117188
+        },
+        "contentText": "我来帮你继续补齐测试。首先让我了解一下当前项目的结构和现有的测试框架。T042Thought让我先查看一下项目的核心代码结构和现有测试文件：package.jsonREADME.md在工作区搜索 '**/*test*.{ts,tsx,js,jsx}'src\\lib\\export-service.tssrc\\lib\\qu"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon completed",
+        "text": "icd-tasks-list-item-icon completed",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 685.6666870117188,
+          "right": 463.66668701171875,
+          "bottom": 701.6666870117188,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 693.6666870117188
+        },
+        "contentText": "SOLO Coder思考过程我来帮你继续补齐测试。首先让我了解一下当前项目的结构和现有的测试框架。T042Thought让我先查看一下项目的核心代码结构和现有测试文件：package.jsonREADME.md在工作区搜索 '**/*test*.{ts,tsx,js,jsx}'src\\lib\\export-servic"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 700.3333740234375,
+          "right": 463.66668701171875,
+          "bottom": 716.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 708.3333740234375
+        },
+        "contentText": "我来帮你继续补齐测试。首先让我了解一下当前项目的结构和现有的测试框架。T042Thought让我先查看一下项目的核心代码结构和现有测试文件：package.jsonREADME.md在工作区搜索 '**/*test*.{ts,tsx,js,jsx}'src\\lib\\export-service.tssrc\\lib\\qu"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 700.3333740234375,
+          "right": 463.66668701171875,
+          "bottom": 716.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 708.3333740234375
+        },
+        "contentText": "我来帮你继续补齐测试。首先让我了解一下当前项目的结构和现有的测试框架。T042Thought让我先查看一下项目的核心代码结构和现有测试文件：package.jsonREADME.md在工作区搜索 '**/*test*.{ts,tsx,js,jsx}'src\\lib\\export-service.tssrc\\lib\\qu"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon pending",
+        "text": "icd-tasks-list-item-icon pending",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 700.3333740234375,
+          "right": 463.66668701171875,
+          "bottom": 716.3333740234375,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 708.3333740234375
+        },
+        "contentText": "SOLO Coder思考过程我来帮你继续补齐测试。首先让我了解一下当前项目的结构和现有的测试框架。T042Thought让我先查看一下项目的核心代码结构和现有测试文件：package.jsonREADME.md在工作区搜索 '**/*test*.{ts,tsx,js,jsx}'src\\lib\\export-servic"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 709.6666870117188,
+          "right": 463.66668701171875,
+          "bottom": 725.6666870117188,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 717.6666870117188
+        },
+        "contentText": "我来帮你继续补齐测试。首先让我了解一下当前项目的结构和现有的测试框架。T042Thought让我先查看一下项目的核心代码结构和现有测试文件：package.jsonREADME.md在工作区搜索 '**/*test*.{ts,tsx,js,jsx}'src\\lib\\export-service.tssrc\\lib\\qu"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 709.6666870117188,
+          "right": 463.66668701171875,
+          "bottom": 725.6666870117188,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 717.6666870117188
+        },
+        "contentText": "我来帮你继续补齐测试。首先让我了解一下当前项目的结构和现有的测试框架。T042Thought让我先查看一下项目的核心代码结构和现有测试文件：package.jsonREADME.md在工作区搜索 '**/*test*.{ts,tsx,js,jsx}'src\\lib\\export-service.tssrc\\lib\\qu"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-tasks-list-item-icon in_progress",
+        "text": "icd-tasks-list-item-icon in_progress",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 709.6666870117188,
+          "right": 463.66668701171875,
+          "bottom": 725.6666870117188,
+          "width": 16,
+          "height": 16,
+          "x": 455.66668701171875,
+          "y": 717.6666870117188
+        },
+        "contentText": "SOLO Coder思考过程我来帮你继续补齐测试。首先让我了解一下当前项目的结构和现有的测试框架。T042Thought让我先查看一下项目的核心代码结构和现有测试文件：package.jsonREADME.md在工作区搜索 '**/*test*.{ts,tsx,js,jsx}'src\\lib\\export-servic"
+      }
+    ]
+  }
+}

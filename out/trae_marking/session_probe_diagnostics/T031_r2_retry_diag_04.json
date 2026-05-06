@@ -1,0 +1,389 @@
+{
+  "ok": false,
+  "sessionId": "",
+  "clipboardPreview": "",
+  "copyAttempt": null,
+  "target": {
+    "title": "T031 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "inspectedTargetCount": 4,
+    "browser": "Chrome/142.0.7444.235"
+  },
+  "sessionIdSource": "",
+  "domScan": {
+    "sessionIds": [],
+    "sourceCount": 0,
+    "sources": []
+  },
+  "busyScan": {
+    "isBusy": false,
+    "topTaskCard": {
+      "text": "MeridianOps Core API 用量分析 任务完成 02:01",
+      "rect": {
+        "left": 12,
+        "top": 199.6666717529297,
+        "right": 387,
+        "bottom": 261.00000762939453,
+        "width": 375,
+        "height": 61.333335876464844,
+        "x": 199.5,
+        "y": 230.3333396911621
+      }
+    },
+    "busyTerms": [],
+    "incompletePlans": [],
+    "preview": "SOLO IDE 搜索 新任务 Ctrl+Alt+N 任务 2 实现团队用量封顶与账单预估 任务中断 02:15 MeridianOps Core API 用量分析 任务完成 02:01 TRAE 02:05 用户1271873593 继续基于上一轮，实现团队维度用量封顶、账单预估和超额提醒。要求覆盖 API 入参校验、服务层计算、数据层幂等和审计记录，保持现有接口兼容。 SOLO Coder 模型请求失败，请稍后重试。 (3003) 复制请求信息 恢复默认 异常打断 02:15 用户1271873593 继续基于上一轮，实现团队维度用量封顶、账单预估和超额提醒。要求覆盖 API 入参校验、服务层计算、数据层幂等和审计记录，保持现有接口兼容。 SOLO Coder 模型请求失败，请稍后重试。 (3003) 复制请求信息 恢复默认 异常打断 @SOLO Coder 您正在与 SOLO Coder 聊天，输入 '/' 获取更多能力，如 '/plan', '/spec' Seed-Code-DogFooding 实时跟随 一切就绪，只等你动手。 资源管理器 文件 app tests pyproject.toml README.md 大纲 时间线 Claude Code Codex 0 0 DISK 99% CUE"
+  },
+  "screenshotPath": "D:\\workplace\\openclaw-trae\\out\\trae_marking\\session_probe_diagnostics\\T031_r2_retry_diag_04.png",
+  "error": null,
+  "diagnostics": {
+    "title": "T031 - Trae CN",
+    "url": "vscode-file://vscode-app/d:/Program%20Files/Trae%20CN/resources/app/out/vs/code/electron-browser/workbench/workbench.html",
+    "contentCount": 4,
+    "composerTop": 725.3333740234375,
+    "labelCount": 6,
+    "candidateCount": 250,
+    "candidates": [
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-avatar-img ai-avatar",
+        "text": "icd-avatar-img ai-avatar",
+        "rect": {
+          "left": 415,
+          "top": 493.19793701171875,
+          "right": 435,
+          "bottom": 513.1979370117188,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 503.19793701171875
+        },
+        "contentText": "SOLO Coder模型请求失败，请稍后重试。 (3003)复制请求信息恢复默认异常打断"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "agent-avatar-container dark builder-simple solo-coder",
+        "text": "agent-avatar-container dark builder-simple solo-coder",
+        "rect": {
+          "left": 415,
+          "top": 493.19793701171875,
+          "right": 435,
+          "bottom": 513.1979370117188,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 503.19793701171875
+        },
+        "contentText": "SOLO Coder模型请求失败，请稍后重试。 (3003)复制请求信息恢复默认异常打断"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "icd-avatar-img ai-avatar",
+        "text": "icd-avatar-img ai-avatar",
+        "rect": {
+          "left": 415,
+          "top": 493.19793701171875,
+          "right": 435,
+          "bottom": 513.1979370117188,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 503.19793701171875
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 27,
+        "tag": "div",
+        "className": "agent-avatar-container dark builder-simple solo-coder",
+        "text": "agent-avatar-container dark builder-simple solo-coder",
+        "rect": {
+          "left": 415,
+          "top": 493.19793701171875,
+          "right": 435,
+          "bottom": 513.1979370117188,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 503.19793701171875
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 27,
+        "tag": "span",
+        "className": "codicon codicon-error icube-alert-icon error",
+        "text": "codicon codicon-error icube-alert-icon error",
+        "rect": {
+          "left": 423.66668701171875,
+          "top": 545.8646240234375,
+          "right": 439.66668701171875,
+          "bottom": 561.8646240234375,
+          "width": 16,
+          "height": 16,
+          "x": 431.66668701171875,
+          "y": 553.8646240234375
+        },
+        "contentText": "SOLO Coder模型请求失败，请稍后重试。 (3003)复制请求信息恢复默认异常打断"
+      },
+      {
+        "score": 27,
+        "tag": "span",
+        "className": "icon-wrapper",
+        "text": "icon-wrapper",
+        "rect": {
+          "left": 415,
+          "top": 615.7291870117188,
+          "right": 431,
+          "bottom": 631.7291870117188,
+          "width": 16,
+          "height": 16,
+          "x": 423,
+          "y": 623.7291870117188
+        },
+        "contentText": "SOLO Coder模型请求失败，请稍后重试。 (3003)复制请求信息恢复默认异常打断"
+      },
+      {
+        "score": 30,
+        "tag": "button",
+        "className": "icd-btn icube-alert-button-action icd-btn-default icd-btn-small",
+        "text": "icd-btn icube-alert-button-action icd-btn-default icd-btn-small 恢复默认",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 266.53125,
+          "right": 507.66668701171875,
+          "bottom": 286.53125,
+          "width": 60,
+          "height": 20,
+          "x": 477.66668701171875,
+          "y": 276.53125
+        },
+        "contentText": "SOLO Coder模型请求失败，请稍后重试。 (3003)复制请求信息恢复默认异常打断"
+      },
+      {
+        "score": 30,
+        "tag": "button",
+        "className": "icd-btn icube-alert-button-action icd-btn-default icd-btn-small",
+        "text": "icd-btn icube-alert-button-action icd-btn-default icd-btn-small 恢复默认",
+        "rect": {
+          "left": 447.66668701171875,
+          "top": 571.0625,
+          "right": 507.66668701171875,
+          "bottom": 591.0625,
+          "width": 60,
+          "height": 20,
+          "x": 477.66668701171875,
+          "y": 581.0625
+        },
+        "contentText": "SOLO Coder模型请求失败，请稍后重试。 (3003)复制请求信息恢复默认异常打断"
+      },
+      {
+        "score": 115.91666412353516,
+        "tag": "div",
+        "className": "icd-avatar-img ai-avatar",
+        "text": "icd-avatar-img ai-avatar",
+        "rect": {
+          "left": 415,
+          "top": 493.19793701171875,
+          "right": 435,
+          "bottom": 513.1979370117188,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 503.19793701171875
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 115.91666412353516,
+        "tag": "div",
+        "className": "agent-avatar-container dark builder-simple solo-coder",
+        "text": "agent-avatar-container dark builder-simple solo-coder",
+        "rect": {
+          "left": 415,
+          "top": 493.19793701171875,
+          "right": 435,
+          "bottom": 513.1979370117188,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 503.19793701171875
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 115.91666412353516,
+        "tag": "svg",
+        "className": "",
+        "text": "",
+        "rect": {
+          "left": 417.96875,
+          "top": 498.19793701171875,
+          "right": 432.03125,
+          "bottom": 508.19793701171875,
+          "width": 14.0625,
+          "height": 10,
+          "x": 425,
+          "y": 503.19793701171875
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 115.91666793823242,
+        "tag": "div",
+        "className": "icd-avatar-img ai-avatar",
+        "text": "icd-avatar-img ai-avatar",
+        "rect": {
+          "left": 415,
+          "top": 188.6666717529297,
+          "right": 435,
+          "bottom": 208.6666717529297,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 198.6666717529297
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 115.91666793823242,
+        "tag": "div",
+        "className": "agent-avatar-container dark builder-simple solo-coder",
+        "text": "agent-avatar-container dark builder-simple solo-coder",
+        "rect": {
+          "left": 415,
+          "top": 188.6666717529297,
+          "right": 435,
+          "bottom": 208.6666717529297,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 198.6666717529297
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 115.91666793823242,
+        "tag": "svg",
+        "className": "",
+        "text": "",
+        "rect": {
+          "left": 417.96875,
+          "top": 193.6666717529297,
+          "right": 432.03125,
+          "bottom": 203.6666717529297,
+          "width": 14.0625,
+          "height": 10,
+          "x": 425,
+          "y": 198.6666717529297
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 116,
+        "tag": "div",
+        "className": "icd-avatar-img ai-avatar",
+        "text": "icd-avatar-img ai-avatar",
+        "rect": {
+          "left": 415,
+          "top": 188.6666717529297,
+          "right": 435,
+          "bottom": 208.6666717529297,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 198.6666717529297
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 116,
+        "tag": "div",
+        "className": "agent-avatar-container dark builder-simple solo-coder",
+        "text": "agent-avatar-container dark builder-simple solo-coder",
+        "rect": {
+          "left": 415,
+          "top": 188.6666717529297,
+          "right": 435,
+          "bottom": 208.6666717529297,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 198.6666717529297
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 116,
+        "tag": "svg",
+        "className": "",
+        "text": "",
+        "rect": {
+          "left": 417.96875,
+          "top": 193.6666717529297,
+          "right": 432.03125,
+          "bottom": 203.6666717529297,
+          "width": 14.0625,
+          "height": 10,
+          "x": 425,
+          "y": 198.6666717529297
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 116,
+        "tag": "div",
+        "className": "icd-avatar-img ai-avatar",
+        "text": "icd-avatar-img ai-avatar",
+        "rect": {
+          "left": 415,
+          "top": 493.19793701171875,
+          "right": 435,
+          "bottom": 513.1979370117188,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 503.19793701171875
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 116,
+        "tag": "div",
+        "className": "agent-avatar-container dark builder-simple solo-coder",
+        "text": "agent-avatar-container dark builder-simple solo-coder",
+        "rect": {
+          "left": 415,
+          "top": 493.19793701171875,
+          "right": 435,
+          "bottom": 513.1979370117188,
+          "width": 20,
+          "height": 20,
+          "x": 425,
+          "y": 503.19793701171875
+        },
+        "contentText": "SOLO Coder"
+      },
+      {
+        "score": 116,
+        "tag": "svg",
+        "className": "",
+        "text": "",
+        "rect": {
+          "left": 417.96875,
+          "top": 498.19793701171875,
+          "right": 432.03125,
+          "bottom": 508.19793701171875,
+          "width": 14.0625,
+          "height": 10,
+          "x": 425,
+          "y": 503.19793701171875
+        },
+        "contentText": "SOLO Coder"
+      }
+    ]
+  }
+}

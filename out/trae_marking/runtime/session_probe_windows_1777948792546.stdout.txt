@@ -1,0 +1,13 @@
+Usage: node tools/traeclaw/trae_session_id_probe.js [--copy-last] [--read-clipboard] [--diagnose]
+
+Options:
+  --debug-port 9333   Trae remote debugging port.
+  --copy-last         Double-click the latest likely Agent/assistant avatar.
+  --read-clipboard    Read Windows clipboard and parse a real Trae Session ID.
+  --diagnose          Print CDP target and avatar candidate diagnostics.
+  --dump-diagnostics  Write JSON diagnostics next to a PNG screenshot.
+  --candidate-offset  Pick an older avatar candidate: 0 means latest, 1 previous.
+  --click-point X,Y    Double-click an explicit viewport point from a screenshot.
+  --idle-timeout-ms N  When copying, wait up to N ms for Trae to stop showing active work.
+  --no-wait-idle      Copy immediately even if Trae still appears busy.
+
